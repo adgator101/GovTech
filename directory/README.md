@@ -8,17 +8,18 @@ GovTech Nepal is an independent community project. This is not a Government of N
 
 | Level | Listed | Read live | From an official list | Not confirmed |
 |---|---|---|---|---|
-| Federal government | 25 | 7 | 0 | 18 |
-| Commissions and constitutional bodies | 18 | 7 | 0 | 11 |
-| Authorities, regulators and services | 23 | 16 | 0 | 7 |
-| Provincial governments | 59 | 27 | 17 | 15 |
-| District offices | 108 | 77 | 31 | 0 |
-| Local governments | 275 | 14 | 258 | 3 |
-| **Total** | **508** | **148** | **306** | **54** |
+| Federal government | 25 | 23 | 0 | 2 |
+| Departments and offices linked by ministries | 74 | 0 | 74 | 0 |
+| Commissions and constitutional bodies | 18 | 16 | 0 | 2 |
+| Authorities, regulators and services | 23 | 23 | 0 | 0 |
+| Provincial governments | 73 | 67 | 5 | 1 |
+| District offices | 164 | 77 | 87 | 0 |
+| Local governments | 723 | 14 | 709 | 0 |
+| **Total** | **1100** | **220** | **875** | **5** |
 
 - **Read live**: the office's own site opened on the read date and the contacts were copied from it.
-- **From an official list**: the address is the one an official page links (the province portal for provincial ministries, a district office's own site for the coordination committee, area offices and local levels of that district). The office's own site has not been read yet.
-- **Not confirmed**: the site did not open from our reader. The address comes from a web search and no contact is shown.
+- **From an official list**: the address, and for many local levels a phone and email, come from an official page that opened: the province portal for provincial ministries, a district office's or district coordination committee's site for that district's offices and local levels, Bagmati Province's list of its local levels, and a ministry's own link list for departments. The office's own site has not been read yet.
+- **Not confirmed**: the site did not open. The address comes from a web search and no contact is shown.
 
 ## The rule
 
@@ -44,10 +45,10 @@ python3 -m http.server 8000   # then open http://localhost:8000
 
 ## Not in yet
 
-- Contacts of the 54 offices whose sites did not open from our reader, most federal ministries among them. They open from inside Nepal.
-- About 478 of the 753 local levels. No full official list opened, so the directory has the larger cities and the local levels that district offices link on their own sites (275 in all), most of them without contacts yet. Some district offices link none.
-- Contacts of the provincial ministries whose own sites did not open (Koshi and Bagmati), and the ministries of Madhesh, Karnali and Sudurpashchim, which are not listed yet.
-- Departments and offices under each ministry.
+- Contacts of 5 offices whose sites did not open even from inside Nepal: Office of the Vice President; Ministry of Women, Children, Gender and Sexual Minorities and Social Security; Tharu Commission; Muslim Commission; Office of the Province Head, Karnali Province.
+- 30 of the 753 local levels are missing. Of the 723 listed, 709 have a phone or email, taken from Bagmati Province's own list or from the district coordination committee's list for the district. The federal list of all local levels did not open.
+- Contacts of 5 provincial ministries whose sites were not read. Karnali's ministries are not listed, because the province's site links none.
+- Contacts of the departments and offices that ministries link. They are listed with their websites only, and a link on a ministry's site does not always mean the office works under that ministry.
 
 ## Corrections
 

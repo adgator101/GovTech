@@ -77,6 +77,7 @@ ICON = {
     "download": svg('<path d="M12 4v11"/><path d="m7.500 11 4.500 4.500 4.500-4.500"/><path d="M5 19.500h14"/>'),
 }
 # tidy the path numbers written above with padded decimals
+ICON["office"] = ICON["authority"]
 ICON = {k: re.sub(r"(\d)\.(\d)00\b", r"\1.\2", v) for k, v in ICON.items()}
 SPRITE = ('<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">'
           + "".join('<symbol id="i-%s" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" '
@@ -92,11 +93,12 @@ CATS = [
     ("federal", "Federal", "संघ", "Federal government", "President, Prime Minister's Office, the 17 ministries, Parliament and the courts."),
     ("commission", "Commissions", "आयोग", "Commissions and constitutional bodies", "Lok Sewa, Election Commission, CIAA and the other constitutional and national commissions."),
     ("authority", "Authorities", "प्राधिकरण", "Authorities, regulators and services", "Nepal Rastra Bank, SEBON, other regulators, funds, and the departments people contact most."),
+    ("office", "Departments", "विभाग", "Departments and offices", "Departments, boards, centres and companies that a ministry or the Supreme Court links on its own site. A link there does not always mean the office works under that ministry."),
     ("province", "Provinces", "प्रदेश", "Provincial governments", "Chief Minister's Office, ministries, assembly and public service commission of each of the seven provinces."),
     ("district", "Districts", "जिल्ला", "District offices", "The 77 District Administration Offices, each read on its own site, with the coordination committees and area offices they link. Grouped by province."),
     ("local", "Local", "स्थानीय तह", "Local governments", "The larger cities read so far, and the municipalities and rural municipalities that district offices link on their own sites. Not all 753 local levels are in yet."),
 ]
-CAT_WORDS = {"federal": "federal संघ", "commission": "commission आयोग", "authority": "authority regulator प्राधिकरण", "province": "province provincial प्रदेश",
+CAT_WORDS = {"office": "department office विभाग कार्यालय", "federal": "federal संघ", "commission": "commission आयोग", "authority": "authority regulator प्राधिकरण", "province": "province provincial प्रदेश",
              "district": "district जिल्ला dao cdo", "local": "local city municipality नगरपालिका स्थानीय"}
 PROVINCES = ["Koshi", "Madhesh", "Bagmati", "Gandaki", "Lumbini", "Karnali", "Sudurpashchim"]
 PROVINCE_NE = {"Koshi": "कोशी", "Madhesh": "मधेश", "Bagmati": "बागमती", "Gandaki": "गण्डकी", "Lumbini": "लुम्बिनी",
@@ -161,9 +163,14 @@ def card(o, read_on):
         parts.append(f'<p class="line web">{ICON["globe"]}<a href="{E(w)}" rel="noopener nofollow" target="_blank">{E(host(w))}</a></p>')
     if o["status"] == "unconfirmed":
         parts.append('<p class="why">This site did not open from our reader, so the address comes from a web search and no contact is shown yet.</p>')
-    if o["status"] == "listed" and not (o["phones"] or o["emails"]):
-        src = o["found_via"].replace("linked from ", "")
+    if o["status"] == "listed" and o["found_via"].startswith("web search"):
+        parts.append('<p class="why">The site opened on the read date. Its contacts have not been read yet.</p>')
+    elif o["status"] == "listed" and not (o["phones"] or o["emails"]):
+        src = re.sub(r"^(linked from|listed on) ", "", o["found_via"])
         parts.append(f'<p class="why">Address as linked by <a href="{E(safe_href(src))}" rel="noopener nofollow" target="_blank">{E(host(src))}</a>. The office\'s own site has not been read yet.</p>')
+    if o["status"] == "listed" and (o["phones"] or o["emails"]):
+        src = re.sub(r"^(linked from|listed on) ", "", o["found_via"])
+        parts.append(f'<p class="why">Address and contact as listed by <a href="{E(safe_href(src))}" rel="noopener nofollow" target="_blank">{E(host(src))}</a>. The office\'s own site has not been read yet.</p>')
     if o["toll_free"]:
         chips = "".join(f'<li>{ICON["phone"]}<span><b>{tel(p)}</b>{(" <i>" + E(p["label"]) + "</i>") if p["label"] else ""}</span></li>' for p in o["toll_free"])
         parts.append(f'<ul class="hot" aria-label="Hotlines">{chips}</ul>')
@@ -252,7 +259,8 @@ def group_blocks(cat, offices):
             title = f'{p} Province <span lang="ne">{PROVINCE_NE[p]} प्रदेश</span>'
             out.append((title, sub))
     else:
-        for g in GROUP_ORDER[cat]:
+        order = GROUP_ORDER.get(cat) or list(dict.fromkeys(o["group"] for o in offices))  # no fixed order: groups as they first appear
+        for g in order:
             sub = [o for o in offices if o["group"] == g]
             if sub:
                 out.append((E(GROUP_PLURAL.get(g, g)), sub))
@@ -335,6 +343,7 @@ def main():
     n_unc = sum(1 for o in offices if o["status"] == "unconfirmed")
     prows = phone_rows(offices)
     n_local = sum(1 for o in offices if o["cat"] == "local")
+    n_local_contact = sum(1 for o in offices if o["cat"] == "local" and (o["phones"] or o["emails"]))
     n_pmin = sum(1 for o in offices if o["group"] == "Provincial ministry" and o["status"] != "live")
 
     chips = [f'<button type="button" class="chip on" data-cat="all" aria-pressed="true">All <span class="n">{len(offices)}</span></button>']
@@ -431,7 +440,7 @@ def main():
 </div></section>
 
 <div class="wrap legend"><span class="pill p-live">{ICON["check"]}Read live</span><span>contacts copied from the office's own site on {read_on} ({n_live})</span>
-<span class="pill p-listed">{ICON["list"]}From official list</span><span>address as an official page links it, own site not read yet ({n_listed})</span>
+<span class="pill p-listed">{ICON["list"]}From official list</span><span>address, and sometimes phone and email, as an official page gives them; own site not read yet ({n_listed})</span>
 <span class="pill p-unconfirmed">{ICON["alert"]}Not confirmed</span><span>site did not open from our reader, so no contact is shown ({n_unc})</span></div>
 
 <div class="wrap" id="cards">{"".join(sections)}
@@ -450,11 +459,12 @@ def main():
   <div><h2>How this directory was made</h2>
   <p>Each contact here was copied from the office's own website, opened live on {read_on}. Nothing was filled in from memory or from other directories. Where an office's site did not open from our reader, the office is still listed, marked <b>Not confirmed</b>, and shows no contact.</p>
   <p>Names in Nepali are as the office writes them. An English name with a star is our own translation, because the office's site shows none.</p>
-  <p>Ministry names follow the national portal, nepal.gov.np, as read on {read_on}. District offices follow the Ministry of Home Affairs list, and each was read on its own staff page. Local levels marked <b>From official list</b> are the ones a district office links on its own site.</p></div>
+  <p>Ministry names follow the national portal, nepal.gov.np, as read on {read_on}. District offices follow the Ministry of Home Affairs list, and each was read on its own staff page. Entries marked <b>From official list</b> come from an official page named on the card: a district office, a province or a ministry.</p></div>
   <div><h2>What is not in yet</h2>
   <ul class="todo"><li>Contacts of the {n_unc} offices whose sites did not open, most federal ministries among them.</li>
-  <li>About {753 - n_local} of the 753 local levels. No full official list opened, so only the {n_local} that are larger cities or that a district office links are here, most of them without contacts yet.</li>
-  <li>Contacts of the {n_pmin} provincial ministries whose own sites did not open, in Koshi and Bagmati mostly. Madhesh, Karnali and Sudurpashchim ministries are not listed yet.</li></ul>
+  <li>{"About " + str(753 - n_local) + " of the 753 local levels" if n_local < 753 else "Some local levels may be missing or doubled"}. The federal list did not open, so local levels come from Bagmati Province's own list and from each district coordination committee's list: {n_local} entries, {n_local_contact} of them with a phone or email. The lists of Sunsari, Kapilvastu, Arghakhanchi, Rukum West and Bajhang did not open.</li>
+  <li>Contacts of {n_pmin} provincial ministries whose sites were not read. Karnali's ministries are not listed, because the province's site links none.</li>
+  <li>Contacts of the departments and offices that ministries link. They are listed with their websites only.</li></ul>
   <p class="disc">GovTech Nepal is an independent community project. This is not a Government of Nepal website. Found a mistake or a change? Tell us on <a href="{GITHUB}" rel="noopener" target="_blank">GovTech Nepal's GitHub</a>.</p></div>
 </div></section>
 

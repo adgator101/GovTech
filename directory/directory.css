@@ -141,7 +141,7 @@ html:not(.js) .view,html:not(.js) .count{display:none}
 .ico.big{width:3rem;height:3rem;border-radius:13px}
 .ico.big .i{width:1.7rem;height:1.7rem}
 .c-commission{color:#7A2E8E;background:#F3E8F7}.c-authority{color:#0B6B3A;background:#E3F4EA}.c-province{color:#B0450A;background:#FCEBDD}
-.c-district{color:#0A6C80;background:#DDF2F6}.c-local{color:#B3122F;background:#FCE4E9}
+.c-district{color:#0A6C80;background:#DDF2F6}.c-office{color:#5B4A0B;background:#F6EFD3}.c-local{color:#B3122F;background:#FCE4E9}
 :root[data-theme=dark] .ico{background:var(--tint);color:var(--primary)}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .ico{background:var(--tint);color:var(--primary)}}
 
