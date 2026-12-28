@@ -1,0 +1,95 @@
+{
+ "read_on": "2026-12-28",
+ "changes": [
+  {
+   "id": "daoramechhap",
+   "kind": "officer changed",
+   "detail": "The staff page named a new information and complaints officer between the morning read and the afternoon read; the new name is shown.",
+   "seen_on": "https://daoramechhap.moha.gov.np/members"
+  },
+  {
+   "id": "d-ddcbhaktapur",
+   "kind": "moved",
+   "detail": "The address the district office links (http://www.ddcbhaktapur.gov.np/) did not open; the committee's current site is shown.",
+   "seen_on": "https://dccbhaktapur.gov.np"
+  },
+  {
+   "id": "d-ddcsindhupalchowk",
+   "kind": "moved",
+   "detail": "The address the district office links (http://ddcsindhupalchowk.gov.np/) did not open; the committee's current site is shown.",
+   "seen_on": "https://dccsindhupalchowk.gov.np"
+  },
+  {
+   "id": "d-iscsirdibas-moha",
+   "kind": "listed twice",
+   "detail": "The Home Ministry's list shows this office a second time at https://iscsirdibs.moha.gov.np, which does not open; one record is kept.",
+   "seen_on": "https://www.moha.gov.np/offices"
+  },
+  {
+   "id": "d-iscgotikhel",
+   "kind": "listed twice",
+   "detail": "The Home Ministry's list shows this office a second time at http://offices.moha.gov.np/?office=iscgotikhel, which does not open; one record is kept.",
+   "seen_on": "https://www.moha.gov.np/offices"
+  },
+  {
+   "id": "d-iscburtiwang",
+   "kind": "listed twice",
+   "detail": "The Home Ministry's list shows this office a second time at http://daobaglung.moha.gov.np/offices, which does not open; one record is kept.",
+   "seen_on": "https://www.moha.gov.np/offices"
+  },
+  {
+   "id": "o-ocor",
+   "kind": "merged",
+   "detail": "Department of Cooperatives (deoc.gov.np) and Cooperative Training and Research Centre (ctrc.gov.np) are shown as one office, the Office of the Cooperative Registrar, at ocor.gov.np.",
+   "seen_on": "https://ocor.gov.np/"
+  },
+  {
+   "id": "bagmati-moicla",
+   "kind": "moved",
+   "detail": "moicla.bagamati.gov.np forwards to moitlt.bagamati.gov.np; the new address is shown.",
+   "seen_on": "https://moitlt.bagamati.gov.np/"
+  },
+  {
+   "id": "d-ddctaplejung",
+   "kind": "moved",
+   "detail": "The older address linked by the district office did not open; the committee's current site is shown.",
+   "seen_on": "https://dcctaplejung.gov.np/"
+  },
+  {
+   "id": "d-ddcpanchthar",
+   "kind": "moved",
+   "detail": "The older address linked by the district office did not open; the committee's current site is shown.",
+   "seen_on": "https://dccpanchthar.gov.np/"
+  },
+  {
+   "id": "d-ddcsurkhet",
+   "kind": "moved",
+   "detail": "The older address linked by the district office did not open; the committee's current site is shown.",
+   "seen_on": "https://dccsurkhet.gov.np/"
+  },
+  {
+   "id": "d-ddcbardiya",
+   "kind": "moved",
+   "detail": "The older address linked by the district office did not open; the committee's current site is shown.",
+   "seen_on": "https://dccbardiya.gov.np/"
+  },
+  {
+   "id": "d-ddcdarchula",
+   "kind": "moved",
+   "detail": "The older address linked by the district office did not open; the committee's current site is shown.",
+   "seen_on": "https://dccdarchula.gov.np/"
+  },
+  {
+   "id": "o-aitc",
+   "kind": "renamed",
+   "detail": "The ministry's list still calls it कृषि सूचना तथा प्रशिक्षण केन्द्र; the office's own site names it कृषि सञ्चार तथा मानव संशाधन विकास केन्द्र, which is shown.",
+   "seen_on": "https://aitc.gov.np/"
+  },
+  {
+   "id": "o-npponepal",
+   "kind": "renamed",
+   "detail": "The ministry's list still calls it प्लाण्ट क्वारेन्टिन एवं विषादी व्यवस्थापन केन्द्र; the office's own site names it राष्ट्रिय प्लाण्ट क्वारेन्टाइन तथा बायोसेक्युरिटी केन्द्र, which is shown.",
+   "seen_on": "https://npponepal.gov.np/"
+  }
+ ]
+}

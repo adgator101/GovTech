@@ -388,7 +388,7 @@ LOCAL_KIND = [
 ROLE_MAP = {"chief_district_officer": "office_head", "complaints_officer": "grievance_officer"}
 # a mail address the site itself writes with a spelling slip is left out, with a note, so nobody writes to a wrong domain
 PERSONAL_MAIL = re.compile(r"@(gmail|yahoo|hotmail|outlook)\.")  # a member's personal address is left out; office and officer addresses stay
-BAD_EMAIL = re.compile(r"@gmial\.com$|@gamil\.com$|\.gov\.no$")
+BAD_EMAIL = re.compile(r"@gmial\.com$|@gamil\.com$|\.gov\.no$|@gmile\.|@\d+gmail\.|@gmail\.(?!com$)|@\.")
 MAIL_OK = re.compile(r"^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$")
 
 
@@ -877,9 +877,293 @@ def build():
     return offices, missing
 
 
+# ---------------------------------------------------------------------------------------------------------------------
+# Second read, added contacts and the one card format (28 Dec 2026, afternoon)
+FAX_LINE = re.compile(r"^(.*\S)\s+(\+?[०-९0-9][०-९0-9-]{7,})$")
+AAO_FAX = {"d-aaokatari": "०३५-४५०४४५", "d-aaosankhu": "०१४४५०९०५", "d-aaobutwal": "०७१-५४५००७",
+           "d-aaotulsipur": "०८२-५२३५४१", "d-iscburtiwang": "०६८-४१००९९"}
+# the Home Ministry's list shows these three offices twice, once at an address that does not open: the working one is kept
+AAO_DUPLICATE = {"d-iscsirdibs": "d-iscsirdibas-moha", "d-offices-moha": "d-iscgotikhel", "d-daobaglung-moha": "d-iscburtiwang"}
+BAD_SOCIAL = re.compile(r"hellomoha|moha_nepal|proactivewebdevelopers|profile\.phd|facebook\.com/?$", re.I)
+ROLE_NE = {"office_head": "कार्यालय प्रमुख", "spokesperson": "प्रवक्ता", "information_officer": "सूचना अधिकारी", "grievance_officer": "गुनासो सुन्ने अधिकारी"}
+
+
+def digits_of(s):
+    return re.sub(r"\D", "", clean(s).translate(DEV))
+
+
+def finalize(offices):
+    """Apply the second read, add the committee and area office contacts, fix merged and moved offices,
+    and give every office the same card. Returns (offices, changes, check)."""
+    by = {o["id"]: o for o in offices}
+    changes, check = [], {}
+    # one name per district everywhere: the two Nawalparasi districts carry the Home Ministry's names, with the everyday names kept for search
+    same = {"Nawalpur": "Nawalparasi (Bardaghat Susta East)", "Parasi": "Nawalparasi (Bardaghat Susta West)"}
+    for o in offices:
+        if o["district"] in same:
+            o["keywords"] = (o.get("keywords", "") + " " + o["district"] + (" नवलपुर" if o["district"] == "Nawalpur" else " परासी")).strip()
+            o["district"] = same[o["district"]]
+        elif o["district"].startswith("Nawalparasi (Bardaghat Susta East"):
+            o["keywords"] = (o.get("keywords", "") + " Nawalpur नवलपुर").strip()
+        elif o["district"].startswith("Nawalparasi (Bardaghat Susta West"):
+            o["keywords"] = (o.get("keywords", "") + " Parasi परासी").strip()
+
+    # 1. district administration offices: second read of all 77 staff pages
+    dao_by = {o["district"]: o for o in offices if o["group"] == "District Administration Office"}
+    second = {}
+    for r in load_lines("verify/dao-*.jsonl"):   # a later file holds the later read of the same district
+        second[r["district_en"]] = r
+    c = check["district_offices"] = {"pages": len(second), "opened": 0, "all_items_match": 0, "changed": [], "not_opened": []}
+    for dn, r in second.items():
+        o = dao_by.get(dn)
+        if not o:
+            continue
+        if not r.get("opened"):
+            c["not_opened"].append(dn)
+            continue
+        c["opened"] += 1
+        fixed = False
+        for x in r.get("differences", []):
+            if x.get("item") != "person":
+                continue
+            old, new = [s.strip() for s in x["stored"].split("|")], [s.strip() for s in x["page"].split("|")]
+            for p in o["people"]:
+                if p["name"] == old[0] and new[0]:
+                    p["name"] = new[0]
+                    if len(new) > 2 and new[2]:
+                        p["phone"], p["tel"] = new[2], tel_href(new[2])
+                    fixed = True
+        if fixed:
+            c["changed"].append(dn)
+            changes.append({"id": o["id"], "kind": "officer changed", "detail": "The staff page named a new information and complaints officer between the morning read and the afternoon read; the new name is shown.", "seen_on": r["page_url"]})
+        elif not r.get("not_checked") and not r.get("unchecked"):
+            c["all_items_match"] += 1
+        o["second_read"] = True
+    with open(os.path.join(R, "verify", "dao-fax.json"), encoding="utf-8") as f:
+        for dn, n in json.load(f)["fax"].items():
+            o = dao_by.get(dn)
+            if o and not o["fax"] and not any(digits_of(p["number"]) == digits_of(n) for p in o["phones"]):
+                o["fax"] = clean(n)
+    b = by.get("daobara")
+    if b:  # the page words this line as a WhatsApp number for complaints and information
+        for p in b["phones"]:
+            if "WhatsApp" in p["label"]:
+                b["whatsapp"] = p["number"]
+
+    # 2. district coordination committees: the committee's own footer, read with its list of local levels
+    dcc_by = {o["district"]: o for o in offices if o["group"] == "District Coordination Committee"}
+
+    def fill_dcc(o, k, page_url):
+        ppl = []
+        o["status"], o["phones"], o["emails"] = "live", [], []
+        o["address"] = clean(k.get("address"))
+        raw = re.sub(r"^\(\+९७७\)\s*-\s*", "", clean(k.get("phone")))   # the template prints (+977)- before the area code
+        for n in [x.strip() for x in raw.split(",") if digits_of(x)]:
+            o["phones"].append({"label": "", "number": n, "tel": tel_href(n)})
+        for e in re.split(r"[,\s]+", clean(k.get("email"))):
+            if e and MAIL_OK.match(e) and not BAD_EMAIL.search(e):
+                o["emails"].append({"label": "", "email": e})
+        fx = re.sub(r"^\(\+९७७\)\s*-\s*", "", clean(k.get("fax")))
+        if fx and "@" not in fx and digits_of(fx):
+            o["fax"] = fx
+
+        def person(role, d):
+            if not isinstance(d, dict) or not clean(d.get("name")):
+                return
+            em = clean(d.get("email"))
+            if em and (BAD_EMAIL.search(em) or not MAIL_OK.match(em) or (role == "spokesperson" and PERSONAL_MAIL.search(em))):
+                em = ""   # a committee member's personal address is left out, as for commission members
+            ppl.append({"role": role, "role_as_written": ROLE_NE[role], "name": d["name"], "title": d.get("title"),
+                        "phone": ", ".join(dict.fromkeys(x for x in (clean(d.get("phone")), clean(d.get("mobile"))) if x)), "email": em})
+        person("information_officer", k.get("information_officer"))
+        person("grievance_officer", k.get("grievance_officer"))
+        person("spokesperson", k.get("spokesperson"))
+        for x in k.get("other_officers") or []:
+            if clean(x.get("heading")) == "प्रवक्ता":
+                person("spokesperson", x)
+        o["people"] = people_of({"people": ppl})
+        o["latest_date_seen"] = clean(k.get("last_updated"))
+        o["sources"] = [norm_url(page_url)]
+
+    c = check["local_level_lists"] = {"pages": 0, "opened": 0, "rows_checked": 0, "rows_different": 0, "not_opened": []}
+    for r in load_lines("verify/dcc-*.jsonl"):
+        dn = same.get(r["district_en"], r["district_en"])
+        c["pages"] += 1
+        if not r.get("opened"):
+            c["not_opened"].append(dn)
+            continue
+        c["opened"] += 1
+        c["rows_checked"] += r.get("rows_stored") or 0
+        c["rows_different"] += len(r.get("differences") or [])
+        o, k = dcc_by.get(dn), r.get("dcc_contact") or {}
+        if o and k:
+            fill_dcc(o, k, r["page_url"])
+            o["second_read"] = True
+    # committees that had no entry or no contact: their own site, found by search where the district office links none
+    dao_of = {o["district"]: o for o in offices if o["group"] == "District Administration Office"}
+    for r in load_lines("verify/dccnew-*.jsonl"):
+        dn, k = same.get(r["district_en"], r["district_en"]), r.get("dcc_contact") or {}
+        if not r.get("opened") or not k or dn not in dao_of or not clean(r.get("dcc_site")).startswith("http"):
+            continue
+        site, o = norm_url(r["dcc_site"]), dcc_by.get(dn)
+        if o is None:
+            ne = dao_of[dn]["name_ne"].split(",")[-1].strip()
+            o = linked_record("d-" + host_of(site).split(".")[0], "district", "District Coordination Committee",
+                              "जिल्ला समन्वय समितिको कार्यालय, " + ne, "District Coordination Committee, " + dn, site, site, dao_of[dn]["province"], dn)
+            o["found_via"] = "web search; the site opened on the read date"
+            offices.append(o)
+            by[o["id"]] = dcc_by[dn] = o
+        elif host_of(o["website"]) != host_of(site):
+            changes.append({"id": o["id"], "kind": "moved", "detail": "The address the district office links (" + o["website"] + ") did not open; the committee's current site is shown.", "seen_on": site})
+            o["website"] = site
+        fill_dcc(o, k, r.get("page_url") or site)
+        if dn == "Sindhupalchok":
+            o["note"] = (o["note"] + " The site writes the office phone with fewer digits than a Kathmandu Valley number has; it is copied as written.").strip()
+
+    # 3. area and border administration offices: each office's own staff page
+    idx = {}
+    with open(os.path.join(R, "aao", "index.tsv"), encoding="utf-8") as f:
+        for line in f:
+            a = line.rstrip("\n").split("\t")
+            if len(a) >= 2:
+                idx[a[1]] = a[0]
+    c = check["area_and_border_offices"] = {"pages": 0, "opened": 0, "not_opened": []}
+    for r in load_lines("aao/batch-*.jsonl"):
+        o = by.get(idx.get(r["asked_url"]))
+        if not o or o["id"] in AAO_DUPLICATE:
+            continue
+        c["pages"] += 1
+        if not r.get("opened"):
+            c["not_opened"].append(o["id"])
+            o["note"] = (o["note"] + " The office's own site did not open on the read date.").strip()
+            continue
+        c["opened"] += 1
+        r = dict(r)
+        phones, seen_n = [], set()
+        for p in r.get("phones") or []:
+            if digits_of(p.get("number")) not in seen_n:
+                seen_n.add(digits_of(p.get("number")))
+                phones.append(p)
+        fax = AAO_FAX.get(o["id"], "")
+        m = FAX_LINE.match(clean(r.get("phones_as_written")).split(",")[-1].strip())
+        if m and len(phones) >= 2 and not clean(phones[-1].get("label")) and digits_of(phones[-1]["number"]) == digits_of(m.group(2)):
+            fax = clean(phones.pop()["number"])   # the unlabelled second footer line is the template's fax line
+        r["phones"] = phones
+        dao_record(o, r)
+        o["fax"] = fax
+        o["social"] = {k2: v for k2, v in o["social"].items() if not BAD_SOCIAL.search(v)}
+        o["note"] = o["note"].replace("The staff page shows no Chief District Officer row.", "The staff page names no office head.")
+    for dup, keep in AAO_DUPLICATE.items():
+        if dup in by and keep in by:
+            changes.append({"id": keep, "kind": "listed twice", "detail": "The Home Ministry's list shows this office a second time at " + by[dup]["website"] + ", which does not open; one record is kept.", "seen_on": "https://www.moha.gov.np/offices"})
+            offices.remove(by.pop(dup))
+
+    # 4. offices that merged or moved
+    a, t = by.get("o-deoc"), by.get("o-ctrc")
+    if a and t:
+        a["id"], a["name_en"], a["name_en_source"] = "o-ocor", "Office of the Cooperative Registrar", "translation"
+        for p in t["phones"]:
+            a["phones"].append(dict(p, label=p["label"] or "ctrc.gov.np"))
+        for e in t["emails"]:
+            a["emails"].append(dict(e, label=e["label"] or "ctrc.gov.np"))
+        a["formerly"] = ["सहकारी विभाग (deoc.gov.np)", "सहकारी प्रशिक्षण तथा अनुसन्धान केन्द्र (ctrc.gov.np)"]
+        a["sources"] = list(dict.fromkeys(a["sources"] + t["sources"]))
+        a["note"] = (a["note"] + " The Department of Cooperatives and the Cooperative Training and Research Centre now show one name, the Office of the Cooperative Registrar: deoc.gov.np forwards to ocor.gov.np, and ctrc.gov.np carries the same name.").strip()
+        a["keywords"] = (a.get("keywords", "") + " department of cooperatives deoc ctrc सहकारी विभाग सहकारी प्रशिक्षण").strip()
+        changes.append({"id": "o-ocor", "kind": "merged", "detail": "Department of Cooperatives (deoc.gov.np) and Cooperative Training and Research Centre (ctrc.gov.np) are shown as one office, the Office of the Cooperative Registrar, at ocor.gov.np.", "seen_on": "https://ocor.gov.np/"})
+        offices.remove(t)
+        by["o-ocor"] = a
+    m = by.get("bagmati-moicla")
+    if m and "moicla" in m["website"]:
+        changes.append({"id": m["id"], "kind": "moved", "detail": "moicla.bagamati.gov.np forwards to moitlt.bagamati.gov.np; the new address is shown.", "seen_on": "https://moitlt.bagamati.gov.np/"})
+        m["website"] = "https://moitlt.bagamati.gov.np/"
+        m["name_en"], m["name_en_source"] = "Ministry of Industry, Tourism, Labour and Transport (Bagmati Province)", "translation"
+    for o in offices:
+        if "committee's current site" in o["note"]:
+            changes.append({"id": o["id"], "kind": "moved", "detail": "The older address linked by the district office did not open; the committee's current site is shown.", "seen_on": o["website"]})
+    for oid, listed in (("o-aitc", "कृषि सूचना तथा प्रशिक्षण केन्द्र"), ("o-npponepal", "प्लाण्ट क्वारेन्टिन एवं विषादी व्यवस्थापन केन्द्र")):
+        o = by.get(oid)
+        if o:
+            o["formerly"] = [listed]
+            o["keywords"] = (o.get("keywords", "") + " " + listed).strip()
+            changes.append({"id": oid, "kind": "renamed", "detail": "The ministry's list still calls it " + listed + "; the office's own site names it " + o["name_ne"] + ", which is shown.", "seen_on": o["website"]})
+
+    # 5. one card for every office: the same keys in the same order, empty where nothing is confirmed
+    def who(o, role):
+        for p in o["people"]:
+            if role in p["roles"]:
+                return {"name": p["name"], "title": p["title"] or p["role_as_written"], "phone": p["phone"], "email": p["email"]}
+        return {"name": "", "title": "", "phone": "", "email": ""}
+
+    for o in offices:
+        for p in o["people"]:   # a number the site prints twice in one cell is shown once
+            parts = p["phone"].split()
+            if len(parts) == 2 and parts[0] == parts[1]:
+                p["phone"], p["tel"] = parts[0], tel_href(parts[0])
+        o.setdefault("formerly", [])
+        o.setdefault("second_read", False)
+        g = dict(who(o, "grievance_officer"), url="")
+        if not (g["name"] or g["phone"] or g["email"]):
+            for k in o["complaints"]:
+                if k["phone"] or k["email"] or k["url"]:
+                    g = {"name": "", "title": k["label"], "phone": k["phone"], "email": k["email"], "url": k["url"]}
+                    break
+        else:
+            g["url"] = next((k["url"] for k in o["complaints"] if k["url"]), "")
+        place = ", ".join(x for x in (o["district"], (o["province"] + " Province") if o["province"] else "") if x)
+        card = {
+            "name": o["name_ne"], "name_en": o["name_en"], "kind": o["group"],
+            "location": o["address"] or place, "location_from": "site" if o["address"] else ("list" if place else ""),
+            "district": o["district"], "province": o["province"],
+            "phone": " | ".join((p["label"] + ": " if p["label"] else "") + p["number"] for p in o["phones"][:3]),
+            "toll_free": " | ".join((p["label"] + ": " if p["label"] and not re.search(r"टोल\s*-?\s*फ्री|toll", p["label"], re.I) else "") + p["number"] for p in o["toll_free"][:3]),
+            "fax": o["fax"], "whatsapp": o["whatsapp"],
+            "email": " | ".join(e["email"] for e in o["emails"][:3]),
+            "website": o["website"],
+            "office_head": who(o, "office_head"), "spokesperson": who(o, "spokesperson"),
+            "information_officer": who(o, "information_officer"), "grievance": g,
+            "status": o["status"], "source": (o["sources"][0] if o["sources"] else o["website"]), "read_on": o["read_on"],
+        }
+        lines = [o["name_ne"] + (" (" + o["name_en"] + ")" if o["name_en"] and o["name_en"] != o["name_ne"] else "")]
+        if card["location"]:
+            lines.append("ठेगाना: " + card["location"])
+        for lab, key in (("फोन", "phone"), ("टोल फ्री", "toll_free"), ("फ्याक्स", "fax"), ("WhatsApp", "whatsapp"), ("इमेल", "email"), ("वेबसाइट", "website")):
+            if card[key]:
+                lines.append(lab + ": " + card[key])
+        for lab, key in (("कार्यालय प्रमुख", "office_head"), ("प्रवक्ता", "spokesperson"), ("सूचना अधिकारी", "information_officer"), ("गुनासो", "grievance")):
+            v = card[key]
+            txt = ", ".join(x for x in (v["name"], v["phone"], v["email"], v.get("url", "")) if x)
+            if txt:
+                lines.append(lab + ": " + txt)
+        lines.append("स्रोत: " + ("कार्यालयको आफ्नै वेबसाइट" if o["status"] == "live" else "आधिकारिक सूची") + ", " + o["read_on"].translate(str.maketrans("0123456789", "०१२३४५६७८९")) + " मा पढिएको। GovTech Nepal निर्देशिका")
+        card["share_text"] = "\n".join(lines)
+        o["card"] = card
+    return offices, changes, check
+
+
+def districts_index(offices):
+    out = {}
+    for o in offices:
+        if not o["district"] or o["cat"] not in ("district", "local"):
+            continue
+        d = out.setdefault(o["district"], {"district": o["district"], "province": o["province"], "district_office": "", "coordination_committee": "",
+                                           "area_and_border_offices": [], "local_levels": {"Metropolitan city": [], "Sub-metropolitan city": [], "Municipality": [], "Rural municipality": []}})
+        d["province"] = d["province"] or o["province"]
+        if o["group"] == "District Administration Office":
+            d["district_office"] = o["id"]
+        elif o["group"] == "District Coordination Committee":
+            d["coordination_committee"] = o["id"]
+        elif o["cat"] == "district":
+            d["area_and_border_offices"].append(o["id"])
+        elif o["group"] in d["local_levels"]:
+            d["local_levels"][o["group"]].append(o["id"])
+    return sorted(out.values(), key=lambda d: (d["province"], d["district"]))
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     offices, missing = build()
+    offices, changes, check = finalize(offices)
     if missing:
         print("DISTRICT NAMES NOT MAPPED:", missing, file=sys.stderr)
     ids = [o["id"] for o in offices]
@@ -895,11 +1179,33 @@ def main():
         "counts": counts,
         "total": len(offices),
         "people": sum(len(o["people"]) for o in offices),
+        "second_read": check,
+        "card_format": ["name", "name_en", "kind", "location", "location_from", "district", "province", "phone", "toll_free", "fax", "whatsapp", "email", "website",
+                        "office_head", "spokesperson", "information_officer", "grievance", "status", "source", "read_on", "share_text"],
         "numbers": sum(len(o["phones"]) + len(o["toll_free"]) + sum(1 for p in o["people"] if p["phone"]) for o in offices),
         "method": "Every contact was copied from the office's own website, opened live on the read date. Offices whose site did not open carry no contact and are marked not confirmed. Local levels, and the offices each ministry links, are listed from official pages named with each entry.",
     }
+    # the card of every office lives in its own file, so directory.json keeps its size
+    cards = [dict({"id": o["id"], "category": o["cat"]}, **o.pop("card")) for o in offices]
+    with open(os.path.join(OUT, "cards.json"), "w", encoding="utf-8") as f:
+        json.dump({"read_on": READ_ON, "format": ["id", "category"] + meta["card_format"], "cards": cards}, f, ensure_ascii=False, indent=0)
     with open(os.path.join(OUT, "directory.json"), "w", encoding="utf-8") as f:
         json.dump({"meta": meta, "offices": offices}, f, ensure_ascii=False, indent=1)
+    for o, k in zip(offices, cards):
+        o["card"] = k
+    with open(os.path.join(OUT, "changes.json"), "w", encoding="utf-8") as f:
+        json.dump({"read_on": READ_ON, "changes": changes}, f, ensure_ascii=False, indent=1)
+    with open(os.path.join(OUT, "districts.json"), "w", encoding="utf-8") as f:
+        json.dump({"read_on": READ_ON, "districts": districts_index(offices)}, f, ensure_ascii=False, indent=1)
+    with open(os.path.join(OUT, "cards.csv"), "w", encoding="utf-8-sig", newline="") as f:
+        w = csv.writer(f)
+        roles = ("office_head", "spokesperson", "information_officer", "grievance")
+        w.writerow(["id", "category", "name", "name_en", "kind", "location", "district", "province", "phone", "toll_free", "fax", "whatsapp", "email", "website"]
+                   + [r + "_" + k for r in roles for k in ("name", "title", "phone", "email")] + ["grievance_url", "status", "source", "read_on"])
+        for o in offices:
+            k = o["card"]
+            w.writerow([o["id"], o["cat"]] + [k[x] for x in ("name", "name_en", "kind", "location", "district", "province", "phone", "toll_free", "fax", "whatsapp", "email", "website")]
+                       + [k[r][x] for r in roles for x in ("name", "title", "phone", "email")] + [k["grievance"]["url"], k["status"], k["source"], k["read_on"]])
     # CSV exports
     with open(os.path.join(OUT, "offices.csv"), "w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f)

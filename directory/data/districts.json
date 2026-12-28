@@ -1,0 +1,2064 @@
+{
+ "read_on": "2026-12-28",
+ "districts": [
+  {
+   "district": "Bhaktapur",
+   "province": "Bagmati",
+   "district_office": "daobhaktapur",
+   "coordination_committee": "d-ddcbhaktapur",
+   "area_and_border_offices": [],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-changunarayanmun",
+     "lg-suryabinayakmun",
+     "lg-bhaktapurmun",
+     "lg-madhyapurthimimun"
+    ],
+    "Rural municipality": []
+   }
+  },
+  {
+   "district": "Chitwan",
+   "province": "Bagmati",
+   "district_office": "daochitwan",
+   "coordination_committee": "d-dccchitwan",
+   "area_and_border_offices": [
+    "d-aaomadikalyanpur"
+   ],
+   "local_levels": {
+    "Metropolitan city": [
+     "bharatpur"
+    ],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-kalikamunchitwan",
+     "lg-khairahanimun",
+     "lg-madimunchitwan",
+     "lg-ratnanagarmun",
+     "lg-raptimun"
+    ],
+    "Rural municipality": [
+     "lg-ichchhakamanamun"
+    ]
+   }
+  },
+  {
+   "district": "Dhading",
+   "province": "Bagmati",
+   "district_office": "daodhading",
+   "coordination_committee": "d-dccdhading",
+   "area_and_border_offices": [],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-dhunibeshimun",
+     "lg-neelakanthamun"
+    ],
+    "Rural municipality": [
+     "lg-khaniyabasmun",
+     "lg-gangajamunamun",
+     "lg-gajurimun",
+     "lg-galchhimun",
+     "lg-jwalamukhimun",
+     "lg-tripurasundarimundhading",
+     "lg-thakremun",
+     "lg-netrawatimun",
+     "lg-benighatrorangmun",
+     "lg-rubivalleymun",
+     "lg-siddhalekmun"
+    ]
+   }
+  },
+  {
+   "district": "Dolakha",
+   "province": "Bagmati",
+   "district_office": "daodolakha",
+   "coordination_committee": "d-dccdolakha",
+   "area_and_border_offices": [
+    "d-aaosingatibazar",
+    "d-baodolakha"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-jirimun",
+     "lg-bhimeshwormun"
+    ],
+    "Rural municipality": [
+     "lg-kalinchowkmun",
+     "lg-gaurishankarmun",
+     "lg-tamakoshimun",
+     "lg-baiteshwormun",
+     "lg-melungmun",
+     "lg-bigumun",
+     "lg-shailungmun"
+    ]
+   }
+  },
+  {
+   "district": "Kathmandu",
+   "province": "Bagmati",
+   "district_office": "daokathmandu",
+   "coordination_committee": "d-dccktm",
+   "area_and_border_offices": [
+    "d-aaosankhu",
+    "d-aaopharping"
+   ],
+   "local_levels": {
+    "Metropolitan city": [
+     "kathmandu"
+    ],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-dakshinkalimun",
+     "lg-tokhamun",
+     "lg-chandragirimun",
+     "lg-gokarneshwormun",
+     "lg-kirtipurmun",
+     "lg-kageshworimanoharamun",
+     "lg-tarakeshwormun",
+     "lg-nagarjunmun",
+     "lg-budhanilkanthamun",
+     "lg-shankharapurmun"
+    ],
+    "Rural municipality": []
+   }
+  },
+  {
+   "district": "Kavrepalanchok",
+   "province": "Bagmati",
+   "district_office": "daokavrepalanchok",
+   "coordination_committee": "d-dcckavre",
+   "area_and_border_offices": [
+    "d-aaobanakhuchaur"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-panautimun",
+     "lg-banepamun",
+     "lg-dhulikhelmun",
+     "lg-namobuddhamun",
+     "lg-panchkhalmun",
+     "lg-mandandeupurmun"
+    ],
+    "Rural municipality": [
+     "lg-khanikholamun",
+     "lg-chaurideuralimun",
+     "lg-temalmun",
+     "lg-bethanchowkmun",
+     "lg-bhumlumun",
+     "lg-mahabharatmun",
+     "lg-roshimun"
+    ]
+   }
+  },
+  {
+   "district": "Lalitpur",
+   "province": "Bagmati",
+   "district_office": "daolalitpur",
+   "coordination_committee": "d-dcclalitpur",
+   "area_and_border_offices": [
+    "d-iscgotikhel"
+   ],
+   "local_levels": {
+    "Metropolitan city": [
+     "lalitpur"
+    ],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-mahalaxmimun",
+     "lg-godawarimunlalitpur"
+    ],
+    "Rural municipality": [
+     "lg-bagmatimunlalitpur",
+     "lg-konjyosommun",
+     "lg-mahankalmun"
+    ]
+   }
+  },
+  {
+   "district": "Makwanpur",
+   "province": "Bagmati",
+   "district_office": "daomakawanpur",
+   "coordination_committee": "d-dccmakwanpur",
+   "area_and_border_offices": [],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [
+     "hetauda"
+    ],
+    "Municipality": [
+     "lg-thahamun"
+    ],
+    "Rural municipality": [
+     "lg-indrasarowarmun",
+     "lg-kailashmun",
+     "lg-bakaiyamun",
+     "lg-bagmatimunmakawanpur",
+     "lg-bhimphedimun",
+     "lg-makawanpurgadhimun",
+     "lg-manaharimun",
+     "lg-raksirangmun"
+    ]
+   }
+  },
+  {
+   "district": "Nuwakot",
+   "province": "Bagmati",
+   "district_office": "daonuwakot",
+   "coordination_committee": "d-dccnuwakot",
+   "area_and_border_offices": [
+    "d-aaosatbise"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-bidurmun",
+     "lg-belkotgadhimun"
+    ],
+    "Rural municipality": [
+     "lg-kakanimun",
+     "lg-kispangmun",
+     "lg-tadimun",
+     "lg-tarakeshwormunnuwakot",
+     "lg-dupcheshwormun",
+     "lg-panchakanyamun",
+     "lg-myagangmun",
+     "lg-likhumunnuwakot",
+     "lg-shivapurimun",
+     "lg-suryagadhimun"
+    ]
+   }
+  },
+  {
+   "district": "Ramechhap",
+   "province": "Bagmati",
+   "district_office": "daoramechhap",
+   "coordination_committee": "d-dccramechhap",
+   "area_and_border_offices": [
+    "d-aaolapchanepriti"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-manthalimun",
+     "lg-ramechhapmun"
+    ],
+    "Rural municipality": [
+     "lg-umakundamun",
+     "lg-khandadevimun",
+     "lg-gokulgangamun",
+     "lg-dorambamun",
+     "lg-likhumunramechhap",
+     "lg-sunapatimun"
+    ]
+   }
+  },
+  {
+   "district": "Rasuwa",
+   "province": "Bagmati",
+   "district_office": "daorasuwa",
+   "coordination_committee": "d-dccrasuwa",
+   "area_and_border_offices": [],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [],
+    "Rural municipality": [
+     "lg-aamachhodingmomun",
+     "lg-naukundamun",
+     "lg-uttargayamun",
+     "lg-kalikamunrasuwa",
+     "lg-gosaikundamun"
+    ]
+   }
+  },
+  {
+   "district": "Sindhuli",
+   "province": "Bagmati",
+   "district_office": "daosindhuli",
+   "coordination_committee": "d-dccsindhuli",
+   "area_and_border_offices": [],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-kamalamaimun",
+     "lg-dudhaulimun"
+    ],
+    "Rural municipality": [
+     "lg-golanjormun",
+     "lg-ghyanglekhmun",
+     "lg-tinpatanmun",
+     "lg-phikkalmun",
+     "lg-marinmun",
+     "lg-sunkoshimunsindhuli",
+     "lg-hariharpurgadhimun"
+    ]
+   }
+  },
+  {
+   "district": "Sindhupalchok",
+   "province": "Bagmati",
+   "district_office": "daosindhulpalchok",
+   "coordination_committee": "d-ddcsindhupalchowk",
+   "area_and_border_offices": [],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-bahrabisemun",
+     "lg-melamchimun",
+     "lg-chautarasangachowkgadhimun"
+    ],
+    "Rural municipality": [
+     "lg-indrawatimun",
+     "lg-jugalmun",
+     "lg-tripurasundarimunsindhupalchowk",
+     "lg-panchpokharithangpalmun",
+     "lg-balephimun",
+     "lg-bhotekoshimun",
+     "lg-lisankhupakharmun",
+     "lg-sunkoshimunsindhupalchowk",
+     "lg-helambumun"
+    ]
+   }
+  },
+  {
+   "district": "Baglung",
+   "province": "Gandaki",
+   "district_office": "daobaglung",
+   "coordination_committee": "d-dccbaglung",
+   "area_and_border_offices": [
+    "d-iscburtiwang"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-baglungmun",
+     "lg-galkotmun",
+     "lg-jaiminimun",
+     "lg-dhorpatanmun"
+    ],
+    "Rural municipality": [
+     "lg-barengmun",
+     "lg-badigadmun",
+     "lg-nisikholamun",
+     "lg-tamankholamun",
+     "lg-kathekholamun",
+     "lg-tarakholamun"
+    ]
+   }
+  },
+  {
+   "district": "Gorkha",
+   "province": "Gandaki",
+   "district_office": "daogorkha",
+   "coordination_committee": "d-dccgorkha",
+   "area_and_border_offices": [
+    "d-iscsirdibas-moha"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-gorkhamun",
+     "lg-palungtarmun"
+    ],
+    "Rural municipality": [
+     "lg-ajirkotmun",
+     "lg-aarughatmun",
+     "lg-gandakimun",
+     "lg-chumanuwrimun",
+     "lg-dharchemun",
+     "lg-bhimsenthapamun",
+     "lg-shahidlakhanmun",
+     "lg-siranchowkmun",
+     "lg-barpaksulikotmun"
+    ]
+   }
+  },
+  {
+   "district": "Kaski",
+   "province": "Gandaki",
+   "district_office": "daokaski",
+   "coordination_committee": "d-dcckaski",
+   "area_and_border_offices": [
+    "d-aaolekhnaath-moha"
+   ],
+   "local_levels": {
+    "Metropolitan city": [
+     "pokhara"
+    ],
+    "Sub-metropolitan city": [],
+    "Municipality": [],
+    "Rural municipality": [
+     "lg-annapurnamunkaski",
+     "lg-machhapuchhremun",
+     "lg-madimunkaski",
+     "lg-rupamun"
+    ]
+   }
+  },
+  {
+   "district": "Lamjung",
+   "province": "Gandaki",
+   "district_office": "daolamjung",
+   "coordination_committee": "d-dcclamjung",
+   "area_and_border_offices": [],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-besishaharmun",
+     "lg-madhyanepalmun",
+     "lg-rainasmun",
+     "lg-sundarbazarmun"
+    ],
+    "Rural municipality": [
+     "lg-kwholasotharmun",
+     "lg-dudhpokharimun",
+     "lg-dordimun",
+     "lg-marsyangdimun"
+    ]
+   }
+  },
+  {
+   "district": "Manang",
+   "province": "Gandaki",
+   "district_office": "daomanang",
+   "coordination_committee": "d-dccmanang",
+   "area_and_border_offices": [],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [],
+    "Rural municipality": [
+     "lg-chamemun",
+     "lg-narpabhumimun",
+     "lg-nasonmun",
+     "lg-manangngisyangmun"
+    ]
+   }
+  },
+  {
+   "district": "Mustang",
+   "province": "Gandaki",
+   "district_office": "daomustang",
+   "coordination_committee": "d-dccmustang",
+   "area_and_border_offices": [
+    "d-aaolomanthang"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [],
+    "Rural municipality": [
+     "lg-gharapjhongmun",
+     "lg-thasangmun",
+     "lg-loghekardamodarkundamun",
+     "lg-lomanthangmun",
+     "lg-varagungmuktichhetramun"
+    ]
+   }
+  },
+  {
+   "district": "Myagdi",
+   "province": "Gandaki",
+   "district_office": "daomyagdi",
+   "coordination_committee": "d-dccmyagdi",
+   "area_and_border_offices": [],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-benimun"
+    ],
+    "Rural municipality": [
+     "lg-annapurnamunmyagdi",
+     "lg-dhawalagirimun",
+     "lg-mangalamun",
+     "lg-malikamunmyagdi",
+     "lg-raghugangamun"
+    ]
+   }
+  },
+  {
+   "district": "Nawalparasi (Bardaghat Susta East)",
+   "province": "Gandaki",
+   "district_office": "daonawalparasieast",
+   "coordination_committee": "d-dccnawalparasieast",
+   "area_and_border_offices": [],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-kawasotimun",
+     "lg-gaindakotmun",
+     "lg-devchulimun",
+     "lg-madhyabindumun"
+    ],
+    "Rural municipality": [
+     "lg-baudikalimun",
+     "lg-bulingtarmun",
+     "lg-binayitribenimun",
+     "lg-hupsekotmun"
+    ]
+   }
+  },
+  {
+   "district": "Parbat",
+   "province": "Gandaki",
+   "district_office": "daoparbat",
+   "coordination_committee": "d-dccparbat",
+   "area_and_border_offices": [
+    "d-aaohuwas"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-phalewasmun",
+     "lg-kushmamun"
+    ],
+    "Rural municipality": [
+     "lg-paiyunmun",
+     "lg-jaljalamun",
+     "lg-bihadimun",
+     "lg-mahashilamun",
+     "lg-modimun"
+    ]
+   }
+  },
+  {
+   "district": "Syangja",
+   "province": "Gandaki",
+   "district_office": "daosyangja",
+   "coordination_committee": "d-dccsyangja",
+   "area_and_border_offices": [
+    "d-aaowaling-moha"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-galyangmun",
+     "lg-chapakotmun",
+     "lg-putalibazarmun",
+     "lg-bheerkotmun",
+     "lg-walingmun"
+    ],
+    "Rural municipality": [
+     "lg-arjunchauparimun",
+     "lg-aandhikholamun",
+     "lg-kaligandakimunsyangja",
+     "lg-phedikholamun",
+     "lg-biruwamun",
+     "lg-harinasmun"
+    ]
+   }
+  },
+  {
+   "district": "Tanahun",
+   "province": "Gandaki",
+   "district_office": "daotanahu",
+   "coordination_committee": "d-dcctanahun",
+   "area_and_border_offices": [],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-bhanumun",
+     "lg-bhimadmun",
+     "lg-vyasmun",
+     "lg-shuklagandakimun"
+    ],
+    "Rural municipality": [
+     "lg-aanbookhairenimun",
+     "lg-rishingmun",
+     "lg-ghiringmun",
+     "lg-devghatmun",
+     "lg-myagdemun",
+     "lg-bandipurmun"
+    ]
+   }
+  },
+  {
+   "district": "Dailekh",
+   "province": "Karnali",
+   "district_office": "daodailekh",
+   "coordination_committee": "d-dccdailekh",
+   "area_and_border_offices": [
+    "d-aaodullu"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-aathabismun",
+     "lg-chamundabindrasainimun",
+     "lg-dullumun",
+     "lg-narayanmun"
+    ],
+    "Rural municipality": [
+     "lg-bhairabimun",
+     "lg-mahabumun",
+     "lg-naumulemun",
+     "lg-bhagawatimaimun",
+     "lg-dungeshwormun",
+     "lg-guransmun",
+     "lg-thantikandhmun"
+    ]
+   }
+  },
+  {
+   "district": "Dolpa",
+   "province": "Karnali",
+   "district_office": "daodolpa",
+   "coordination_committee": "d-dccdolpa",
+   "area_and_border_offices": [
+    "d-aaoilanarku",
+    "d-aaodho"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-tripurasundarimundolpa",
+     "lg-thulibherimun"
+    ],
+    "Rural municipality": [
+     "lg-dolpobuddhamun",
+     "lg-chharkatangsongmun",
+     "lg-shephoksundomun",
+     "lg-kaikemun",
+     "lg-jagdullamun",
+     "lg-mudkechulamun"
+    ]
+   }
+  },
+  {
+   "district": "Humla",
+   "province": "Karnali",
+   "district_office": "daohumla",
+   "coordination_committee": "d-dcchumla",
+   "area_and_border_offices": [
+    "d-aaosarkeghat-moha",
+    "d-aaosarkegad"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [],
+    "Rural municipality": [
+     "lg-adanchulimun",
+     "lg-kharpunathmun",
+     "lg-chankhelimun",
+     "lg-tajakotmun",
+     "lg-namkhamun",
+     "lg-sarkegadmun",
+     "lg-simkotmun"
+    ]
+   }
+  },
+  {
+   "district": "Jajarkot",
+   "province": "Karnali",
+   "district_office": "daojajarkot",
+   "coordination_committee": "d-dccjajarkot",
+   "area_and_border_offices": [
+    "d-aaochankheli-moha"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-bherimun",
+     "lg-chhedagadmun",
+     "lg-nalgaadmun"
+    ],
+    "Rural municipality": [
+     "lg-barekotmun",
+     "lg-kushemun",
+     "lg-junichaandemun",
+     "lg-shibalayamun"
+    ]
+   }
+  },
+  {
+   "district": "Jumla",
+   "province": "Karnali",
+   "district_office": "daojumla",
+   "coordination_committee": "d-dccjumla",
+   "area_and_border_offices": [],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-chandannathmun"
+    ],
+    "Rural municipality": [
+     "lg-tatopanimun",
+     "lg-patarasimun",
+     "lg-guthichaurmun",
+     "lg-sinjamun",
+     "lg-kankasundarimun",
+     "lg-himamun",
+     "lg-tilamun"
+    ]
+   }
+  },
+  {
+   "district": "Kalikot",
+   "province": "Karnali",
+   "district_office": "daokalikot",
+   "coordination_committee": "d-dcckalikot",
+   "area_and_border_offices": [],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-khandachakramun",
+     "lg-raskotmun",
+     "lg-tilagufamun"
+    ],
+    "Rural municipality": [
+     "lg-pachaljharanamun",
+     "lg-kalikamunkalikot",
+     "lg-mahawaimun",
+     "lg-sannitrivenimun",
+     "lg-palatamun",
+     "lg-naraharinathmun"
+    ]
+   }
+  },
+  {
+   "district": "Mugu",
+   "province": "Karnali",
+   "district_office": "daomugu",
+   "coordination_committee": "d-dccmugu",
+   "area_and_border_offices": [
+    "d-aaosorukot",
+    "d-aaokhatyad"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-chhayanathraramun"
+    ],
+    "Rural municipality": [
+     "lg-khatyadmun",
+     "lg-sorumun",
+     "lg-mugumkarmarongmun"
+    ]
+   }
+  },
+  {
+   "district": "Rukum West",
+   "province": "Karnali",
+   "district_office": "daorukumwest",
+   "coordination_committee": "d-ddcrukum",
+   "area_and_border_offices": [
+    "d-aaochaurjahari-moha"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-musikotmunrukum",
+     "lg-aathbiskotmun",
+     "lg-chaurjaharimun"
+    ],
+    "Rural municipality": [
+     "lg-trivenimunrukum",
+     "lg-banphikotmun",
+     "lg-sanibherimun"
+    ]
+   }
+  },
+  {
+   "district": "Salyan",
+   "province": "Karnali",
+   "district_office": "daosalyan",
+   "coordination_committee": "d-dccsalyan",
+   "area_and_border_offices": [
+    "d-aaotharmare"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-bagchaurmun",
+     "lg-bangadkupindemun",
+     "lg-shaaradamun"
+    ],
+    "Rural municipality": [
+     "lg-kapurkotmun",
+     "lg-kalimatimun",
+     "lg-kumakhmalikamun",
+     "lg-chhatreshworimun",
+     "lg-siddhakumakhmun",
+     "lg-trivenimunsalyan",
+     "lg-darmamun"
+    ]
+   }
+  },
+  {
+   "district": "Surkhet",
+   "province": "Karnali",
+   "district_office": "daosurkhet",
+   "coordination_committee": "d-ddcsurkhet",
+   "area_and_border_offices": [
+    "d-aaobabiyachour"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-gurbhakotmun",
+     "lg-panchapurimun",
+     "lg-bherigangamun",
+     "lg-lekbeshimun",
+     "lg-birendranagarmun"
+    ],
+    "Rural municipality": [
+     "lg-chingadmun",
+     "lg-chaukunemun",
+     "lg-barahatalmun",
+     "lg-simtamun"
+    ]
+   }
+  },
+  {
+   "district": "Bhojpur",
+   "province": "Koshi",
+   "district_office": "daobhojpur",
+   "coordination_committee": "d-dccbhojpur",
+   "area_and_border_offices": [
+    "d-aaodingla"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-bhojpurmun",
+     "lg-shadanandamun"
+    ],
+    "Rural municipality": [
+     "lg-arunmun",
+     "lg-aamchowkmun",
+     "lg-tyamkemaiyummun",
+     "lg-pauwadungmamun",
+     "lg-ramprasadraimun",
+     "lg-salpasilichhomun",
+     "lg-hatuwagadhimun"
+    ]
+   }
+  },
+  {
+   "district": "Dhankuta",
+   "province": "Koshi",
+   "district_office": "daodhankuta",
+   "coordination_committee": "d-dccdhankuta",
+   "area_and_border_offices": [
+    "d-aaorajarani"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-dhankutamun",
+     "lg-pakhribasmun",
+     "lg-mahalaxmimundhankuta"
+    ],
+    "Rural municipality": [
+     "lg-choubisemun",
+     "lg-chhatharjorpatimun",
+     "lg-sangurigadhimun",
+     "lg-shahidbhumimun"
+    ]
+   }
+  },
+  {
+   "district": "Ilam",
+   "province": "Koshi",
+   "district_office": "daoilam",
+   "coordination_committee": "d-dccilam",
+   "area_and_border_offices": [
+    "d-aaomangalbare-moha",
+    "d-baoilam"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-ilammun",
+     "lg-deumaimun",
+     "lg-maimun",
+     "lg-suryodayamun"
+    ],
+    "Rural municipality": [
+     "lg-chulachulimun",
+     "lg-phakphokthummun",
+     "lg-maijogmaimun",
+     "lg-mansebungmun",
+     "lg-rongmun",
+     "lg-sandakpurmun"
+    ]
+   }
+  },
+  {
+   "district": "Jhapa",
+   "province": "Koshi",
+   "district_office": "daojhapa",
+   "coordination_committee": "d-dccjhapa",
+   "area_and_border_offices": [
+    "d-aaogauriganj-moha",
+    "d-aaodamak"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-arjundharamun",
+     "lg-kankaimun",
+     "lg-gauradahamun",
+     "lg-damakmun",
+     "lg-birtamodmun",
+     "lg-bhadrapurmun",
+     "lg-mechinagarmun",
+     "lg-shivasatakshimun"
+    ],
+    "Rural municipality": [
+     "lg-kachankawalmun",
+     "lg-kamalmun",
+     "lg-gaurigunjmun",
+     "lg-jhapamun",
+     "lg-bahradashimun",
+     "lg-buddhashantimun",
+     "lg-haldibarimun"
+    ]
+   }
+  },
+  {
+   "district": "Khotang",
+   "province": "Koshi",
+   "district_office": "daokhotang",
+   "coordination_committee": "d-dcckhotang",
+   "area_and_border_offices": [
+    "d-aaokhotangbazar-moha",
+    "d-aaoyenselukharka-moha"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-rupakotmajhuwagadhimun",
+     "lg-halesituwachungmun"
+    ],
+    "Rural municipality": [
+     "lg-aiselukharkamun",
+     "lg-kepilasgadhimun",
+     "lg-khotehangmun",
+     "lg-jantedhungamun",
+     "lg-diprungchuichummamun",
+     "lg-rawabesimun",
+     "lg-barahapokharimun",
+     "lg-sakelamun"
+    ]
+   }
+  },
+  {
+   "district": "Morang",
+   "province": "Koshi",
+   "district_office": "daomorang",
+   "coordination_committee": "d-dccmorang",
+   "area_and_border_offices": [
+    "d-aaorangeli",
+    "d-aaourlabari"
+   ],
+   "local_levels": {
+    "Metropolitan city": [
+     "biratnagar"
+    ],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-urlabarimun",
+     "lg-patharishanishcharemun",
+     "lg-belbarimun",
+     "lg-rangelimun",
+     "lg-ratuwamaimun",
+     "lg-letangmun",
+     "lg-sunawarshimun",
+     "lg-sundarharaichamun"
+    ],
+    "Rural municipality": [
+     "lg-kataharimun",
+     "lg-kanepokharimun",
+     "lg-kerabarimun",
+     "lg-gramthanmun",
+     "lg-jahadamun",
+     "lg-dhanapalthanmun",
+     "lg-budhigangamunmorang",
+     "lg-miklajungmunmorang"
+    ]
+   }
+  },
+  {
+   "district": "Okhaldhunga",
+   "province": "Koshi",
+   "district_office": "daookhaldhunga",
+   "coordination_committee": "d-dccokhaldhunga",
+   "area_and_border_offices": [
+    "d-aaokhinjiphalate"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-siddhicharanmun"
+    ],
+    "Rural municipality": [
+     "lg-khijidembamun",
+     "lg-champadevimun",
+     "lg-chishankhugadhimun",
+     "lg-manebhanjyangmun",
+     "lg-molungmun",
+     "lg-likhumunokhaldhunga",
+     "lg-sunkoshimunokhaldhunga"
+    ]
+   }
+  },
+  {
+   "district": "Panchthar",
+   "province": "Koshi",
+   "district_office": "daopanchthar",
+   "coordination_committee": "d-ddcpanchthar",
+   "area_and_border_offices": [
+    "d-baopanchthar"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-phidimmun"
+    ],
+    "Rural municipality": [
+     "lg-yangwarakmunpanchthar",
+     "lg-tumwewamun",
+     "lg-miklajungmunpanchthar",
+     "lg-kummayakmun",
+     "lg-hilihangmun",
+     "lg-phalgunandamun",
+     "lg-phalelungmun"
+    ]
+   }
+  },
+  {
+   "district": "Sankhuwasabha",
+   "province": "Koshi",
+   "district_office": "daosankhuwasabha",
+   "coordination_committee": "d-dccsankhuwasabha",
+   "area_and_border_offices": [
+    "d-aaochainpur",
+    "d-baosankhuwasabha"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-khandbarimun",
+     "lg-chainpurmun",
+     "lg-madimun",
+     "lg-panchkhapanmun",
+     "lg-dharmadevimun"
+    ],
+    "Rural municipality": [
+     "lg-bhotkholamun",
+     "lg-silichongmun",
+     "lg-savapokharimun",
+     "lg-makalumun",
+     "lg-chichilamun"
+    ]
+   }
+  },
+  {
+   "district": "Solukhumbu",
+   "province": "Koshi",
+   "district_office": "daosolukhumbu",
+   "coordination_committee": "d-dccsolukhumbu",
+   "area_and_border_offices": [
+    "d-aaosotangbazar",
+    "d-baosolukhumbu"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-solududhkundamun"
+    ],
+    "Rural municipality": [
+     "lg-thulungdudhkoshimun",
+     "lg-likhupikemun",
+     "lg-nechasalyanmun",
+     "lg-sotangmun",
+     "lg-mahakulungmun",
+     "lg-khumbupasanglhamumun",
+     "lg-mapyadudhkoshimun"
+    ]
+   }
+  },
+  {
+   "district": "Sunsari",
+   "province": "Koshi",
+   "district_office": "daosunsari",
+   "coordination_committee": "",
+   "area_and_border_offices": [
+    "d-aaodharan-moha",
+    "d-aaoharinagara-moha"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [
+     "dharan",
+     "itahari"
+    ],
+    "Municipality": [
+     "lg-inaruwamun",
+     "lg-duhabimun",
+     "lg-ramdhunimun",
+     "lg-barahamun"
+    ],
+    "Rural municipality": [
+     "lg-koshimun",
+     "lg-gadhimun",
+     "lg-dewanganjmun",
+     "lg-barjumun",
+     "lg-harinagaramun",
+     "lg-bhokrahamun"
+    ]
+   }
+  },
+  {
+   "district": "Taplejung",
+   "province": "Koshi",
+   "district_office": "daotaplejung",
+   "coordination_committee": "d-ddctaplejung",
+   "area_and_border_offices": [
+    "d-baotaplejung"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-phunglingmun"
+    ],
+    "Rural municipality": [
+     "lg-maiwakholamun",
+     "lg-phaktanglungmun",
+     "lg-sirijanghamun",
+     "lg-mikwakholamun",
+     "lg-meringdenmun",
+     "lg-sidingbamun",
+     "lg-aathraitribenimun",
+     "lg-pathivarayangwarakmun"
+    ]
+   }
+  },
+  {
+   "district": "Terhathum",
+   "province": "Koshi",
+   "district_office": "daoterathum",
+   "coordination_committee": "d-dcctehrathum",
+   "area_and_border_offices": [
+    "d-aaosankrantibazar"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-laliguransmun",
+     "lg-myanglungmun"
+    ],
+    "Rural municipality": [
+     "lg-menchhayayemmun",
+     "lg-chhatharmun",
+     "lg-aathraimun",
+     "lg-phedapmun"
+    ]
+   }
+  },
+  {
+   "district": "Udayapur",
+   "province": "Koshi",
+   "district_office": "daoudayapur",
+   "coordination_committee": "d-dccudayapur",
+   "area_and_border_offices": [
+    "d-aaokatari"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-katarimun",
+     "lg-chaudandigadhimun",
+     "lg-triyugamun",
+     "lg-belakamun"
+    ],
+    "Rural municipality": [
+     "lg-udayapurgadhimun",
+     "lg-taplimun",
+     "lg-rautamaimun",
+     "lg-limchungbungmun"
+    ]
+   }
+  },
+  {
+   "district": "Arghakhanchi",
+   "province": "Lumbini",
+   "district_office": "daoarghakhanchi",
+   "coordination_committee": "",
+   "area_and_border_offices": [],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-arghakhanchi-1",
+     "lg-arghakhanchi-2",
+     "lg-arghakhanchi-3"
+    ],
+    "Rural municipality": [
+     "lg-arghakhanchi-4",
+     "lg-arghakhanchi-5",
+     "lg-arghakhanchi-6"
+    ]
+   }
+  },
+  {
+   "district": "Banke",
+   "province": "Lumbini",
+   "district_office": "daobanke",
+   "coordination_committee": "d-dccbanke",
+   "area_and_border_offices": [
+    "d-aaokohalpur-moha",
+    "d-aaonarainapur-moha"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [
+     "nepalgunj"
+    ],
+    "Municipality": [
+     "lg-kohalpurmun"
+    ],
+    "Rural municipality": [
+     "lg-khajuramun",
+     "lg-janakimunbanke",
+     "lg-duduwamun",
+     "lg-narainapurmun",
+     "lg-baijanathmun",
+     "lg-raptisonarimun"
+    ]
+   }
+  },
+  {
+   "district": "Bardiya",
+   "province": "Lumbini",
+   "district_office": "daobardiya",
+   "coordination_committee": "d-ddcbardiya",
+   "area_and_border_offices": [
+    "d-aaorajapur",
+    "d-aaobansgadhi"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-barbardiyamun",
+     "lg-thakurbabamun",
+     "lg-madhuwanmun",
+     "lg-rajapurmun",
+     "lg-bansgadhimun",
+     "lg-gulariyamun"
+    ],
+    "Rural municipality": [
+     "lg-geruwamun",
+     "lg-badhaiyatalmun"
+    ]
+   }
+  },
+  {
+   "district": "Dang",
+   "province": "Lumbini",
+   "district_office": "daodang",
+   "coordination_committee": "d-dccdang",
+   "area_and_border_offices": [
+    "d-aaotulsipur",
+    "d-aaolamahi"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [
+     "ghorahi",
+     "tulsipur"
+    ],
+    "Municipality": [
+     "lg-lamahimun"
+    ],
+    "Rural municipality": [
+     "lg-gadhawamun",
+     "lg-raptimundang",
+     "lg-bangalachulimun",
+     "lg-dangisharanmun",
+     "lg-shantinagarmun",
+     "lg-babaimun",
+     "lg-rajpurmundang"
+    ]
+   }
+  },
+  {
+   "district": "Gulmi",
+   "province": "Lumbini",
+   "district_office": "daogulmi",
+   "coordination_committee": "d-dccgulmi",
+   "area_and_border_offices": [],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-musikotmungulmi",
+     "lg-resungamun"
+    ],
+    "Rural municipality": [
+     "lg-ismamun",
+     "lg-kaligandakimungulmi",
+     "lg-gulmidarbarmun",
+     "lg-chandrakotmun",
+     "lg-chhatrakotmun",
+     "lg-dhurkotmun",
+     "lg-madanemun",
+     "lg-malikamungulmi",
+     "lg-rurumun",
+     "lg-satyawatimun"
+    ]
+   }
+  },
+  {
+   "district": "Kapilvastu",
+   "province": "Lumbini",
+   "district_office": "daokapilvastu",
+   "coordination_committee": "",
+   "area_and_border_offices": [
+    "d-aaochandrauta",
+    "d-aaobanganga"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-kapilvastu-1",
+     "lg-kapilvastu-2",
+     "lg-kapilvastu-3",
+     "lg-kapilvastu-4",
+     "lg-kapilvastu-5",
+     "lg-kapilvastu-6"
+    ],
+    "Rural municipality": [
+     "lg-kapilvastu-7",
+     "lg-kapilvastu-8",
+     "lg-kapilvastu-9",
+     "lg-kapilvastu-10"
+    ]
+   }
+  },
+  {
+   "district": "Nawalparasi (Bardaghat Susta West)",
+   "province": "Lumbini",
+   "district_office": "daonawalparasiwest",
+   "coordination_committee": "d-dccnawalparasiwest",
+   "area_and_border_offices": [
+    "d-aaosemari"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-bardaghatmun",
+     "lg-sunwalmun",
+     "lg-ramgrammun"
+    ],
+    "Rural municipality": [
+     "lg-palhinandanmun",
+     "lg-sarawalmun",
+     "lg-pratappurmun",
+     "lg-sustamun"
+    ]
+   }
+  },
+  {
+   "district": "Palpa",
+   "province": "Lumbini",
+   "district_office": "daopalpa",
+   "coordination_committee": "d-dccpalpa",
+   "area_and_border_offices": [
+    "d-aaorampur-moha"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-tansenmun",
+     "lg-rampurmun"
+    ],
+    "Rural municipality": [
+     "lg-tinaumun",
+     "lg-nisdimun",
+     "lg-purbakholamun",
+     "lg-baganaskalimun",
+     "lg-mathagadhimun",
+     "lg-rambhamun",
+     "lg-ribdikotmun",
+     "lg-rainadevichhaharamun"
+    ]
+   }
+  },
+  {
+   "district": "Pyuthan",
+   "province": "Lumbini",
+   "district_office": "daopyuthan",
+   "coordination_committee": "d-dccpyuthan",
+   "area_and_border_offices": [
+    "d-aaojaspur-moha"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-pyuthanmun",
+     "lg-swargadwarimun"
+    ],
+    "Rural municipality": [
+     "lg-jhimrukmun",
+     "lg-mallaranimun",
+     "lg-naubahinimun",
+     "lg-airawatimun",
+     "lg-mandavimun",
+     "lg-sarumaranimun",
+     "lg-gaumukhimun"
+    ]
+   }
+  },
+  {
+   "district": "Rolpa",
+   "province": "Lumbini",
+   "district_office": "daorolpa",
+   "coordination_committee": "d-dccrolpa",
+   "area_and_border_offices": [
+    "d-aaoghartigaun"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-rolpamun"
+    ],
+    "Rural municipality": [
+     "lg-trivenimunrolpa",
+     "lg-thabangmun",
+     "lg-paribartanmun",
+     "lg-madimunrolpa",
+     "lg-runtigadhimun",
+     "lg-lungrimun",
+     "lg-gangadevmun",
+     "lg-sunchhaharimun",
+     "lg-sunilsmritimun"
+    ]
+   }
+  },
+  {
+   "district": "Rukum East",
+   "province": "Lumbini",
+   "district_office": "daorukumeast",
+   "coordination_committee": "d-dccrukumeast",
+   "area_and_border_offices": [],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [],
+    "Rural municipality": [
+     "lg-puthauttargangamun",
+     "lg-bhumemun",
+     "lg-sisnemun"
+    ]
+   }
+  },
+  {
+   "district": "Rupandehi",
+   "province": "Lumbini",
+   "district_office": "daorupandehi",
+   "coordination_committee": "d-dccrupandehi",
+   "area_and_border_offices": [
+    "d-aaomajgawa",
+    "d-aaobutwal"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [
+     "butwal"
+    ],
+    "Municipality": [
+     "lg-siddharthanagarmun",
+     "lg-tilottamamun",
+     "lg-sainamainamun",
+     "lg-devdahamun",
+     "lg-lumbinisanskritikmun"
+    ],
+    "Rural municipality": [
+     "lg-sammarimaimun",
+     "lg-omsatiyamun",
+     "lg-mayadevimunrupandehi",
+     "lg-kotahimaimun",
+     "lg-gaidahawamun",
+     "lg-kanchanmun",
+     "lg-marchawarimun",
+     "lg-rohinimun",
+     "lg-shuddhodhanmunrupandehi",
+     "lg-siyarimun"
+    ]
+   }
+  },
+  {
+   "district": "Bara",
+   "province": "Madhesh",
+   "district_office": "daobara",
+   "coordination_committee": "d-dccbara",
+   "area_and_border_offices": [
+    "d-aaokolbi",
+    "d-aaosimara"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [
+     "kalaiya",
+     "jeetpursimara"
+    ],
+    "Municipality": [
+     "lg-kolhabimun",
+     "lg-nijgadhmun",
+     "lg-mahagadhimaimun",
+     "lg-simraungadhmun",
+     "lg-pachrautamun"
+    ],
+    "Rural municipality": [
+     "lg-aadarshakotwalmun",
+     "lg-karaiyamaimun",
+     "lg-devtalmun",
+     "lg-parwanipurmun",
+     "lg-prasaunimun",
+     "lg-phetamun",
+     "lg-baragadhimun",
+     "lg-suwarnamun",
+     "lg-bishrampurmun"
+    ]
+   }
+  },
+  {
+   "district": "Dhanusha",
+   "province": "Madhesh",
+   "district_office": "daodhanusha",
+   "coordination_committee": "d-dccdhanusha",
+   "area_and_border_offices": [
+    "d-aaoyadukuwa"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [
+     "janakpurdham"
+    ],
+    "Municipality": [
+     "lg-kshireshwornathmun",
+     "lg-ganeshmancharnathmun",
+     "lg-dhanushadhammun",
+     "lg-nagrainmun",
+     "lg-mithilamun",
+     "lg-bidehamun",
+     "lg-sabailamun",
+     "lg-shahidnagarmun",
+     "lg-kamalamun",
+     "lg-mithilabiharimun",
+     "lg-hansapurmun"
+    ],
+    "Rural municipality": [
+     "lg-aurahimundhanusha",
+     "lg-janaknandinimun",
+     "lg-bateshwormun",
+     "lg-mukhiyapattimusaharmiyamun",
+     "lg-laxminiyamun",
+     "lg-dhanaujimun"
+    ]
+   }
+  },
+  {
+   "district": "Mahottari",
+   "province": "Madhesh",
+   "district_office": "daomahotari",
+   "coordination_committee": "d-dccmahottari",
+   "area_and_border_offices": [
+    "d-aaoramgopalpur",
+    "d-aaobardibas",
+    "d-aaogaushala"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-matihanimun",
+     "lg-jaleshwarmun",
+     "lg-manarashiswamun",
+     "lg-balwamun",
+     "lg-loharpattimun",
+     "lg-bhagahamun",
+     "lg-ramgopalpurmun",
+     "lg-aurahimunmahottari",
+     "lg-gaushalamun",
+     "lg-bardibasmun"
+    ],
+    "Rural municipality": [
+     "lg-ekdaramun",
+     "lg-pipramun",
+     "lg-mahottarimun",
+     "lg-samsimun",
+     "lg-sonmamun"
+    ]
+   }
+  },
+  {
+   "district": "Parsa",
+   "province": "Madhesh",
+   "district_office": "daoparsa",
+   "coordination_committee": "d-dccparsa",
+   "area_and_border_offices": [
+    "d-aaosupouli"
+   ],
+   "local_levels": {
+    "Metropolitan city": [
+     "birgunj"
+    ],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-pokhariyamun",
+     "lg-parsagadhimun",
+     "lg-bahudarmaimun"
+    ],
+    "Rural municipality": [
+     "lg-chhipaharmaimun",
+     "lg-jagarnathpurmun",
+     "lg-dhobinimun",
+     "lg-pakahamainpurmun",
+     "lg-paterwasugaulimun",
+     "lg-bindabasinimun",
+     "lg-sakhuwaprasaunimun",
+     "lg-thorimun",
+     "lg-kalikamaimun",
+     "lg-jirabhawanimun"
+    ]
+   }
+  },
+  {
+   "district": "Rautahat",
+   "province": "Madhesh",
+   "district_office": "daorautahat",
+   "coordination_committee": "d-dccrautahat",
+   "area_and_border_offices": [
+    "d-aaochandranigahapur-moha",
+    "d-aaogaruda-moha"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-garudamun",
+     "lg-gaurmun",
+     "lg-chandrapurmun",
+     "lg-rajdevimun",
+     "lg-ishnathmun",
+     "lg-katahariyamun",
+     "lg-gadhimaimun",
+     "lg-gujaramun",
+     "lg-dewahigonahimun",
+     "lg-parohamun",
+     "lg-phatuwabijaypurmun",
+     "lg-baudhimaimun",
+     "lg-madhavnarayanmun",
+     "lg-maulapurmun",
+     "lg-rajpurmunrautahat",
+     "lg-brindawanmun"
+    ],
+    "Rural municipality": [
+     "lg-durgabhagawatimun",
+     "lg-yamunamaimun"
+    ]
+   }
+  },
+  {
+   "district": "Saptari",
+   "province": "Madhesh",
+   "district_office": "daosaptari",
+   "coordination_committee": "d-dccsaptari",
+   "area_and_border_offices": [
+    "d-aaobodebarsayan"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-kanchanrupmun",
+     "lg-khadakmun",
+     "lg-dakneshworimun",
+     "lg-rajbirajmun",
+     "lg-bodebarsainmun",
+     "lg-shambhunathmun",
+     "lg-surungamun",
+     "lg-hanumannagarkankalinimun",
+     "lg-saptakoshimun"
+    ],
+    "Rural municipality": [
+     "lg-agnisairkrishnasawaranmun",
+     "lg-chhinnamastamun",
+     "lg-tirahutmun",
+     "lg-tilathikoiladimun",
+     "lg-bishnupurmunsaptari",
+     "lg-rajgadhmun",
+     "lg-mahadevamun",
+     "lg-rupanimun",
+     "lg-balanbihulmun"
+    ]
+   }
+  },
+  {
+   "district": "Sarlahi",
+   "province": "Madhesh",
+   "district_office": "daosarlahi",
+   "coordination_committee": "d-dccsarlahi",
+   "area_and_border_offices": [
+    "d-aaobarhathwa",
+    "d-aaohariwan"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-ishworpurmun",
+     "lg-godaitamun",
+     "lg-malangwamun",
+     "lg-lalbandimun",
+     "lg-barhathwamun",
+     "lg-balramun",
+     "lg-bagmatimunsarlahi",
+     "lg-haripurmun",
+     "lg-harionmun",
+     "lg-haripurwamun",
+     "lg-kawilasimun"
+    ],
+    "Rural municipality": [
+     "lg-chakraghattamun",
+     "lg-chandranagarmun",
+     "lg-dhankaulmun",
+     "lg-brahmapurimun",
+     "lg-ramnagarmun",
+     "lg-bishnumun",
+     "lg-basbariyamun",
+     "lg-kaudenamun",
+     "lg-parsamun"
+    ]
+   }
+  },
+  {
+   "district": "Siraha",
+   "province": "Madhesh",
+   "district_office": "daosiraha",
+   "coordination_committee": "d-dccsiraha",
+   "area_and_border_offices": [
+    "d-aaolahan"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-kalyanpurmun",
+     "lg-golbazarmun",
+     "lg-dhangadhimaimun",
+     "lg-mirchaiyamun",
+     "lg-lahanmun",
+     "lg-sirahamun",
+     "lg-sukhipurmun",
+     "lg-karjanhamun"
+    ],
+    "Rural municipality": [
+     "lg-anarmamun",
+     "lg-aurahimunsiraha",
+     "lg-narahamun",
+     "lg-nawarajpurmun",
+     "lg-bariyapattimun",
+     "lg-bhagwanpurmun",
+     "lg-laxmipurpatarimun",
+     "lg-bishnupurmunsiraha",
+     "lg-sakhuwanankarkattimun"
+    ]
+   }
+  },
+  {
+   "district": "Achham",
+   "province": "Sudurpashchim",
+   "district_office": "daoachham",
+   "coordination_committee": "d-dccachham",
+   "area_and_border_offices": [
+    "d-aaobinayak"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-panchadewalbinayakmun",
+     "lg-sanfebagarmun",
+     "lg-kamalbazarmun",
+     "lg-mangalsenmun"
+    ],
+    "Rural municipality": [
+     "lg-ramaroshanmun",
+     "lg-turmakhadmun",
+     "lg-bannigadhijaygadhmun",
+     "lg-mellekhmun",
+     "lg-chaurpatimun",
+     "lg-dhakarimun"
+    ]
+   }
+  },
+  {
+   "district": "Baitadi",
+   "province": "Sudurpashchim",
+   "district_office": "daobaitadi",
+   "coordination_committee": "d-dccbaitadi",
+   "area_and_border_offices": [
+    "d-aaopurchaudi",
+    "d-aaomelauli"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-dasharathchandmun",
+     "lg-patanmun",
+     "lg-purchaudimun",
+     "lg-melaulimun"
+    ],
+    "Rural municipality": [
+     "lg-dilasainimun",
+     "lg-dogdakedarmun",
+     "lg-pancheshwormun",
+     "lg-shivanathmun",
+     "lg-sigasmun",
+     "lg-sunaryamun"
+    ]
+   }
+  },
+  {
+   "district": "Bajhang",
+   "province": "Sudurpashchim",
+   "district_office": "daobajhang",
+   "coordination_committee": "",
+   "area_and_border_offices": [],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-bajhang-1",
+     "lg-bajhang-2"
+    ],
+    "Rural municipality": [
+     "lg-bajhang-3",
+     "lg-bajhang-4",
+     "lg-bajhang-5",
+     "lg-bajhang-6",
+     "lg-bajhang-7",
+     "lg-bajhang-8",
+     "lg-bajhang-9",
+     "lg-bajhang-10",
+     "lg-bajhang-11",
+     "lg-bajhang-12"
+    ]
+   }
+  },
+  {
+   "district": "Bajura",
+   "province": "Sudurpashchim",
+   "district_office": "daobajura",
+   "coordination_committee": "d-dccbajura",
+   "area_and_border_offices": [
+    "d-aaokolti"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-trivenimunbajura",
+     "lg-badimalikamun",
+     "lg-budhigangamunbajura",
+     "lg-budhinandamun"
+    ],
+    "Rural municipality": [
+     "lg-himalimun",
+     "lg-chhededahamun",
+     "lg-swamikartikmun",
+     "lg-gaumulmun",
+     "lg-jagganathmun"
+    ]
+   }
+  },
+  {
+   "district": "Dadeldhura",
+   "province": "Sudurpashchim",
+   "district_office": "daodadeldhura",
+   "coordination_committee": "d-dccdadeldhura",
+   "area_and_border_offices": [
+    "d-aaojogbudha-moha"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-parshurammun",
+     "lg-amargadhimun"
+    ],
+    "Rural municipality": [
+     "lg-navadurgamun",
+     "lg-ajayamerumun",
+     "lg-bhageshwormun",
+     "lg-aalitalmun",
+     "lg-ganyapadhuramun"
+    ]
+   }
+  },
+  {
+   "district": "Darchula",
+   "province": "Sudurpashchim",
+   "district_office": "daodarchula",
+   "coordination_committee": "d-ddcdarchula",
+   "area_and_border_offices": [
+    "d-aaogokuleshwor",
+    "d-baodarchula"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-shailyashikharmun",
+     "lg-mahakalimun"
+    ],
+    "Rural municipality": [
+     "lg-marmamun",
+     "lg-apihimalmun",
+     "lg-malikarjunmun",
+     "lg-duhunmun",
+     "lg-naugadmun",
+     "lg-vyansmun",
+     "lg-lekammun"
+    ]
+   }
+  },
+  {
+   "district": "Doti",
+   "province": "Sudurpashchim",
+   "district_office": "daodoti",
+   "coordination_committee": "d-dccdoti",
+   "area_and_border_offices": [
+    "d-aaobipinagar"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-shikharmun",
+     "lg-dipayalsilgadhimun"
+    ],
+    "Rural municipality": [
+     "lg-bogatanmun",
+     "lg-badikedarmun",
+     "lg-purbichaukimun",
+     "lg-jorayalmun",
+     "lg-kisinghmun",
+     "lg-aadarshamun",
+     "lg-sayalmun"
+    ]
+   }
+  },
+  {
+   "district": "Kailali",
+   "province": "Sudurpashchim",
+   "district_office": "daokailali",
+   "coordination_committee": "d-dcckailali",
+   "area_and_border_offices": [
+    "d-aaosukhad",
+    "d-aaotikapur"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [
+     "dhangadhi"
+    ],
+    "Municipality": [
+     "lg-godawarimunkailali",
+     "lg-gaurigangamun",
+     "lg-ghodaghodimun",
+     "lg-tikapurmun",
+     "lg-bhajanimun",
+     "lg-lamkichuhamun"
+    ],
+    "Rural municipality": [
+     "lg-kailarimun",
+     "lg-churemun",
+     "lg-janakimunkailali",
+     "lg-joshipurmun",
+     "lg-bardgoriyamun",
+     "lg-mohanyalmun"
+    ]
+   }
+  },
+  {
+   "district": "Kanchanpur",
+   "province": "Sudurpashchim",
+   "district_office": "daokanchanpur",
+   "coordination_committee": "d-dcckanchanpur",
+   "area_and_border_offices": [
+    "d-aaotribhuwanbasti"
+   ],
+   "local_levels": {
+    "Metropolitan city": [],
+    "Sub-metropolitan city": [],
+    "Municipality": [
+     "lg-punarbasmun",
+     "lg-belaurimun",
+     "lg-krishnapurmun",
+     "lg-shuklaphantamun",
+     "lg-dodharachandanimun",
+     "lg-bedkotmun",
+     "lg-bheemdattamun"
+    ],
+    "Rural municipality": [
+     "lg-beldandimun",
+     "lg-laljhadimun"
+    ]
+   }
+  }
+ ]
+}

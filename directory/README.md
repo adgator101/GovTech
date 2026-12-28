@@ -9,13 +9,13 @@ GovTech Nepal is an independent community project. This is not a Government of N
 | Level | Listed | Read live | From an official list | Not confirmed |
 |---|---|---|---|---|
 | Federal government | 25 | 25 | 0 | 0 |
-| Departments, offices and missions abroad | 176 | 60 | 116 | 0 |
+| Departments, offices and missions abroad | 175 | 59 | 116 | 0 |
 | Commissions and constitutional bodies | 18 | 17 | 0 | 1 |
 | Authorities, regulators and services | 23 | 23 | 0 | 0 |
 | Provincial governments | 80 | 77 | 0 | 3 |
-| District offices | 229 | 77 | 152 | 0 |
+| District offices | 236 | 228 | 8 | 0 |
 | Local governments | 753 | 14 | 739 | 0 |
-| **Total** | **1304** | **293** | **1007** | **4** |
+| **Total** | **1310** | **443** | **863** | **4** |
 
 - **Read live**: the office's own site opened on the read date and the contacts were copied from it.
 - **From an official list**: the address, and for many local levels a phone and email, come from an official page that opened: the province portal for provincial ministries, a district office's or district coordination committee's site for that district's offices and local levels, the Bagmati and Koshi lists of local levels, and a ministry's own list or links for departments. The office's own site has not been read yet.
@@ -32,6 +32,9 @@ Ministry names follow the national portal, nepal.gov.np, as read on 28 Dec 2026.
 - `index.html`, `directory.css`, `directory.js`: the page. Every office is written into the HTML, so it reads without JavaScript; the script adds search, filters and the phone list view.
 - `data/directory.json`: the source of truth the page is built from.
 - `data/offices.csv`, `data/people.csv`, `data/phones.csv`: the same data as tables. `phones.csv` is the telephone directory.
+- `data/cards.json`, `data/cards.csv`: one card per office, every card with the same fields in the same order (see "One card for every office" below).
+- `data/districts.json`: for each of the 77 districts, its province, its district office, its coordination committee, its area and border administration offices and its local levels by kind. Use it for filters by district.
+- `data/changes.json`: offices that merged, moved to a new address, were renamed or changed an officer, each with the page that shows it.
 - `data/research/*.json`, `data/research/dao/*.jsonl`, `data/research/prov/*.jsonl`: what was read from each site, with the exact text each value came from. `spotcheck.json` is a second, independent read of 12 offices; all 12 matched.
 - `scripts/merge.py`: builds `data/` from `data/research/`.
 - `scripts/build.py`: builds `index.html` from `data/directory.json`.
@@ -43,6 +46,27 @@ python3 scripts/build.py
 python3 -m http.server 8000   # then open http://localhost:8000
 ```
 
+## One card for every office
+
+`data/cards.json` gives each of the offices the same card. A field with nothing confirmed is an empty string, never a guess.
+
+| Field | What it holds |
+|---|---|
+| `name`, `name_en`, `kind` | the office's name in Nepali and English, and what kind of office it is |
+| `location`, `location_from` | the address as the office writes it (`site`), or the district and province from the official list (`list`) |
+| `district`, `province` | for filters |
+| `phone`, `toll_free`, `fax`, `whatsapp`, `email`, `website` | the office's own lines, as written, up to three each; the full lists stay in `directory.json` |
+| `office_head`, `spokesperson`, `information_officer`, `grievance` | each with `name`, `title`, `phone`, `email`; `grievance` also has `url` for a complaint page |
+| `status`, `source`, `read_on` | how the entry was confirmed, the page it came from and the date |
+| `share_text` | the whole card as plain text, ready to copy or share in a message |
+
+## Checked a second time (28 Dec 2026, afternoon)
+
+- All 77 district administration offices were opened again and every stored phone, email and officer was compared with the staff page. 76 matched in full. Ramechhap had named a new information and complaints officer since the morning; the new name is shown.
+- 59 of 64 official pages that list a district's local levels were opened again and all 588 stored rows matched (name, website, email, phone). Five did not open: Sunsari, Kapilvastu, Arghakhanchi, Rukum West and Bajhang.
+- Added in the same pass: the own contact block of 72 district coordination committees (13 of them had no entry or no contact before), the staff pages of 79 area and border administration offices, and the fax line of the district offices that show one.
+- The numbers of each check are in `meta.second_read` in `data/directory.json`; what was read is in `data/research/verify/` and `data/research/aao/`.
+
 ## Not in yet
 
 - Contacts of 4 offices whose sites did not open: Muslim Commission; Office of the Province Head, Karnali Province; Ministry of Industry, Tourism, Forest and Environment, Karnali Province; Ministry of Internal Affairs and Law, Karnali Province.
@@ -50,6 +74,8 @@ python3 -m http.server 8000   # then open http://localhost:8000
 - Contacts of 116 departments, offices and missions abroad whose own sites were not read or did not open. They are listed with their websites.
 - Bodies that a ministry names without a website, such as land revenue offices and child correction homes, and the offices under ministries whose sites show no list of their bodies.
 - Karnali's province portal did not open, so the seven Karnali ministries found by search may not be the full set. Contacts of 2 provincial ministries are missing.
+- Contacts of 7 area administration offices whose own sites did not open. The district coordination committees of 5 districts, whose sites answer with an error: Arghakhanchi, Bajhang, Kapilvastu, Rukum West, Sunsari.
+- English names of local levels. They are listed with the Nepali name the official list gives.
 
 ## Corrections
 

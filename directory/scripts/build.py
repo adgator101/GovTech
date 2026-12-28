@@ -354,6 +354,11 @@ def main():
     n_local = sum(1 for o in offices if o["cat"] == "local")
     n_local_nosite = sum(1 for o in offices if o["cat"] == "local" and not o["website"])
     n_off_listed = sum(1 for o in offices if o["cat"] == "office" and o["status"] != "live")
+    n_area_closed = sum(1 for o in offices if o["cat"] == "district" and o["group"] != "District Coordination Committee" and o["status"] != "live")
+    _dcc = {o["district"]: o for o in offices if o["group"] == "District Coordination Committee"}
+    _closed = sorted(d for d, o in _dcc.items() if o["status"] != "live")
+    dcc_closed = ", ".join(_closed[:-1]) + (" and " if len(_closed) > 1 else "") + _closed[-1] if _closed else "none"
+    n_dcc_none = len({o["district"] for o in offices if o["group"] == "District Administration Office"} - set(_dcc))
     unc_names = "; ".join(E(o["name_en"]) for o in offices if o["status"] == "unconfirmed")
     n_local_contact = sum(1 for o in offices if o["cat"] == "local" and (o["phones"] or o["emails"]))
     n_pmin = sum(1 for o in offices if o["group"] == "Provincial ministry" and o["status"] != "live")
@@ -477,7 +482,8 @@ def main():
   <li>Websites and contacts of {n_local_nosite} local levels in Kapilvastu, Arghakhanchi and Bajhang. Their district coordination committee lists did not open, so they are listed by name from the district office's page. All 753 local levels are listed, {n_local_contact} with a phone or email.</li>
   <li>Contacts of {n_off_listed} departments, offices and missions abroad whose own sites were not read or did not open. They are listed with their websites.</li>
   <li>Bodies that a ministry names on its list without a website, such as land revenue offices and child correction homes, and the offices under the ministries whose sites show no list of their bodies.</li>
-  <li>Karnali's province portal did not open, so the seven Karnali ministries found by search may not be the full set.</li></ul>
+  <li>Karnali's province portal did not open, so the seven Karnali ministries found by search may not be the full set.</li>
+  <li>Contacts of {n_area_closed} area administration offices whose own sites did not open. The district coordination committees of Sunsari, Kapilvastu, Arghakhanchi, Rukum West and Bajhang, whose sites answer with an error.</li></ul>
   <p class="disc">GovTech Nepal is an independent community project. This is not a Government of Nepal website. Found a mistake or a change? Tell us on <a href="{GITHUB}" rel="noopener" target="_blank">GovTech Nepal's GitHub</a>.</p></div>
 </div></section>
 
