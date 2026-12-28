@@ -1,0 +1,34 @@
+/* GovTech Nepal landing page. Builds on directory/directory.css (tokens, top bar, hero, poll, footer). */
+.landing .hero{padding-bottom:2.6rem}
+.cta{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;font-weight:600;font-size:1rem;text-decoration:none;padding:.6rem 1.1rem;border-radius:999px;line-height:1.3;white-space:nowrap}
+.btn.primary{background:#DC143C;color:#fff}
+.btn.primary:hover{background:#B8102F}
+.btn.ghost{color:#F7F5F0;border:1.5px solid rgba(247,245,240,.45)}
+.btn.ghost:hover{border-color:#F7F5F0}
+.btn.line{color:var(--text);border:1.5px solid var(--line);background:var(--surface)}
+.btn.line:hover{border-color:var(--primary);color:var(--primary)}
+.work{padding:2.2rem 0 2.6rem}
+.feature{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--primary);border-radius:18px;padding:1.4rem 1.2rem 1.5rem;box-shadow:var(--shadow)}
+@media (min-width:760px){.feature{padding:2rem 2.2rem 2.1rem}}
+.f-head{display:flex;gap:1rem;align-items:flex-start}
+.tagline{font-size:.85rem;font-weight:600;color:var(--ok);display:flex;align-items:center;gap:.4rem;text-transform:uppercase;letter-spacing:.04em}
+.dot{width:.5rem;height:.5rem;border-radius:50%;background:#1E9E5A;display:inline-block}
+.feature h2{font-size:1.7rem;line-height:1.15;font-weight:700;margin-top:.15rem}
+@media (min-width:760px){.feature h2{font-size:2.1rem}}
+.f-ne{color:var(--muted);font-size:1.05rem;margin-top:.3rem}
+.f-lead{font-size:1.08rem;max-width:62ch;margin-top:1rem}
+.f-stats{display:flex;flex-wrap:wrap;margin-top:1.2rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.f-stats li{flex:1 1 40%;padding:.8rem .2rem .9rem}
+@media (min-width:760px){.f-stats li{flex:1 1 0}}
+.f-stats b{display:block;font-family:Khand,Mukta,sans-serif;font-weight:500;font-size:2.3rem;line-height:1;color:var(--primary)}
+.f-stats span{display:block;font-size:.9rem;color:var(--muted);margin-top:.2rem}
+.levels{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:.6rem;margin-top:1.2rem}
+.lv{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:var(--text);border:1px solid var(--line);border-radius:12px;padding:.55rem .7rem;background:var(--bg-alt)}
+.lv:hover{border-color:var(--primary)}
+.lv b{display:block;font-weight:600;line-height:1.25}
+.lv i{display:block;font-style:normal;font-size:.88rem;color:var(--muted);line-height:1.35}
+.lv .n{margin-left:auto;font-family:Khand,Mukta,sans-serif;font-size:1.35rem;color:var(--primary)}
+.landing .poll{border-bottom:1px solid var(--line)}
+.landing .about{border-top:0;padding:2rem 0 2.4rem}
+.landing .disc{max-width:80ch}

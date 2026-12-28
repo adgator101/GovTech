@@ -226,8 +226,35 @@ td.num{font-weight:600;white-space:nowrap}
 .k-hotline{background:#FCE4E9;color:#8E0E25}.k-officer{background:var(--bg-alt);color:var(--muted)}
 tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
 
+/* poll */
+.poll-link{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.1rem;padding:.45rem .9rem;border-radius:999px;background:#DC143C;color:#fff;
+  text-decoration:none;font-weight:600;font-size:.98rem;line-height:1.35}
+.poll-link:hover{background:#B8102F}
+.poll{background:var(--bg);border-top:1px solid var(--line);padding:2.4rem 0 2.2rem}
+.eyebrow.dark{color:var(--muted)}
+.poll h2{font-size:1.6rem;line-height:1.2;font-weight:700;max-width:26ch}
+.poll-ne{color:var(--muted);font-size:1.08rem;margin-top:.35rem}
+.popts{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:.7rem;margin-top:1.3rem}
+.popt{display:flex;align-items:center;gap:.8rem;border:1px solid var(--line);border-radius:var(--r);padding:.75rem .8rem;background:var(--surface);min-width:0}
+.c-poll{color:var(--primary);background:var(--tint)}
+.pinfo{flex:1 1 0;min-width:0}
+.pinfo b{display:block;font-weight:600;line-height:1.3}
+.pinfo [lang=ne]{display:block;font-size:.9rem;color:var(--muted);line-height:1.4}
+.pbar{height:6px;border-radius:999px;background:var(--tint);margin-top:.4rem;overflow:hidden;display:none}
+.pbar i{display:block;height:100%;width:0;background:var(--accent);border-radius:999px;transition:width .5s ease}
+.poll.loaded .pbar{display:block}
+.pcount{font-family:Khand,Mukta,sans-serif;font-weight:500;font-size:1.5rem;line-height:1;min-width:1.6ch;text-align:right}
+.pcount small{display:block;font-family:Mukta,sans-serif;font-size:.72rem;font-weight:500;color:var(--muted)}
+.pvote{flex:none;display:inline-flex;align-items:center;gap:.35rem;font-weight:600;font-size:.95rem;text-decoration:none;padding:.4rem .8rem;border-radius:999px;
+  background:var(--primary);color:var(--on-primary)}
+.pvote:hover{filter:brightness(1.1)}
+.phow{display:flex;gap:.5rem;align-items:flex-start;font-size:.92rem;color:var(--muted);margin-top:1rem;max-width:80ch}
+.phow .i{margin-top:.2em}
+@media (max-width:380px){.popts{grid-template-columns:1fr}}
+
 /* about, data, footer */
-.about{margin-top:3rem;background:var(--bg);border-top:1px solid var(--line);padding:2.4rem 0}
+.about{background:var(--bg);border-top:1px solid var(--line);padding:2.4rem 0}
+#cards,.phones-view{padding-bottom:3rem}
 .cols{display:grid;gap:2rem}
 @media (min-width:860px){.cols{grid-template-columns:1.2fr 1fr}}
 .about h2,.data h2{font-size:1.35rem;font-weight:600;margin-bottom:.6rem}

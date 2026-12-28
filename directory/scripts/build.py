@@ -66,6 +66,14 @@ ICON = {
     "alert": svg('<path d="M12 4 3 19.500h18L12 4z"/><path d="M12 10v4.500"/><path d="M12 17v.2"/>'),
     "ext": svg('<path d="M9 6.500H6.500v11h11V15"/><path d="M13 5.500h5.500V11"/><path d="m18.500 5.500-7 7"/>'),
     "moon": svg('<path d="M20 14.500A8 8 0 1 1 9.500 4a6.500 6.500 0 0 0 10.500 10.500z"/>'),
+    "p-app": svg('<rect x="7" y="2.5" width="10" height="19" rx="2.2"/><rect x="9.5" y="7" width="5" height="4.5" rx=".8"/><path d="M9.5 14.5h5M11 18.5h2"/>'),
+    "p-passport": svg('<rect x="5.5" y="3" width="13" height="18" rx="2"/><circle cx="12" cy="10" r="3.4"/><path d="M8.6 10h6.8M12 6.6c1.3 1.2 1.3 5.6 0 6.8M12 6.6c-1.3 1.2-1.3 5.6 0 6.8M9 17h6"/>'),
+    "p-licence": svg('<rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="8.5" cy="11" r="1.8"/><path d="M5.8 15.5a2.8 2.8 0 0 1 5.4 0M14 10h4M14 13.5h4"/>'),
+    "p-tax": svg('<path d="M6.5 3h11v18l-2.7-1.6L12 21l-2.8-1.6L6.5 21V3z"/><path d="m9.5 13.5 5-5"/><path d="M9.7 8.7h.1M14.2 13.3h.1"/>'),
+    "p-land": svg('<path d="M3.5 18.5 7 8l5 2.5L16.5 6l4 12.5h-17z"/><path d="M7 8l2.5 10.5M12 10.5l1.5 8M16.5 6 15 18.5"/>'),
+    "p-pay": svg('<rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><path d="M14 14h2.5v2.5M20 14v6h-3.5M14 20v-1"/>'),
+    "p-other": svg('<circle cx="12" cy="12" r="8.5"/><path d="M12 8v8M8 12h8"/>'),
+    "thumb": svg('<path d="M7.5 11v9H4.500v-9h3z"/><path d="M7.5 11l3.500-7a2 2 0 0 1 2.500 2.200L13 10h5.300a1.800 1.800 0 0 1 1.700 2.300l-1.800 6.200a2 2 0 0 1-1.900 1.500H7.5"/>'),
     "download": svg('<path d="M12 4v11"/><path d="m7.500 11 4.500 4.500 4.500-4.500"/><path d="M5 19.500h14"/>'),
 }
 # tidy the path numbers written above with padded decimals
@@ -286,7 +294,37 @@ def phone_rows(offices):
     return rows
 
 
+def poll_section():
+    """The poll block. Votes live on GitHub issues (a thumbs-up each); the page never invents a count."""
+    path = os.path.join(ROOT, "data", "poll.json")
+    if not os.path.exists(path):
+        return "", ""
+    with open(path, encoding="utf-8") as f:
+        p = json.load(f)
+    if not all(o.get("issue") for o in p["options"]):
+        return "", ""  # no real place to vote yet: show no poll at all
+    tiles = []
+    for o in p["options"]:
+        url = f'https://github.com/{p["repo"]}/issues/{int(o["issue"])}'
+        tiles.append(f'<li class="popt" data-issue="{int(o["issue"])}"><span class="ico c-poll">{ICON[o["icon"]]}</span>'
+                     f'<div class="pinfo"><b>{E(o["label"])}</b><span lang="ne">{E(o["label_ne"])}</span>'
+                     f'<div class="pbar" aria-hidden="true"><i></i></div></div>'
+                     f'<span class="pcount" aria-live="polite"></span>'
+                     f'<a class="pvote" href="{E(url)}" rel="noopener" target="_blank">{ICON["thumb"]}Vote<span class="sr"> for {E(o["label"])} on GitHub</span></a></li>')
+    sec = (f'<section class="poll" id="poll" data-repo="{E(p["repo"])}" data-label="{E(p["label"])}"><div class="wrap">'
+           f'<p class="eyebrow dark">Poll <span lang="ne">मतदान</span></p>'
+           f'<h2>{E(p["question"])}</h2><p class="poll-ne" lang="ne">{E(p["question_ne"])}</p>'
+           f'<ul class="popts">{"".join(tiles)}</ul>'
+           f'<p class="phow">{ICON["info"]}<span>To vote, open your choice and give it a thumbs-up on GitHub. You need a GitHub account. Please pick one. '
+           f'<span id="pstate">Open an option to see its votes.</span></span></p>'
+           f'</div></section>')
+    teaser = f'<a class="poll-link" href="#poll">{ICON["thumb"]}<span>Poll: {E(p["question"])}</span></a>'
+    return sec, teaser
+
+
 def main():
+    POLL, POLL_TEASER = poll_section()
+    POLL_JS = '<script src="poll.js" defer></script>' if POLL else ""
     with open(os.path.join(ROOT, "data", "directory.json"), encoding="utf-8") as f:
         data = json.load(f)
     meta, offices = data["meta"], data["offices"]
@@ -351,6 +389,7 @@ def main():
     <p class="h1-ne" lang="ne">नेपाल सरकारका कार्यालय, सम्पर्क व्यक्ति र टेलिफोन निर्देशिका</p>
     <p class="lead">Websites, phone numbers, spokespersons, information officers, complaint channels and social media of government offices, copied from each office's own site.</p>
     <p class="checked">{ICON["check"]}Checked on {read_on}. Officers change often, so confirm on the office's site before you rely on a name.</p>
+    {POLL_TEASER}
   </div>
   <div class="hero-art" aria-hidden="true">
     <svg viewBox="0 0 360 250" fill="none" stroke-linecap="round" stroke-linejoin="round">
@@ -402,6 +441,8 @@ def main():
   <tbody>{"".join(prows)}</tbody></table></div>
 </section>
 
+{POLL}
+
 <section class="about" id="about"><div class="wrap cols">
   <div><h2>How this directory was made</h2>
   <p>Each contact here was copied from the office's own website, opened live on {read_on}. Nothing was filled in from memory or from other directories. Where an office's site did not open from our reader, the office is still listed, marked <b>Not confirmed</b>, and shows no contact.</p>
@@ -426,7 +467,7 @@ def main():
   <p>GovTech Nepal · Gati <span class="sep">|</span> Niraj Bhusal</p>
   <p class="muted">Checked {read_on}. Open-source technology for public service.</p>
 </div></footer>
-<script src="directory.js" defer></script>
+<script src="directory.js" defer></script>{POLL_JS}
 </body>
 </html>
 '''
