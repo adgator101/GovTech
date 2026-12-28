@@ -93,10 +93,10 @@ CATS = [
     ("federal", "Federal", "संघ", "Federal government", "President, Prime Minister's Office, the 17 ministries, Parliament and the courts."),
     ("commission", "Commissions", "आयोग", "Commissions and constitutional bodies", "Lok Sewa, Election Commission, CIAA and the other constitutional and national commissions."),
     ("authority", "Authorities", "प्राधिकरण", "Authorities, regulators and services", "Nepal Rastra Bank, SEBON, other regulators, funds, and the departments people contact most."),
-    ("office", "Departments", "विभाग", "Departments and offices", "Departments, boards, centres and companies that a ministry or the Supreme Court links on its own site. A link there does not always mean the office works under that ministry."),
+    ("office", "Departments", "विभाग", "Departments and offices", "Departments, offices, boards, companies and missions abroad. A group named Under a ministry comes from that ministry's own list of its bodies. A group named Linked by comes from links on a home page, which does not always mean the office works under that ministry."),
     ("province", "Provinces", "प्रदेश", "Provincial governments", "Chief Minister's Office, ministries, assembly and public service commission of each of the seven provinces."),
     ("district", "Districts", "जिल्ला", "District offices", "The 77 District Administration Offices, each read on its own site, with the coordination committees and area offices they link. Grouped by province."),
-    ("local", "Local", "स्थानीय तह", "Local governments", "Metropolitan cities, municipalities and rural municipalities. Larger cities were read on their own sites. The rest come from Bagmati Province's list and each district coordination committee's list, with the phone and email those lists give."),
+    ("local", "Local", "स्थानीय तह", "Local governments", "All 753 metropolitan cities, municipalities and rural municipalities. Larger cities were read on their own sites. The rest come from official lists: Bagmati and Koshi provinces, district coordination committees and district offices, with the phone and email those lists give."),
 ]
 CAT_WORDS = {"office": "department office विभाग कार्यालय", "federal": "federal संघ", "commission": "commission आयोग", "authority": "authority regulator प्राधिकरण", "province": "province provincial प्रदेश",
              "district": "district जिल्ला dao cdo", "local": "local city municipality नगरपालिका स्थानीय"}
@@ -163,7 +163,10 @@ def card(o, read_on):
         parts.append(f'<p class="line web">{ICON["globe"]}<a href="{E(w)}" rel="noopener nofollow" target="_blank">{E(host(w))}</a></p>')
     if o["status"] == "unconfirmed":
         parts.append('<p class="why">This site did not open, so the address comes from a web search and no contact is shown yet.</p>')
-    if o["status"] == "listed" and o["found_via"].startswith("web search"):
+    if o["status"] == "listed" and not w:
+        src = re.sub(r"^named on ", "", o["found_via"])
+        parts.append(f'<p class="why">Named on <a href="{E(safe_href(src))}" rel="noopener nofollow" target="_blank">{E(host(src))}</a>. Its website and contact are not confirmed yet.</p>')
+    elif o["status"] == "listed" and o["found_via"].startswith("web search"):
         parts.append('<p class="why">The site opened on the read date. Its contacts have not been read yet.</p>')
     elif o["status"] == "listed" and not (o["phones"] or o["emails"]):
         src = re.sub(r"^(linked from|listed on) ", "", o["found_via"])
@@ -237,11 +240,14 @@ def card(o, read_on):
         parts.append(f'<p class="src">Read on the office\'s own site, {nice_date(o["read_on"])}.</p>')
     # extra search words that are not in the card's own text (directory.js searches the card text plus these)
     blob = " ".join(x for x in [o["group"], o["province"], PROVINCE_NE.get(o["province"], ""), o["district"], CAT_WORDS.get(o["cat"], ""), o.get("keywords", "")] if x).lower()
+    if o["name_ne"] == o["name_en"]:  # the office's site gives its name in English only
+        names = f'<h4>{E(o["name_en"])}</h4>'
+    else:
+        names = f'<h4 lang="ne">{E(o["name_ne"])}</h4><p class="en">{E(o["name_en"])}{tr}</p>'
     compact = " compact" if o["status"] != "live" and not (o["phones"] or o["emails"]) else ""
     return (f'<article class="card s-{o["status"]}{compact}" id="o-{E(o["id"])}" data-cat="{o["cat"]}" data-prov="{E(o["province"])}" '
             f'data-status="{o["status"]}" data-k="{E(blob)}">'
-            f'<header><span class="ico c-{o["cat"]}">{ICON[o["cat"]]}</span><div class="names"><h4 lang="ne">{E(o["name_ne"])}</h4>'
-            f'<p class="en">{E(o["name_en"])}{tr}</p></div></header>'
+            f'<header><span class="ico c-{o["cat"]}">{ICON[o["cat"]]}</span><div class="names">{names}</div></header>'
             f'<p class="pill p-{o["status"]}">{ICON[st_icon]}{st_label}</p>{"".join(parts)}</article>')
 
 
@@ -258,6 +264,9 @@ def group_blocks(cat, offices):
                 sub.sort(key=lambda o: order.index(o["group"]))  # a stable sort: offices keep their district order inside each kind
             title = f'{p} Province <span lang="ne">{PROVINCE_NE[p]} प्रदेश</span>'
             out.append((title, sub))
+        rest = [o for o in offices if o["province"] not in PROVINCES]
+        if rest:
+            out.append(("District not stated on the official list", rest))
     else:
         order = GROUP_ORDER.get(cat) or list(dict.fromkeys(o["group"] for o in offices))  # no fixed order: groups as they first appear
         for g in order:
@@ -343,6 +352,8 @@ def main():
     n_unc = sum(1 for o in offices if o["status"] == "unconfirmed")
     prows = phone_rows(offices)
     n_local = sum(1 for o in offices if o["cat"] == "local")
+    n_local_nosite = sum(1 for o in offices if o["cat"] == "local" and not o["website"])
+    n_off_listed = sum(1 for o in offices if o["cat"] == "office" and o["status"] != "live")
     unc_names = "; ".join(E(o["name_en"]) for o in offices if o["status"] == "unconfirmed")
     n_local_contact = sum(1 for o in offices if o["cat"] == "local" and (o["phones"] or o["emails"]))
     n_pmin = sum(1 for o in offices if o["group"] == "Provincial ministry" and o["status"] != "live")
@@ -463,9 +474,10 @@ def main():
   <p>Ministry names follow the national portal, nepal.gov.np, as read on {read_on}. District offices follow the Ministry of Home Affairs list, and each was read on its own staff page. Entries marked <b>From official list</b> come from an official page named on the card: a district office, a province or a ministry.</p></div>
   <div><h2>What is not in yet</h2>
   <ul class="todo"><li>Contacts of the {n_unc} offices whose sites did not open: {unc_names}.</li>
-  <li>{"About " + str(753 - n_local) + " of the 753 local levels" if n_local < 753 else "Some local levels may be missing or doubled"}. The federal list did not open, so local levels come from Bagmati Province's own list and from each district coordination committee's list: {n_local} entries, {n_local_contact} of them with a phone or email. The lists of Sunsari, Kapilvastu, Arghakhanchi, Rukum West and Bajhang did not open.</li>
-  <li>Contacts of {n_pmin} provincial ministries whose sites were not read. Karnali's ministries are not listed, because the province's site links none.</li>
-  <li>Contacts of the departments and offices that ministries link. They are listed with their websites only.</li></ul>
+  <li>Websites and contacts of {n_local_nosite} local levels in Kapilvastu, Arghakhanchi and Bajhang. Their district coordination committee lists did not open, so they are listed by name from the district office's page. All 753 local levels are listed, {n_local_contact} with a phone or email.</li>
+  <li>Contacts of {n_off_listed} departments, offices and missions abroad whose own sites were not read or did not open. They are listed with their websites.</li>
+  <li>Bodies that a ministry names on its list without a website, such as land revenue offices and child correction homes, and the offices under the ministries whose sites show no list of their bodies.</li>
+  <li>Karnali's province portal did not open, so the seven Karnali ministries found by search may not be the full set.</li></ul>
   <p class="disc">GovTech Nepal is an independent community project. This is not a Government of Nepal website. Found a mistake or a change? Tell us on <a href="{GITHUB}" rel="noopener" target="_blank">GovTech Nepal's GitHub</a>.</p></div>
 </div></section>
 

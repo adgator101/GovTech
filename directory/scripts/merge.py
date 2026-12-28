@@ -262,7 +262,7 @@ INVISIBLE = re.compile("[\u200b\u200e\u200f\u202a-\u202e\u2066-\u2069\ufeff]")
 
 def num(s):
     """A number as written, minus characters nobody can see (some sites carry them inside a number)."""
-    return clean(INVISIBLE.sub("", s or ""))
+    return clean(INVISIBLE.sub("", s or "")).replace("\u2014", "-").replace("\u2013", "-")  # long dashes inside a number become a hyphen
 
 
 def norm_url(u):
@@ -326,7 +326,8 @@ def base(o, cat, group, name_en_fallback):
         rec["phones"] = [{"label": clean(p.get("label")), "number": num(p.get("number")), "tel": tel_href(num(p.get("number")))}
                          for p in o.get("phones", []) if num(p.get("number"))]
         rec["emails"] = [{"label": clean(e.get("label")), "email": clean(e.get("email"))}
-                         for e in o.get("emails", []) if MAIL_OK.match(clean(e.get("email"))) and not BAD_EMAIL.search(clean(e.get("email")))]
+                         for e in o.get("emails", []) if MAIL_OK.match(clean(e.get("email"))) and not BAD_EMAIL.search(clean(e.get("email")))
+                         and not ("सदस्य" in clean(e.get("label")) and PERSONAL_MAIL.search(clean(e.get("email"))))]
     if live:
         rec["fax"] = clean(o.get("fax"))
         for p in o.get("toll_free", []):
@@ -334,7 +335,8 @@ def base(o, cat, group, name_en_fallback):
             if not n:
                 continue
             line = {"label": clean(p.get("label")), "number": n, "tel": tel_href(n)}
-            if n.translate(DEV).lstrip("+").startswith("1"):
+            digits = re.sub(r"\D", "", n.translate(DEV))
+            if digits.startswith("1") and (len(digits) <= 5 or len(digits) >= 10):
                 rec["toll_free"].append(line)
             else:  # the site marks an ordinary landline or mobile as toll-free or hotline: shown as a plain line with the site's own label
                 line["label"] = line["label"] or "टोल फ्री"
@@ -385,6 +387,7 @@ LOCAL_KIND = [
 ]
 ROLE_MAP = {"chief_district_officer": "office_head", "complaints_officer": "grievance_officer"}
 # a mail address the site itself writes with a spelling slip is left out, with a note, so nobody writes to a wrong domain
+PERSONAL_MAIL = re.compile(r"@(gmail|yahoo|hotmail|outlook)\.")  # a member's personal address is left out; office and officer addresses stay
 BAD_EMAIL = re.compile(r"@gmial\.com$|@gamil\.com$|\.gov\.no$")
 MAIL_OK = re.compile(r"^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$")
 
@@ -445,7 +448,16 @@ NEW_PMIN_EN = {
     ("Madhesh", "mossw"): "Ministry of Sports and Social Welfare",
     ("Sudurpashchim", "moial"): "Ministry of Internal Affairs and Law", ("Sudurpashchim", "mosd"): "Ministry of Social Development",
     ("Sudurpashchim", "molmac"): "Ministry of Land Management, Agriculture and Cooperatives",
+    ("Karnali", "moeap"): "Ministry of Economic Affairs and Planning", ("Karnali", "mosd"): "Ministry of Social Development",
+    ("Karnali", "mopiud"): "Ministry of Physical Infrastructure and Urban Development",
+    ("Karnali", "mowred"): "Ministry of Water Resources and Energy Development",
+    ("Karnali", "molmac"): "Ministry of Land Management, Agriculture and Cooperatives",
+    ("Karnali", "moitfe"): "Ministry of Industry, Tourism, Forest and Environment",
+    ("Karnali", "moial"): "Ministry of Internal Affairs and Law",
 }
+# addresses that an official page links and that answer with "not found" or a certificate warning, replaced by the working address of the same site
+ADDRESS_FIX = {"dri.gov.np": "https://dri.gov.np/", "nepalconsular.gov.np": "https://nepalconsular.gov.np/", "neb.gov.np": "https://neb.gov.np/"}
+FOOTER_HEAD = re.compile(r"महत्त्वपूर्ण लि")  # a site's footer block of general links: not a statement that the body is under the ministry
 # unofficial English names of offices that ministries link, keyed by host
 LINKED_EN = {
     "nepaltrust.gov.np": "Office of Nepal Trust", "ppmo.gov.np": "Public Procurement Monitoring Office",
@@ -485,12 +497,45 @@ LINKED_EN = {
     "nepalbarcouncil.org.np": "Nepal Bar Council", "njanepal.org.np": "National Judicial Academy",
     "nepalhajj.moha.gov.np": "Secretariat of the Nepal Hajj Committee", "donc.moha.gov.np": "Department of Narcotics Control",
     "aljc.moha.gov.np": "Inquiry Commission on Unfair Transactions (Meter Interest), 2079",
+    "doaa.gov.np": "Department of Ayurveda and Alternative Medicine", "dda.gov.np": "Department of Drug Administration",
+    "heoc.gov.np": "Health Emergency and Disaster Management Unit", "postalservice.gov.np": "Department of Postal Services",
+    "doinepal.gov.np": "Department of Information and Broadcasting", "dop.gov.np": "Department of Printing",
+    "presscouncilnepal.gov.np": "Press Council Nepal", "rss.com.np": "Rastriya Samachar Samiti (National News Agency)",
+    "gorkhapatra.org.np": "Gorkhapatra Corporation", "psbnepal.gov.np": "Public Service Broadcasting Nepal",
+    "ntv.org.np": "Nepal Television", "radionepal.gov.np": "Radio Broadcasting Service Development Committee (Radio Nepal)",
+    "film.gov.np": "Film Development Board", "spc.gov.np": "Security Printing Development Committee", "adboard.gov.np": "Advertisement Board",
+    "dudbc.gov.np": "Department of Urban Development and Building Construction", "utkhpl.org.np": "Upper Tamakoshi Hydropower Limited",
+    "doind.gov.np": "Department of Industry", "doc.gov.np": "Department of Commerce, Supplies and Consumer Protection",
+    "nbsm.gov.np": "Nepal Bureau of Standards and Metrology", "dmgnepal.gov.np": "Department of Mines and Geology",
+    "mcsipc.gov.np": "Micro, Cottage and Small Industries Promotion Centre", "hetaudacement.org.np": "Hetauda Cement Industry Limited",
+    "tepc.gov.np": "Trade and Export Promotion Centre", "ucil.org.np": "Udayapur Cement Industry Limited", "nal.com.np": "Nepal Aushadhi Limited",
+    "dicl.org.np": "Dhaubadi Iron Company Limited", "idm.org.np": "Industrial District Management Limited",
+    "iedi.org.np": "Industrial Enterprise Development Institute", "nepaltransit.gov.np": "Nepal Transit and Warehousing Company Limited",
+    "fmtc.org.np": "Food Management and Trading Company Limited", "noc.org.np": "Nepal Oil Corporation",
+    "stcnepal.com": "Salt Trading Corporation Limited", "nitdb.gov.np": "Nepal Intermodal Transport Development Board",
+    "seznepal.gov.np": "Special Economic Zone Authority, Nepal", "narchives.gov.np": "National Archives",
+    "hanumandhokamuseum.gov.np": "Hanuman Dhoka Palace Museum", "nationalmuseum.gov.np": "National Museum", "patanmuseum.gov.np": "Patan Museum",
+    "tiairport.com.np": "Tribhuvan International Airport", "monastery.gov.np": "Buddhist Philosophy Promotion and Monastery Development Committee",
+    "taragaon.gov.np": "Taragaon Development Committee", "dol.gov.np": "Department of Labour and Occupational Safety",
+    "vsdta.gov.np": "National Vocational Training Academy", "epsnepal.gov.np": "Employment Permit System (EPS) Section",
+    "leojhapa.gov.np": "Labour and Employment Office, Bhadrapur, Jhapa", "janakpur.leo.gov.np": "Labour and Employment Office, Janakpurdham, Dhanusha",
+    "loba.gov.np": "Labour and Employment Office, Teku, Kathmandu", "leopokhara.gov.np": "Labour and Employment Office, Pokhara, Kaski",
+    "leobutwal.gov.np": "Labour and Employment Office, Butwal, Rupandehi", "leonepalgunj.gov.np": "Labour and Employment Office, Nepalgunj, Banke",
+    "leosurkhet.gov.np": "Labour and Employment Office, Birendranagar, Surkhet", "leodhangadhi.gov.np": "Labour and Employment Office, Dhangadhi, Kailali",
+    "vsdtaitahari.gov.np": "Vocational Training Centre, Itahari, Sunsari", "swc.org.np": "Social Welfare Council",
+    "ncrc.gov.np": "National Child Rights Council", "juddhabarunbkt.moha.gov.np": "Juddha Fire Brigade Office, Bhaktapur",
+    "apf.gov.np": "Armed Police Force, Nepal",
 }
+SAME_BODY = {"bipad.gov.np"}  # the disaster authority's portal: the authority is already listed under its own site
 OFFICE_WORD = re.compile(r"विभाग|कार्यालय|केन्द्र|प्राधिकरण|बोर्ड|समिति|परिषद|कोष|प्रतिष्ठान|आयोग|निर्देशनालय|संस्थान|निगम|कम्पनी|पुस्तकालय|सचिवालय|"
                          r"Department|Office|Authority|Board|Council|Centre|Center|Fund|Commission|Institute|Corporation|Company|Academy", re.I)
 NOT_OFFICE = re.compile(r"प्रणाली|ड्यासबोर्ड|डयासबोर्ड|Dashboard|System|इमेल|गेटपास|login", re.I)
 # district names as Bagmati Province's list writes them, where they differ from the Home Ministry's spelling
-DISTRICT_ALIAS = {"काठमाण्डौं": "काठमाडौं"}
+DISTRICT_ALIAS = {"काठमाण्डौं": "काठमाडौं", "काठमाण्डौ": "काठमाडौं", "काठमाडाैं": "काठमाडौं", "मोरङ्ग": "मोरङ", "मोरंग": "मोरङ", "दाङ्ग": "दाङ",
+                  "सोलुखुम्वु": "सोलुखुम्बु", "ओखलढुङ्गा": "ओखलढुंगा", "काभ्रेपलान्चोक": "काभ्रेपलाञ्चोक", "कन्चनपुर": "कञ्चनपुर",
+                  "मुस्ताङ्": "मुस्ताङ", "डडेल्धुरा": "डडेलधुरा", "प्युठान": "प्यूठान", "रुपन्देही": "रुपन्देही", "रूपन्देही": "रुपन्देही",
+                  "नवलपरासी बर्दघाट सुस्ता पश्चिम": "परासी", "रुकुम(पश्चिम भाग)": "रुकुम पश्चिम", "रुकुम (पश्चिम भाग)": "रुकुम पश्चिम",
+                  "बझाङ्ग": "बझाङ", "सिरहा": "सिराहा"}
 BAGMATI_SRC = "https://ocmcm.bagamati.gov.np/pages/local-level-details/"
 
 
@@ -506,7 +551,11 @@ def build():
     offices = []
     chrome = {}
     for r in load_lines("chrome/*.jsonl"):
-        if r.get("opened"):
+        if r.get("key") and r.get("opened"):
+            r = dict(r)
+            final = norm_url(r.get("final_url") or "")
+            if final and host_of(final) == host_of(r.get("website") or ""):
+                r["website"] = final  # same site, the address the page settles on (for example without www)
             chrome[r["key"]] = r
     ministries = {m["key"]: m for m in load_lines("prov/ministries.jsonl") if m.get("opened")}
     ministries.update(chrome)
@@ -567,9 +616,11 @@ def build():
         offices.append(rec)
     # ----- ministries of Madhesh and Sudurpashchim, as each Chief Minister's office links them
     have = {o["id"] for o in offices}
-    for r in load_lines("chrome/newprov.jsonl"):
+    for r in load_lines("chrome/newprov.jsonl") + load_lines("chrome/karnali.jsonl"):
         if r.get("kind") != "province-ministry" or r["key"] in have:
             continue
+        if r["key"] in chrome:  # a later read that opened replaces an earlier one that did not
+            r = {**r, **{k: v for k, v in chrome[r["key"]].items() if k not in ("asked_name", "website_found_via") or v}}
         prov = r["province"]
         label = host_of(r["website"]).split(".")[0]
         en = NEW_PMIN_EN[(prov, label)] + ", " + prov + " Province"
@@ -582,7 +633,7 @@ def build():
         if PROVINCE_NE[prov] not in rec["name_ne"]:
             rec["name_ne"] = rec["name_ne"] + " (" + PROVINCE_NE[prov] + " प्रदेश)"
         rec["province"] = prov
-        if not r.get("opened"):
+        if not r.get("opened") and clean(r.get("website_found_via")).startswith("linked from"):
             rec["status"] = "listed"
             rec["sources"] = [norm_url(clean(r.get("website_found_via")).replace("linked from ", ""))]
         have.add(rec["id"])
@@ -679,6 +730,17 @@ def build():
 
     def add_local(nm, dist_ne, dist_en, prov, url, email, phone, src):
         nm, url, email = clean(nm), clean(url), clean(email)
+        if not url:  # an official page names the local level but gives no website
+            key = (dist_en, re.sub(r"[\s,\-]", "", nm))
+            if any((o["district"], re.sub(r"[\s,\-]", "", o["name_ne"].split(",")[0])) == key for o in offices if o["cat"] == "local"):
+                return
+            kind = next((g for rx, g in LOCAL_KIND if rx.search(nm)), "Municipality")
+            n = 1 + sum(1 for o in offices if o["id"].startswith("lg-" + dist_en.lower().replace(" ", "") + "-"))
+            o = linked_record("lg-%s-%d" % (dist_en.lower().replace(" ", ""), n), "local", kind, nm + ", " + dist_ne,
+                              kind + " in " + dist_en + " district", src, "", prov, dist_en)
+            o["found_via"] = "named on " + src
+            offices.append(o)
+            return
         phones = list_phones(phone)
         emails = [{"label": "", "email": email}] if MAIL_OK.match(email) and not BAD_EMAIL.search(email) else []
         kind = next((g for rx, g in LOCAL_KIND if rx.search(nm)), "Municipality")
@@ -688,6 +750,8 @@ def build():
                               nm + ", " + dist_ne, kind + " in " + dist_en + " district", src, url, prov, dist_en)
             offices.append(o)
             by_host[host_of(url)] = o
+        if o["cat"] == "local":
+            o["district"], o["province"] = dist_en, prov
         if o["status"] == "live":
             return  # already read on its own site
         if o["status"] == "unconfirmed":  # a city whose own site did not open: the official list gives its address and contact
@@ -702,12 +766,14 @@ def build():
         add_local(nm, dist, DISTRICTS[DISTRICT_ALIAS.get(dist, dist)][0], "Bagmati", url, email, phone, BAGMATI_SRC)
     dcc_by_district = {o["district"]: o for o in offices if o["group"] == "District Coordination Committee"}
     for r in load_lines("local/dcc/batch-*.jsonl"):
-        site = norm_url(r.get("dcc_site") or "")
-        if not r.get("opened") or not site:
+        site = norm_url(r.get("dcc_site") or "") if r.get("dcc_site") else ""
+        if not r.get("opened"):
             continue
         # the committee's own site: update the address a district office linked, or add the committee
         c = dcc_by_district.get(r["district_en"])
-        if c is None:
+        if not site:
+            pass  # rows from another official list (a province portal or the district office's own page)
+        elif c is None:
             c = linked_record("d-" + host_of(site).split(".")[0], "district", "District Coordination Committee",
                               "जिल्ला समन्वय समितिको कार्यालय, " + r["district_ne"], "District Coordination Committee, " + r["district_en"],
                               site, site, r["province"], r["district_en"])
@@ -722,23 +788,76 @@ def build():
     # list does not have is the same local level under another address: the list's address is kept
     full = {o["district"] for o in offices if o["cat"] == "local" and o["found_via"].startswith("listed on")}
     offices[:] = [o for o in offices if not (o["cat"] == "local" and o["found_via"].startswith("linked from") and o["district"] in full)]
-    # ----- departments and other offices that ministries link on their own sites
+    # ----- departments and other offices: (1) the bodies each ministry lists as its own on its site, (2) the Home Ministry's
+    #       office list, (3) other offices that a ministry's home page links
     seen = {host_of(o["website"]) for o in offices if o["website"]}
     en_of = {o["id"]: o["name_en"] for o in offices}
-    moha_src = d["source_url"]
-    for o in d["offices"]:
-        url, nm = clean(o.get("website")).lower(), clean(o["name_as_written"])
-        if o["kind"] == "district-administration-office" or o.get("note") or not GOV_URL.match(url) or host_of(url) in seen:
-            continue
+
+    def enrich(rec, c):
+        """Contacts read on the office's own home page replace the bare listing."""
+        b = base({**c, "key": rec["id"]}, rec["cat"], rec["group"], rec["name_en"])
+        for k in ("address", "phones", "fax", "toll_free", "emails", "people", "complaints", "whatsapp", "viber", "social", "latest_date_seen"):
+            rec[k] = b[k]
+        rec["note"] = (rec["note"] + " " + b["note"]).strip()
+        rec["status"], rec["sources"] = "live", b["sources"] or [b["website"]]
+        if clean(c.get("name_ne")):
+            rec["name_ne"] = b["name_ne"]
+        if clean(c.get("name_en")):
+            rec["name_en"], rec["name_en_source"] = b["name_en"], "site"
+        final = norm_url(c.get("final_url") or "")
+        if final and host_of(final) != host_of(rec["website"]):
+            rec["note"] = (rec["note"] + " The linked address now leads to " + host_of(final) + ".").strip()
+        if final:
+            rec["website"] = final
+
+    def add_office(group, name, url, src):
+        name, url = clean(name), norm_url(clean(url))
         h = host_of(url)
+        if not h or "." not in h or re.match(r"^\d+\.\d+", h) or h in seen or h in SAME_BODY:
+            return None
         seen.add(h)
-        if re.search(r"[ईइ]लाका प्रशासन कार्यालय", nm):
-            dn = next((v for k, v in DISTRICTS.items() if k in nm), ("", ""))
-            offices.append(linked_record("d-" + h.split(".")[0], "district", "Area Administration Office", nm,
-                                         "Area Administration Office in " + dn[0] + " district", moha_src, url, dn[1], dn[0]))
+        url = ADDRESS_FIX.get(h, url)
+        plain = bool(re.match(r"^[\x00-\x7f]+$", name))
+        rec = linked_record("o-" + re.sub(r"[^a-z0-9]+", "-", re.sub(r"\.(gov|org|com|net)(\.np)?$", "", h)).strip("-"), "office", group,
+                            name, LINKED_EN.get(h, name if plain else ""), src, url)
+        if plain and h not in LINKED_EN:
+            rec["name_en_source"] = "site"
+        if rec["id"] in chrome:
+            enrich(rec, chrome[rec["id"]])
+        offices.append(rec)
+        return rec
+
+    def district_in(name):
+        for k, v in list(DISTRICT_ALIAS.items()) + [(k, k) for k in DISTRICTS]:
+            if k in name:
+                return DISTRICTS[v]
+        return ("", "")
+
+    for r in load_lines("chrome/subord-*.jsonl"):
+        key = r["ministry_key"]
+        if key == "moha" or key not in en_of:
+            continue  # the Home Ministry's list is read whole from moha/offices.txt below
+        for x in r.get("offices", []):
+            kind = clean(x.get("kind_as_written"))
+            if not clean(x.get("website")) or FOOTER_HEAD.search(kind):
+                continue
+            group = "Nepal's missions abroad, under the " + en_of[key] if kind == "Diplomatic Missions" else "Under the " + en_of[key]
+            add_office(group, re.sub(r"^श्री\s+|\s*।\s*$", "", clean(x["name_as_written"])), x["website"], norm_url(x.get("page") or r["ministry_site"]))
+    moha_src = "https://www.moha.gov.np/offices"
+    with open(os.path.join(R, "moha", "offices.txt"), encoding="utf-8") as f:
+        moha_rows = [[c.strip() for c in line.split(" | ")] for line in f if line.strip() and not line.startswith("#")]
+    for head, nm, url in moha_rows:
+        h = host_of(url)
+        if head in ("इलाका प्रशासन कार्यालय", "सीमा प्रशासन कार्यालय"):
+            if h in seen:
+                continue
+            seen.add(h)
+            group = "Area Administration Office" if head.startswith("इलाका") else "Border Administration Office"
+            dn = district_in(nm)
+            offices.append(linked_record("d-" + h.split(".")[0], "district", group, nm,
+                                         group + (" in " + dn[0] + " district" if dn[0] else ""), moha_src, url, dn[1], dn[0]))
         else:
-            offices.append(linked_record("o-" + re.sub(r"[^a-z0-9]+", "-", h.replace(".gov.np", "")).strip("-"), "office",
-                                         "Linked by the " + en_of["moha"], nm, LINKED_EN.get(h, ""), moha_src, url))
+            add_office("Under the " + en_of["moha"], nm, url, moha_src)
     for r in load_lines("chrome/federal.jsonl"):
         if not r.get("opened") or r["key"] not in en_of:
             continue
@@ -748,20 +867,13 @@ def build():
                 continue
             text, url = line.rsplit(" => ", 1)
             text, url = clean(text), clean(url)
-            if not url.startswith("http") or not OFFICE_WORD.search(text) or NOT_OFFICE.search(text) or NOT_OFFICE.search(url):
+            if not url.startswith("http") or not OFFICE_WORD.search(text) or NOT_OFFICE.search(text) or NOT_OFFICE.search(url) or host_of(url) == host_of(src):
                 continue
-            h = host_of(url)
-            if re.match(r"^\d+\.\d+", h) or h in seen or h == host_of(src):
-                continue
-            seen.add(h)
-            en = LINKED_EN.get(h, "")
-            ne = text if not re.match(r"^[\x00-\x7f]+$", text) else ""
-            who = en_of[r["key"]]
-            rec = linked_record("o-" + re.sub(r"[^a-z0-9]+", "-", re.sub(r"\.(gov|org|com)(\.np)?$", "", h)).strip("-"), "office",
-                                "Linked by the " + who, ne or text, en or (text if not ne else ""), src, url)
-            if not ne:
-                rec["name_en_source"] = "site"
-            offices.append(rec)
+            add_office("Linked by the " + en_of[r["key"]], text, url, src)
+    # districts written in Nepali on a city's own record become the English name used everywhere else
+    for o in offices:
+        if o["cat"] == "local" and o["district"] and not re.match(r"^[A-Za-z ()]+$", o["district"]):
+            o["district"] = district_in(o["district"])[0] or o["district"]
     return offices, missing
 
 
