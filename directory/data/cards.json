@@ -7668,21 +7668,21 @@
 "name": "ईलाका प्रशासन कार्यालय, ऐंसेलुखर्क",
 "name_en": "Area Administration Office in Khotang district",
 "kind": "Area Administration Office",
-"location": "Khotang, Koshi Province",
-"location_from": "list",
+"location": "ऐसेलुखर्क गाउँपालिका वडा नं. - ३",
+"location_from": "site",
 "district": "Khotang",
 "province": "Koshi",
-"phone": "",
+"phone": "०३६-४१११००",
 "toll_free": "",
 "fax": "",
 "whatsapp": "",
-"email": "",
+"email": "aaoainselukhark@gmail.com",
 "website": "https://aaoyenselukharka.moha.gov.np/",
 "office_head": {
-"name": "",
-"title": "",
-"phone": "",
-"email": ""
+"name": "सुन्दर वान्तवा",
+"title": "कार्यालय प्रमुख",
+"phone": "९८५२८२५१००",
+"email": "boxer.bantawa@gmail.com"
 },
 "spokesperson": {
 "name": "",
@@ -7691,22 +7691,22 @@
 "email": ""
 },
 "information_officer": {
-"name": "",
-"title": "",
-"phone": "",
+"name": "युवराज अधिकारी",
+"title": "कम्प्युटर अपरेटर (सूचना अधिकारी)",
+"phone": "९८६६२५७५९४",
 "email": ""
 },
 "grievance": {
-"name": "",
-"title": "",
-"phone": "",
+"name": "बामदेव ओली",
+"title": "नायब सुब्बा (गुनासो सुन्ने अधिकारी)",
+"phone": "९८५११९७९४६",
 "email": "",
 "url": ""
 },
-"status": "listed",
-"source": "https://daokhotang.moha.gov.np/members",
+"status": "live",
+"source": "https://aaoyenselukharka.moha.gov.np/members",
 "read_on": "2026-12-28",
-"share_text": "ईलाका प्रशासन कार्यालय, ऐंसेलुखर्क (Area Administration Office in Khotang district)\nठेगाना: Khotang, Koshi Province\nवेबसाइट: https://aaoyenselukharka.moha.gov.np/\nस्रोत: आधिकारिक सूची, २०२६-१२-२८ मा पढिएको। GovTech Nepal निर्देशिका"
+"share_text": "ईलाका प्रशासन कार्यालय, ऐंसेलुखर्क (Area Administration Office in Khotang district)\nठेगाना: ऐसेलुखर्क गाउँपालिका वडा नं. - ३\nफोन: ०३६-४१११००\nइमेल: aaoainselukhark@gmail.com\nवेबसाइट: https://aaoyenselukharka.moha.gov.np/\nकार्यालय प्रमुख: सुन्दर वान्तवा, ९८५२८२५१००, boxer.bantawa@gmail.com\nसूचना अधिकारी: युवराज अधिकारी, ९८६६२५७५९४\nगुनासो: बामदेव ओली, ९८५११९७९४६\nस्रोत: कार्यालयको आफ्नै वेबसाइट, २०२६-१२-२८ मा पढिएको। GovTech Nepal निर्देशिका"
 },
 {
 "id": "daookhaldhunga",

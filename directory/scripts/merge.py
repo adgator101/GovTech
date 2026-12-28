@@ -986,7 +986,11 @@ def finalize(offices):
         o["sources"] = [norm_url(page_url)]
 
     c = check["local_level_lists"] = {"pages": 0, "opened": 0, "rows_checked": 0, "rows_different": 0, "not_opened": []}
-    for r in load_lines("verify/dcc-*.jsonl"):
+    lists = {}
+    for r in load_lines("verify/dcc-*.jsonl"):   # a later try replaces an earlier one unless the earlier one opened and the later did not
+        if r.get("opened") or not lists.get(r["district_en"], {}).get("opened"):
+            lists[r["district_en"]] = r
+    for r in lists.values():
         dn = same.get(r["district_en"], r["district_en"])
         c["pages"] += 1
         if not r.get("opened"):
@@ -1028,7 +1032,11 @@ def finalize(offices):
             if len(a) >= 2:
                 idx[a[1]] = a[0]
     c = check["area_and_border_offices"] = {"pages": 0, "opened": 0, "not_opened": []}
-    for r in load_lines("aao/batch-*.jsonl"):
+    reads = {}
+    for r in load_lines("aao/batch-*.jsonl"):   # a later try of the same page replaces an earlier one unless the earlier one opened
+        if r.get("opened") or not reads.get(r["asked_url"], {}).get("opened"):
+            reads[r["asked_url"]] = r
+    for r in reads.values():
         o = by.get(idx.get(r["asked_url"]))
         if not o or o["id"] in AAO_DUPLICATE:
             continue
@@ -1044,7 +1052,7 @@ def finalize(offices):
             if digits_of(p.get("number")) not in seen_n:
                 seen_n.add(digits_of(p.get("number")))
                 phones.append(p)
-        fax = AAO_FAX.get(o["id"], "")
+        fax = AAO_FAX.get(o["id"], "") or clean(r.get("fax"))
         m = FAX_LINE.match(clean(r.get("phones_as_written")).split(",")[-1].strip())
         if m and len(phones) >= 2 and not clean(phones[-1].get("label")) and digits_of(phones[-1]["number"]) == digits_of(m.group(2)):
             fax = clean(phones.pop()["number"])   # the unlabelled second footer line is the template's fax line
