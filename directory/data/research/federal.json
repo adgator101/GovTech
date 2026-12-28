@@ -1,0 +1,1306 @@
+{
+ "slice": "federal",
+ "read_on": "2026-12-28",
+ "offices": [
+  {
+   "key": "president",
+   "asked_name": "राष्ट्रपतिको कार्यालय",
+   "name_ne": "राष्ट्रपतिको कार्यालय",
+   "name_en": "Office of the President of Nepal",
+   "website": "https://president.gov.np/home/",
+   "website_found_via": "search result",
+   "opened": true,
+   "error": "",
+   "address": "Rastrapati Bhawan, Kathmandu, Post Box: 01",
+   "phones": [
+    {
+     "label": "Tel",
+     "number": "+977-01-5719550/1/2/3/4/5, (Recept. Ext. 007)",
+     "evidence": "Tel: +977-01-5719550/1/2/3/4/5, (Recept. Ext. 007)"
+    }
+   ],
+   "fax": "+977-1-5719567",
+   "toll_free": [],
+   "emails": [
+    {
+     "label": "Email",
+     "email": "mail@president.gov.np",
+     "evidence": "mail@president.gov.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "Spokesperson",
+     "name": "Mr. Madan Koirala",
+     "title": "Joint Secretary",
+     "phone": "+977-1-5719540 (Ext. 540); +977-9841351488",
+     "email": "spokesperson@president.gov.np",
+     "evidence": "Spokesperson / Mr. Madan Koirala / Joint Secretary / +977-1-5719540 (Ext. 540) / +977-9841351488 / spokesperson@president.gov.np",
+     "source_url": "https://president.gov.np/home/"
+    },
+    {
+     "role": "assistant_spokesperson",
+     "role_as_written": "Deputy Spokesperson",
+     "name": "Mr. Indra Gautam",
+     "title": "Under Secretary",
+     "phone": "+977-01- 5719563 (Ext. 563); +977- 9841289000",
+     "email": "deputysp@president.gov.np",
+     "evidence": "Deputy Spokesperson / Mr. Indra Gautam / Under Secretary / +977-01- 5719563 (Ext. 563) / +977- 9841289000 / deputysp@president.gov.np",
+     "source_url": "https://president.gov.np/home/"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "Information Officer and Nodal Officer",
+     "name": "Mr. Ishwori Prasad Dhakal",
+     "title": "Under Secretary",
+     "phone": "+977-01-5719561 (Ext. 561); +977-9851449966",
+     "email": "info.officer@president.gov.np",
+     "evidence": "Information Officer and Nodal Officer / Mr. Ishwori Prasad Dhakal / Under Secretary / +977-01-5719561 (Ext. 561) / +977-9851449966 / info.officer@president.gov.np",
+     "source_url": "https://president.gov.np/home/"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "Hello Sarkar",
+     "url": "http://gunaso.opmcm.gov.np/home",
+     "phone": "",
+     "email": "",
+     "evidence": "Important Links: Hello Sarkar /url: http://gunaso.opmcm.gov.np/home"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "https://twitter.com/OOP_Nepal/",
+    "youtube": "https://www.youtube.com/channel/UCrRMAp51eU6uINdhHCKZ8gQ",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "2026-09-30",
+   "pages_read": [
+    "https://president.gov.np/7457-2/",
+    "https://president.gov.np/home/"
+   ],
+   "notes": "English version read; people and footer identical on both pages. The information officer is also the nodal officer (one person, one heading)."
+  },
+  {
+   "key": "vice-president",
+   "asked_name": "उपराष्ट्रपतिको कार्यालय",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://vpn.gov.np/en",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout (same on the single retry)",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"Office of the Vice President of Nepal\". The President's Office site also links http://vpn.gov.np/ne/index.php. (Title is of a page on the same host.)"
+  },
+  {
+   "key": "opmcm",
+   "asked_name": "प्रधानमन्त्री तथा मन्त्रिपरिषद्को कार्यालय",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://opmcm.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout (same on the single retry)",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"Office of Prime Minister and Council of Ministers\". https://www.opmcm.gov.np is linked from the President's Office and Law Ministry sites. Its grievance portal did open: see key hello-sarkar."
+  },
+  {
+   "key": "mof",
+   "asked_name": "अर्थ मन्त्रालय",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://mof.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout (same on the single retry)",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"अर्थ मन्त्रालय\"."
+  },
+  {
+   "key": "moha",
+   "asked_name": "गृह मन्त्रालय",
+   "name_ne": "गृह मन्त्रालय",
+   "name_en": "",
+   "website": "https://www.moha.gov.np/",
+   "website_found_via": "search result",
+   "opened": true,
+   "error": "",
+   "address": "सिंहदरबार, काठमाडौँ",
+   "phones": [
+    {
+     "label": "",
+     "number": "+९७७-१-४२११२०८",
+     "evidence": "+९७७-१-४२११२०८, +९७७-१-४२११२१४"
+    },
+    {
+     "label": "",
+     "number": "+९७७-१-४२११२१४",
+     "evidence": "+९७७-१-४२११२०८, +९७७-१-४२११२१४"
+    }
+   ],
+   "fax": "",
+   "toll_free": [
+    {
+     "label": "टोल - फ्री",
+     "number": "१११२",
+     "evidence": "१११२ (टोल - फ्री)"
+    }
+   ],
+   "emails": [
+    {
+     "label": "",
+     "email": "control@moha.gov.np",
+     "evidence": "control@moha.gov.np"
+    },
+    {
+     "label": "",
+     "email": "gunaso@moha.gov.np",
+     "evidence": "gunaso@moha.gov.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "प्रवक्ता",
+     "name": "आनन्द काफ्ले",
+     "title": "सह सचिव",
+     "phone": "९८५११४०००३",
+     "email": "",
+     "evidence": "आनन्द काफ्ले / सह सचिव / प्रवक्ता / ९८५११४०००३",
+     "source_url": "https://www.moha.gov.np/"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "सूचना अधिकारी",
+     "name": "रमा आचार्य (सुवेदी)",
+     "title": "उप सचिव",
+     "phone": "९८५१२७७०१२",
+     "email": "",
+     "evidence": "रमा आचार्य (सुवेदी) / उप सचिव / सूचना अधिकारी / ९८५१२७७०१२",
+     "source_url": "https://www.moha.gov.np/"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "हेलो गृह मन्त्रालय",
+     "url": "http://www.moha.gov.np/hello-moha",
+     "phone": "",
+     "email": "",
+     "evidence": "हेलो गृह मन्त्रालय गृह मन्त्रालय तथा मातहतका कार्यालयको काम कारबाही सम्बन्धी सन्देश तथा गुनासो"
+    },
+    {
+     "label": "gunaso@moha.gov.np",
+     "url": "",
+     "phone": "",
+     "email": "gunaso@moha.gov.np",
+     "evidence": "gunaso@moha.gov.np"
+    },
+    {
+     "label": "हेलो सरकार",
+     "url": "https://gunaso.opmcm.gov.np/en",
+     "phone": "",
+     "email": "",
+     "evidence": "हेलो सरकार"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/hellomoha/",
+    "x": "https://twitter.com/moha_nepal",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "पछिल्लो अपडेट गरिएको : 2083-09-08 14:19:09 (newest notice: ०८ पुस)",
+   "pages_read": [
+    "https://www.moha.gov.np/",
+    "https://www.moha.gov.np/contact"
+   ],
+   "notes": "Lists other bodies: subordinate offices with website links (all District Administration Offices) are on https://www.moha.gov.np/contact , also linked as https://www.moha.gov.np/office-directory and https://www.moha.gov.np/offices ; some non-district links in that list look like placeholders (http://-.moha.gov.np, http://d.moha.gov.np, http://1314.moha.gov.np), so use the footer links on the home page for Police, APF, Immigration, Prison Management etc. The site has a telephone directory page, not opened: https://www.moha.gov.np/directory . Contact page shows the same numbers in ASCII digits."
+  },
+  {
+   "key": "mofa",
+   "asked_name": "परराष्ट्र मन्त्रालय",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://mofa.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout (same on the single retry)",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"Ministry of Foreign Affairs Nepal\". Also linked from the President's Office site."
+  },
+  {
+   "key": "mod",
+   "asked_name": "रक्षा मन्त्रालय",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://mod.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "First try: upstream connect error or disconnect/reset before headers. reset reason: connection timeout. Retry: upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"रक्षा मन्त्रालय\"."
+  },
+  {
+   "key": "moljpa",
+   "asked_name": "कानुन, न्याय तथा संसदीय मामिला मन्त्रालय",
+   "name_ne": "कानून, न्याय तथा संसदीय मामिला मन्त्रालय",
+   "name_en": "Ministry of Law, Justice and Parliamentary Affairs",
+   "website": "https://www.moljpa.gov.np/",
+   "website_found_via": "search result",
+   "opened": true,
+   "error": "",
+   "address": "कानून, न्याय तथा संसदीय मामिला मन्त्रालय, सिंहदरवार, काठमाडौं, नेपाल ।",
+   "phones": [
+    {
+     "label": "हामीलाई कल गर्नुहोस्",
+     "number": "01-4211872",
+     "evidence": "हामीलाई कल गर्नुहोस् 01-4211872"
+    }
+   ],
+   "fax": "4211684",
+   "toll_free": [],
+   "emails": [
+    {
+     "label": "ईमेल समर्थन",
+     "email": "infolaw@moljpa.gov.np",
+     "evidence": "infolaw@moljpa.gov.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "सहसचिव एवम् प्रवक्ता",
+     "name": "श्री दलबहादुर अधिकारी",
+     "title": "सहसचिव",
+     "phone": "01-4211702",
+     "email": "spokesperson@moljpa.gov.np",
+     "evidence": "श्री दलबहादुर अधिकारी / सहसचिव एवम् प्रवक्ता / 01-4211702 / spokesperson@moljpa.gov.np",
+     "source_url": "https://www.moljpa.gov.np/"
+    },
+    {
+     "role": "grievance_officer",
+     "role_as_written": "उपसचिव एवम् गुनासो सुन्‍ने अधिकारी",
+     "name": "श्री कमलराज गौतम",
+     "title": "उपसचिव",
+     "phone": "9851406824",
+     "email": "kamalraj.gautam@nepal.gov.np",
+     "evidence": "श्री कमलराज गौतम / उपसचिव एवम् गुनासो सुन्‍ने अधिकारी / 9851406824 / kamalraj.gautam@nepal.gov.np",
+     "source_url": "https://www.moljpa.gov.np/"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "उपसचिव एवम् सूचना अधिकारी",
+     "name": "श्री सृजना सिंह",
+     "title": "उपसचिव",
+     "phone": "9851440092",
+     "email": "suchanaadhikari@moljpa.gov.np",
+     "evidence": "श्री सृजना सिंह / उपसचिव एवम् सूचना अधिकारी / 9851440092 / suchanaadhikari@moljpa.gov.np",
+     "source_url": "https://www.moljpa.gov.np/"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "माननीय मन्त्रीज्यूसँग भेटघाट तथा गुनासो/सुझाव",
+     "url": "",
+     "phone": "",
+     "email": "",
+     "evidence": "माननीय मन्त्रीज्यूसँग भेटघाट तथा गुनासो/सुझाव (button on the minister card, no address shown)"
+    },
+    {
+     "label": "प्रतिक्रिया",
+     "url": "https://www.moljpa.gov.np/feedback",
+     "phone": "",
+     "email": "",
+     "evidence": "link \"प्रतिक्रिया\" /url: /feedback"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://facebook.com/moljpa",
+    "x": "https://x.com/moljpa_nepal",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "२०८३ मंसिर २६, शनिबार",
+   "pages_read": [
+    "https://www.moljpa.gov.np/",
+    "https://www.moljpa.gov.np/contact"
+   ],
+   "notes": "Site spells it कानून (your list: कानुन); same ministry name. Fax label (फ्याक्स) and social addresses come from the contact page source text that the page exposed; they are not plain links. Minister secretariat 01-4211974 minister.secretariat@moljpa.gov.np; Secretary 01-4211987 secretariat@moljpa.gov.np."
+  },
+  {
+   "key": "mohfs",
+   "asked_name": "स्वास्थ्य तथा खाद्य स्वच्छता मन्त्रालय",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://mohp.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout (same on the single retry)",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"स्वास्थ्य तथा खाद्य स्वच्छता मन्त्रालय\"."
+  },
+  {
+   "key": "moes",
+   "asked_name": "शिक्षा तथा खेलकुद मन्त्रालय",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://moest.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout (same on the single retry)",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"शिक्षा तथा खेलकुद मन्त्रालय\"."
+  },
+  {
+   "key": "mosti",
+   "asked_name": "विज्ञान, प्रविधि तथा नवप्रवर्तन मन्त्रालय",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://mosti.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout (same on the single retry)",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"विज्ञान, प्रविधि तथा नवप्रवर्तन मन्त्रालय\"."
+  },
+  {
+   "key": "moic",
+   "asked_name": "सूचना तथा सञ्चार मन्त्रालय",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://moic.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout (same on the single retry)",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"सूचना तथा सञ्‍चार मन्त्रालय\". Search also shows this name on https://mocit.gov.np/contact-us/ (not tried)."
+  },
+  {
+   "key": "moafe",
+   "asked_name": "कृषि, वन तथा पर्यावरण मन्त्रालय",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://moald.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout (same on the single retry)",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"कृषि, वन तथा पर्यावरण मन्त्रालय\". Search also shows pages on moafe.gov.np (https://moafe.gov.np/pages/introduction/) and the same name on mofe.gov.np (neither tried); which is the main address is unconfirmed."
+  },
+  {
+   "key": "moid",
+   "asked_name": "पूर्वाधार विकास मन्त्रालय",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://moid.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout (same on the single retry)",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"पूर्वाधार विकास मन्त्रालय\". Search shows the same name on https://www.moud.gov.np/, https://mopit.gov.np/ and https://mows.gov.np/ too (not tried); which is the main address is unconfirmed."
+  },
+  {
+   "key": "moewri",
+   "asked_name": "ऊर्जा, जलस्रोत तथा सिँचाइ मन्त्रालय",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://moewri.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout (same on the single retry)",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"ऊर्जा, जलस्रोत तथा सिँचाइ मन्त्रालय\"."
+  },
+  {
+   "key": "moics",
+   "asked_name": "उद्योग, वाणिज्य तथा आपूर्ति मन्त्रालय",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://moics.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout (same on the single retry)",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"उद्योग, वाणिज्य तथा आपूर्ति मन्त्रालय\"."
+  },
+  {
+   "key": "molcfaga",
+   "asked_name": "भूमि व्यवस्था, सहकारी, संघीय मामिला तथा सामान्य प्रशासन मन्त्रालय",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://molcfaga.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout (same on the single retry)",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"भूमि व्यवस्था, सहकारी, सङ्घीय मामिला तथा सामान्य प्रशासन मन्त्रालय\". Search shows a page listing bodies under it, not opened: https://molcfaga.gov.np/pages/the-bodies-under-1192610527/"
+  },
+  {
+   "key": "tourism",
+   "asked_name": "संस्कृति, पर्यटन तथा नागरिक उड्डयन मन्त्रालय",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://tourism.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout (same on the single retry)",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"संस्कृति, पर्यटन तथा नागरिक उड्डयन मन्त्रालय\"."
+  },
+  {
+   "key": "moyle",
+   "asked_name": "युवा, श्रम तथा रोजगार मन्त्रालय",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://moyle.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout (same on the single retry)",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"युवा, श्रम तथा रोजगार मन्त्रालय\". Search shows the same name on old addresses under moless.gov.np (not tried)."
+  },
+  {
+   "key": "mowcgss",
+   "asked_name": "महिला, बालबालिका, लैङ्गिक तथा यौनिक अल्पसंख्यक र सामाजिक सुरक्षा मन्त्रालय",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://www.mowcgss.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout (same on the single retry)",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"महिला, बालबालिका, लैङ्गिक तथा यौनिक अल्पसङ्ख्यक र सामाजिक सुरक्षा मन्त्रालय\". Search shows the same name on https://mowcsc.gov.np/ (not tried)."
+  },
+  {
+   "key": "house-of-representatives",
+   "asked_name": "संघीय संसद: प्रतिनिधि सभा",
+   "name_ne": "प्रतिनिधि सभा, नेपाल",
+   "name_en": "House of Representatives, Nepal",
+   "website": "https://hr.parliament.gov.np/np",
+   "website_found_via": "search result",
+   "opened": true,
+   "error": "",
+   "address": "",
+   "phones": [
+    {
+     "label": "सभामुख (प्र.सभा)",
+     "number": "१-४२००१५९",
+     "evidence": "° सभामुख (प्र.सभा) १-४२००१५९ --"
+    },
+    {
+     "label": "अध्यक्ष (रा.सभा)",
+     "number": "१-४२११७५६",
+     "evidence": "° अध्यक्ष (रा.सभा) १-४२११७५६ chair_secretariat@parliament.gov.np"
+    },
+    {
+     "label": "उपसभामुख (प्र.सभा)",
+     "number": "१-४२००२२७",
+     "evidence": "° उपसभामुख (प्र.सभा) १-४२००२२७ --"
+    },
+    {
+     "label": "उपाध्यक्ष (रा.सभा)",
+     "number": "१-४२००१३९",
+     "evidence": "° उपाध्यक्ष (रा.सभा) १-४२००१३९ --"
+    },
+    {
+     "label": "महासचिव",
+     "number": "१-४२०००२१",
+     "evidence": "° महासचिव १-४२०००२१ --"
+    },
+    {
+     "label": "सचिव (प्र.सभा)",
+     "number": "०१-४२११७३५",
+     "evidence": "° सचिव (प्र.सभा) ०१-४२११७३५ --"
+    },
+    {
+     "label": "सचिव (रा.सभा)",
+     "number": "०१-४२००१३३",
+     "evidence": "° सचिव (रा.सभा) ०१-४२००१३३ nasec_secretariat@parliament.gov.np"
+    },
+    {
+     "label": "सचिवालय सचिव (प्र.)",
+     "number": "०१-४२०००७२",
+     "evidence": "° सचिवालय सचिव (प्र.) ०१-४२०००७२ --"
+    },
+    {
+     "label": "सचिवालय सचिव (अ.)",
+     "number": "०१-४२११९८६",
+     "evidence": "° सचिवालय सचिव (अ.) ०१-४२११९८६ researchsec_secretariat@parliament.gov.np"
+    },
+    {
+     "label": "प्रवक्ता",
+     "number": "०१-४२००६१२",
+     "evidence": "° प्रवक्ता ०१-४२००६१२ ekramgiri@parliament.gov.np"
+    },
+    {
+     "label": "सहायक प्रवक्ता",
+     "number": "०१-४२००६०७",
+     "evidence": "° सहायक प्रवक्ता ०१-४२००६०७ anantakoirala@parliament.gov.np"
+    },
+    {
+     "label": "सूचना अधिकारी",
+     "number": "०१-४२११०२५",
+     "evidence": "° सूचना अधिकारी ०१-४२११०२५ informationofficer@parliament.gov.np"
+    },
+    {
+     "label": "सूचना प्रविधि शाखा",
+     "number": "०१-४२००१०६",
+     "evidence": "° सूचना प्रविधि शाखा ०१-४२००१०६ itsection@parliament.gov.np"
+    },
+    {
+     "label": "सूचना तथा अभिलेख व्यवस्थापन शाखा",
+     "number": "०१-४२००२१०",
+     "evidence": "° सूचना तथा अभिलेख व्यवस्थापन शाखा ०१-४२००२१० information_section@parliament.gov.np"
+    },
+    {
+     "label": "नागरिक सम्बन्ध शाखा",
+     "number": "०१-४२००६९९",
+     "evidence": "° नागरिक सम्बन्ध शाखा ०१-४२००६९९ citizenrelations@parliament.gov.np"
+    }
+   ],
+   "fax": "",
+   "toll_free": [],
+   "emails": [
+    {
+     "label": "Email",
+     "email": "info@parliament.gov.np",
+     "evidence": "° Email : info@parliament.gov.np"
+    },
+    {
+     "label": "अध्यक्ष (रा.सभा)",
+     "email": "chair_secretariat@parliament.gov.np",
+     "evidence": "° अध्यक्ष (रा.सभा) १-४२११७५६ chair_secretariat@parliament.gov.np"
+    },
+    {
+     "label": "सचिव (रा.सभा)",
+     "email": "nasec_secretariat@parliament.gov.np",
+     "evidence": "° सचिव (रा.सभा) ०१-४२००१३३ nasec_secretariat@parliament.gov.np"
+    },
+    {
+     "label": "सचिवालय सचिव (अ.)",
+     "email": "researchsec_secretariat@parliament.gov.np",
+     "evidence": "° सचिवालय सचिव (अ.) ०१-४२११९८६ researchsec_secretariat@parliament.gov.np"
+    },
+    {
+     "label": "प्रवक्ता",
+     "email": "ekramgiri@parliament.gov.np",
+     "evidence": "° प्रवक्ता ०१-४२००६१२ ekramgiri@parliament.gov.np"
+    },
+    {
+     "label": "सहायक प्रवक्ता",
+     "email": "anantakoirala@parliament.gov.np",
+     "evidence": "° सहायक प्रवक्ता ०१-४२००६०७ anantakoirala@parliament.gov.np"
+    },
+    {
+     "label": "सूचना अधिकारी",
+     "email": "informationofficer@parliament.gov.np",
+     "evidence": "° सूचना अधिकारी ०१-४२११०२५ informationofficer@parliament.gov.np"
+    },
+    {
+     "label": "सूचना प्रविधि शाखा",
+     "email": "itsection@parliament.gov.np",
+     "evidence": "° सूचना प्रविधि शाखा ०१-४२००१०६ itsection@parliament.gov.np"
+    },
+    {
+     "label": "सूचना तथा अभिलेख व्यवस्थापन शाखा",
+     "email": "information_section@parliament.gov.np",
+     "evidence": "° सूचना तथा अभिलेख व्यवस्थापन शाखा ०१-४२००२१० information_section@parliament.gov.np"
+    },
+    {
+     "label": "नागरिक सम्बन्ध शाखा",
+     "email": "citizenrelations@parliament.gov.np",
+     "evidence": "° नागरिक सम्बन्ध शाखा ०१-४२००६९९ citizenrelations@parliament.gov.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "प्रवक्ता",
+     "name": "एकराम गिरी",
+     "title": "सहसचिव",
+     "phone": "४२००६१२, ९८४१२०३४२०",
+     "email": "ekramgiri@parliament.gov.np",
+     "evidence": "एकराम गिरी प्रवक्ता (सहसचिव) सम्पर्क नंः ४२००६१२, ९८४१२०३४२० इमेलः ekramgiri@parliament.gov.np",
+     "source_url": "https://hr.parliament.gov.np/np"
+    },
+    {
+     "role": "assistant_spokesperson",
+     "role_as_written": "सहायक प्रवक्ता",
+     "name": "अनन्तप्रसाद कोइराला",
+     "title": "उपसचिव",
+     "phone": "४२००६०७, ९८४१५०२७९०",
+     "email": "anantakoirala@parliament.gov.np",
+     "evidence": "अनन्तप्रसाद कोइराला सहायक प्रवक्ता (उपसचिव) सम्पर्क नंः ४२००६०७, ९८४१५०२७९० इमेलः anantakoirala@parliament.gov.np",
+     "source_url": "https://hr.parliament.gov.np/np"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "सूचना अधिकारी",
+     "name": "जगदिश न्याैपाने",
+     "title": "उपसचिव",
+     "phone": "४२००२१०, ४२११०२५, ९८५१४१४४४२",
+     "email": "informationofficer@parliament.gov.np",
+     "evidence": "जगदिश न्याैपाने सूचना अधिकारी (उपसचिव) सम्पर्क नंः ४२००२१०, ४२११०२५, ९८५१४१४४४२ इमेलः informationofficer@parliament.gov.np",
+     "source_url": "https://hr.parliament.gov.np/np"
+    }
+   ],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "https://www.youtube.com/channel/UCXzCi3nCbsp_8lmWLoaOnfA",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "प्रतिनिधि सभाको अर्को बैठक मिति २०८३ पुस १३ गते",
+   "pages_read": [
+    "https://hr.parliament.gov.np/np"
+   ],
+   "notes": "One secretariat (सङ्घीय संसद् सचिवालय) serves both houses, so contacts are shared. No street address on the page, only \"Google Plus code : M8WF+6X Kathmandu\". English name read from the logo image. YouTube address is the channel behind the video player embedded in the footer, not a social icon. Full telephone directory PDF linked, not opened: https://hr.parliament.gov.np/uploads/attachments/enkt6jto8rdplqlj.pdf . "
+  },
+  {
+   "key": "national-assembly",
+   "asked_name": "संघीय संसद: राष्ट्रिय सभा",
+   "name_ne": "राष्ट्रिय सभा, नेपाल",
+   "name_en": "National Assembly, Nepal",
+   "website": "https://na.parliament.gov.np/np",
+   "website_found_via": "search result",
+   "opened": true,
+   "error": "",
+   "address": "",
+   "phones": [
+    {
+     "label": "सभामुख (प्र.सभा)",
+     "number": "१-४२००१५९",
+     "evidence": "° सभामुख (प्र.सभा) १-४२००१५९ --"
+    },
+    {
+     "label": "अध्यक्ष (रा.सभा)",
+     "number": "१-४२११७५६",
+     "evidence": "° अध्यक्ष (रा.सभा) १-४२११७५६ chair_secretariat@parliament.gov.np"
+    },
+    {
+     "label": "उपसभामुख (प्र.सभा)",
+     "number": "१-४२००२२७",
+     "evidence": "° उपसभामुख (प्र.सभा) १-४२००२२७ --"
+    },
+    {
+     "label": "उपाध्यक्ष (रा.सभा)",
+     "number": "१-४२००१३९",
+     "evidence": "° उपाध्यक्ष (रा.सभा) १-४२००१३९ --"
+    },
+    {
+     "label": "महासचिव",
+     "number": "१-४२०००२१",
+     "evidence": "° महासचिव १-४२०००२१ --"
+    },
+    {
+     "label": "सचिव (प्र.सभा)",
+     "number": "०१-४२११७३५",
+     "evidence": "° सचिव (प्र.सभा) ०१-४२११७३५ --"
+    },
+    {
+     "label": "सचिव (रा.सभा)",
+     "number": "०१-४२००१३३",
+     "evidence": "° सचिव (रा.सभा) ०१-४२००१३३ nasec_secretariat@parliament.gov.np"
+    },
+    {
+     "label": "सचिवालय सचिव (प्र.)",
+     "number": "०१-४२०००७२",
+     "evidence": "° सचिवालय सचिव (प्र.) ०१-४२०००७२ --"
+    },
+    {
+     "label": "सचिवालय सचिव (अ.)",
+     "number": "०१-४२११९८६",
+     "evidence": "° सचिवालय सचिव (अ.) ०१-४२११९८६ researchsec_secretariat@parliament.gov.np"
+    },
+    {
+     "label": "प्रवक्ता",
+     "number": "०१-४२००६१२",
+     "evidence": "° प्रवक्ता ०१-४२००६१२ ekramgiri@parliament.gov.np"
+    },
+    {
+     "label": "सहायक प्रवक्ता",
+     "number": "०१-४२००६०७",
+     "evidence": "° सहायक प्रवक्ता ०१-४२००६०७ anantakoirala@parliament.gov.np"
+    },
+    {
+     "label": "सूचना अधिकारी",
+     "number": "०१-४२००१२४",
+     "evidence": "° सूचना अधिकारी ०१-४२००१२४ sabitrasharma@parliament.gov.np"
+    },
+    {
+     "label": "सूचना प्रविधि शाखा",
+     "number": "०१-४२००१०६",
+     "evidence": "° सूचना प्रविधि शाखा ०१-४२००१०६ itsection@parliament.gov.np"
+    },
+    {
+     "label": "सूचना तथा अभिलेख व्यवस्थापन शाखा",
+     "number": "०१-४२००२१०",
+     "evidence": "° सूचना तथा अभिलेख व्यवस्थापन शाखा ०१-४२००२१० information_section@parliament.gov.np"
+    },
+    {
+     "label": "नागरिक सम्बन्ध शाखा",
+     "number": "०१-४२००६९९",
+     "evidence": "° नागरिक सम्बन्ध शाखा ०१-४२००६९९ citizenrelations@parliament.gov.np"
+    }
+   ],
+   "fax": "",
+   "toll_free": [],
+   "emails": [
+    {
+     "label": "Email",
+     "email": "info@parliament.gov.np",
+     "evidence": "° Email : info@parliament.gov.np"
+    },
+    {
+     "label": "अध्यक्ष (रा.सभा)",
+     "email": "chair_secretariat@parliament.gov.np",
+     "evidence": "° अध्यक्ष (रा.सभा) १-४२११७५६ chair_secretariat@parliament.gov.np"
+    },
+    {
+     "label": "सचिव (रा.सभा)",
+     "email": "nasec_secretariat@parliament.gov.np",
+     "evidence": "° सचिव (रा.सभा) ०१-४२००१३३ nasec_secretariat@parliament.gov.np"
+    },
+    {
+     "label": "सचिवालय सचिव (अ.)",
+     "email": "researchsec_secretariat@parliament.gov.np",
+     "evidence": "° सचिवालय सचिव (अ.) ०१-४२११९८६ researchsec_secretariat@parliament.gov.np"
+    },
+    {
+     "label": "प्रवक्ता",
+     "email": "ekramgiri@parliament.gov.np",
+     "evidence": "° प्रवक्ता ०१-४२००६१२ ekramgiri@parliament.gov.np"
+    },
+    {
+     "label": "सहायक प्रवक्ता",
+     "email": "anantakoirala@parliament.gov.np",
+     "evidence": "° सहायक प्रवक्ता ०१-४२००६०७ anantakoirala@parliament.gov.np"
+    },
+    {
+     "label": "सूचना अधिकारी",
+     "email": "sabitrasharma@parliament.gov.np",
+     "evidence": "° सूचना अधिकारी ०१-४२००१२४ sabitrasharma@parliament.gov.np"
+    },
+    {
+     "label": "सूचना प्रविधि शाखा",
+     "email": "itsection@parliament.gov.np",
+     "evidence": "° सूचना प्रविधि शाखा ०१-४२००१०६ itsection@parliament.gov.np"
+    },
+    {
+     "label": "सूचना तथा अभिलेख व्यवस्थापन शाखा",
+     "email": "information_section@parliament.gov.np",
+     "evidence": "° सूचना तथा अभिलेख व्यवस्थापन शाखा ०१-४२००२१० information_section@parliament.gov.np"
+    },
+    {
+     "label": "नागरिक सम्बन्ध शाखा",
+     "email": "citizenrelations@parliament.gov.np",
+     "evidence": "° नागरिक सम्बन्ध शाखा ०१-४२००६९९ citizenrelations@parliament.gov.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "प्रवक्ता",
+     "name": "एकराम गिरी",
+     "title": "सहसचिव",
+     "phone": "४२००६१२, ९८४१२०३४२०",
+     "email": "ekramgiri@parliament.gov.np",
+     "evidence": "एकराम गिरी प्रवक्ता (सहसचिव) सम्पर्क नंः ४२००६१२, ९८४१२०३४२० इमेलः ekramgiri@parliament.gov.np",
+     "source_url": "https://na.parliament.gov.np/np"
+    },
+    {
+     "role": "assistant_spokesperson",
+     "role_as_written": "सहायक प्रवक्ता",
+     "name": "अनन्तप्रसाद कोइराला",
+     "title": "उपसचिव",
+     "phone": "४२००६०७, ९८४१५०२७९०",
+     "email": "anantakoirala@parliament.gov.np",
+     "evidence": "अनन्तप्रसाद कोइराला सहायक प्रवक्ता (उपसचिव) सम्पर्क नंः ४२००६०७, ९८४१५०२७९० इमेलः anantakoirala@parliament.gov.np",
+     "source_url": "https://na.parliament.gov.np/np"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "सूचना अधिकारी",
+     "name": "जगदिश न्याैपाने",
+     "title": "उपसचिव",
+     "phone": "४२००२१०, ४२११०२५, ९८५१४१४४४२",
+     "email": "informationofficer@parliament.gov.np",
+     "evidence": "जगदिश न्याैपाने सूचना अधिकारी (उपसचिव) सम्पर्क नंः ४२००२१०, ४२११०२५, ९८५१४१४४४२ इमेलः informationofficer@parliament.gov.np",
+     "source_url": "https://na.parliament.gov.np/np"
+    }
+   ],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "https://www.youtube.com/channel/UC6moG9bLGvxKFgasI6LgOPQ",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "२०८३, पौष १३ (meeting table)",
+   "pages_read": [
+    "https://na.parliament.gov.np/np"
+   ],
+   "notes": "One secretariat (सङ्घीय संसद् सचिवालय) serves both houses, so contacts are shared. No street address on the page, only \"Google Plus code : M8WF+6X Kathmandu\". English name read from the logo image. YouTube address is the channel behind the video player embedded in the footer, not a social icon. Full telephone directory PDF linked, not opened: https://na.parliament.gov.np/uploads/attachments/enkt6jto8rdplqlj.pdf . CONFLICT for the information officer: this page's officer block names जगदिश न्याैपाने (४२००२१०, ४२११०२५, informationofficer@parliament.gov.np), but its own footer table gives सूचना अधिकारी ०१-४२००१२४ sabitrasharma@parliament.gov.np. The House of Representatives footer matches the officer block, so the National Assembly footer row looks outdated."
+  },
+  {
+   "key": "supreme-court",
+   "asked_name": "सर्वोच्च अदालत",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://supremecourt.gov.np/web/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "Page \"Request Rejected\": The requested URL was rejected. Please consult with your administrator. (same on the single retry)",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"सर्वोच्च अदालत नेपाल\". The site answered but refused this browser. https://supremecourt.gov.np is linked from the Law Ministry site."
+  },
+  {
+   "key": "hello-sarkar",
+   "asked_name": "हेलो सरकार",
+   "name_ne": "",
+   "name_en": "Hello Sarkar Gunaso - Official Government Complaint Portal Nepal",
+   "website": "https://gunaso.opmcm.gov.np/en",
+   "website_found_via": "search result",
+   "opened": true,
+   "error": "",
+   "address": "Singhadurbar, Kathmandu, Nepal",
+   "phones": [
+    {
+     "label": "Phone",
+     "number": "01-5970087",
+     "evidence": "Phone 01-5970087 /url: tel:01-5970087"
+    },
+    {
+     "label": "SMS",
+     "number": "+977-9851145045",
+     "evidence": "link \"sms SMS\" /url: sms:+977-9851145045"
+    }
+   ],
+   "fax": "",
+   "toll_free": [
+    {
+     "label": "Phone (complaint channel)",
+     "number": "1111",
+     "evidence": "link \"phone Phone\" /url: tel:1111"
+    }
+   ],
+   "emails": [
+    {
+     "label": "Email",
+     "email": "1111@nepal.gov.np",
+     "evidence": "Email 1111@nepal.gov.np"
+    }
+   ],
+   "people": [],
+   "complaints": [
+    {
+     "label": "Submit a complain",
+     "url": "https://gunaso.opmcm.gov.np/admin/complain-type",
+     "phone": "",
+     "email": "",
+     "evidence": "Submit a complain"
+    },
+    {
+     "label": "Track your register complaints",
+     "url": "https://gunaso.opmcm.gov.np/track-complain",
+     "phone": "",
+     "email": "",
+     "evidence": "link \"Track your register complaints\" /url: /track-complain"
+    },
+    {
+     "label": "Phone",
+     "url": "",
+     "phone": "1111",
+     "email": "",
+     "evidence": "link \"phone Phone\" /url: tel:1111"
+    }
+   ],
+   "whatsapp": "https://wa.me/9779851145045",
+   "viber": "viber://chat?number=9779851145045",
+   "social": {
+    "facebook": "https://www.facebook.com/hellosarkar.np/",
+    "x": "https://x.com/hello_sarkar/",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [
+    "https://gunaso.opmcm.gov.np/en"
+   ],
+   "notes": "name_en is the page title; the header reads \"Nepal Government / Office of the Prime Minister and Council of Ministers\". The WhatsApp link carries a prefilled ?text= greeting in the page, left off here. The page does not itself call 1111 toll-free; it is listed under toll_free only as the short hotline. No dates shown; complaint counters showed 0 (not loaded)."
+  }
+ ]
+}

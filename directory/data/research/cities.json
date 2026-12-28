@@ -1,0 +1,1623 @@
+{
+ "slice": "local",
+ "read_on": "2026-12-28",
+ "offices": [
+  {
+   "key": "kathmandu",
+   "asked_name": "काठमाडौं",
+   "name_ne": "काठमाडौं महानगरपालिका",
+   "name_en": "Kathmandu Metropolitan City",
+   "kind": "महानगरपालिका",
+   "district": "",
+   "website": "https://kathmandu.gov.np/np",
+   "website_found_via": "search result (home page of the host returned)",
+   "opened": true,
+   "error": "",
+   "address": "काठमाडौं प्लाजा, काठमाडौं, बागमती प्रदेश, नेपाल",
+   "phones": [
+    {
+     "label": "कल सेन्टर",
+     "number": "1180",
+     "evidence": "कल सेन्टर ... 1180 / 16600105511"
+    },
+    {
+     "label": "महानगर प्रहरी बल नियन्त्रण कक्ष",
+     "number": "9851356509",
+     "evidence": "महानगर प्रहरी बल नियन्त्रण कक्ष ... 9851356509"
+    },
+    {
+     "label": "निःशुल्क एम्बुलेन्स सेवा",
+     "number": "102",
+     "evidence": "निःशुल्क एम्बुलेन्स सेवा ... 102"
+    },
+    {
+     "label": "दमकल सेवा",
+     "number": "101",
+     "evidence": "दमकल सेवा ... 101"
+    },
+    {
+     "label": "फोहोरमैला व्यवस्थापनसँग सम्बन्धित विषयका",
+     "number": "01-5342148",
+     "evidence": "फोहोरमैला व्यवस्थापनसँग सम्बन्धित विषयका ... 01-5342148"
+    }
+   ],
+   "fax": "",
+   "toll_free": [
+    {
+     "label": "कल सेन्टर",
+     "number": "16600105511",
+     "evidence": "कल सेन्टर ... 1180 / 16600105511"
+    }
+   ],
+   "emails": [
+    {
+     "label": "प्रधान कार्यालय",
+     "email": "info@kathmandu.gov.np",
+     "evidence": "info@kathmandu.gov.np"
+    },
+    {
+     "label": "",
+     "email": "ceo@kathmandu.gov.np",
+     "evidence": "ceo@kathmandu.gov.np"
+    },
+    {
+     "label": "",
+     "email": "mayor@kathmandu.gov.np",
+     "evidence": "mayor@kathmandu.gov.np"
+    },
+    {
+     "label": "कल सेन्टर",
+     "email": "gunaso@kathmandu.gov.np",
+     "evidence": "कल सेन्टर ... gunaso@kathmandu.gov.np"
+    },
+    {
+     "label": "महानगर प्रहरी बल नियन्त्रण कक्ष",
+     "email": "metropolice@kathmandu.gov.np",
+     "evidence": "metropolice@kathmandu.gov.np"
+    },
+    {
+     "label": "फोहोरमैला व्यवस्थापन",
+     "email": "envdept@kathmandu.gov.np",
+     "evidence": "envdept@kathmandu.gov.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "प्रवक्ता",
+     "name": "नवीन मानन्धर",
+     "title": "",
+     "phone": "9851279917",
+     "email": "",
+     "evidence": "नवीन मानन्धर प्रवक्ता 9851279917",
+     "source_url": "https://kathmandu.gov.np/np"
+    },
+    {
+     "role": "assistant_spokesperson",
+     "role_as_written": "सहायक प्रवक्ता",
+     "name": "महेश कुमार काफ्ले",
+     "title": "",
+     "phone": "9851166099",
+     "email": "",
+     "evidence": "महेश कुमार काफ्ले सहायक प्रवक्ता 9851166099",
+     "source_url": "https://kathmandu.gov.np/np"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "सूचना अधिकारी",
+     "name": "नुरनिधि न्यौपाने",
+     "title": "",
+     "phone": "9851081972",
+     "email": "",
+     "evidence": "नुरनिधि न्यौपाने सूचना अधिकारी 9851081972",
+     "source_url": "https://kathmandu.gov.np/np"
+    },
+    {
+     "role": "other",
+     "role_as_written": "प्रमुख प्रशासकीय अधिकृत",
+     "name": "मुक्तिराम अर्याल",
+     "title": "",
+     "phone": "01-4168717",
+     "email": "ceo@kathmandu.gov.np",
+     "evidence": "मुक्तिराम अर्याल प्रमुख प्रशासकीय अधिकृत ceo@kathmandu.gov.np 01-4168717",
+     "source_url": "https://kathmandu.gov.np/np"
+    },
+    {
+     "role": "other",
+     "role_as_written": "का.वा. प्रमुख",
+     "name": "सुनिता डंगोल",
+     "title": "",
+     "phone": "9851279899",
+     "email": "mayor@kathmandu.gov.np",
+     "evidence": "सुनिता डंगोल का.वा. प्रमुख mayor@kathmandu.gov.np 9851279899",
+     "source_url": "https://kathmandu.gov.np/np"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "गुनासो",
+     "url": "https://gunaso.kathmandu.gov.np/",
+     "phone": "",
+     "email": "",
+     "evidence": "गुनासो /url: https://gunaso.kathmandu.gov.np/"
+    },
+    {
+     "label": "कल सेन्टर",
+     "url": "",
+     "phone": "1180 / 16600105511",
+     "email": "gunaso@kathmandu.gov.np",
+     "evidence": "सामान्य जानकारी, गुनासो तथा महानगरपालिकासम्बन्धी सेवाका लागि। 1180 / 16600105511 gunaso@kathmandu.gov.np"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/kathmandumetropolitan",
+    "x": "https://x.com/ktm_metro",
+    "youtube": "https://www.youtube.com/@metronews3700?sub_confirmation=1",
+    "instagram": "https://www.instagram.com/kathmandumetropolitan",
+    "tiktok": "",
+    "linkedin": "https://www.linkedin.com/in/kathmandumetropolitan/",
+    "telegram": ""
+   },
+   "latest_date_seen": "१३ पौष २०८३",
+   "pages_read": [
+    "https://kathmandu.gov.np/np/contact",
+    "https://kathmandu.gov.np/np"
+   ],
+   "notes": "District not stated on the pages read. The contact page lists metropolice@kathmandu.gov.np beside the ambulance (102) and fire (101) numbers too. The site does not call 16600105511 toll-free; it was put in toll_free because it is the 1660 number shown with the call centre."
+  },
+  {
+   "key": "pokhara",
+   "asked_name": "पोखरा",
+   "name_ne": "पोखरा महानगरपालिका",
+   "name_en": "Pokhara Metropolitan",
+   "kind": "महानगरपालिका",
+   "district": "कास्की",
+   "website": "https://pokharamun.gov.np/",
+   "website_found_via": "search result (home page of the host returned)",
+   "opened": true,
+   "error": "",
+   "address": "नयाँबजार, कास्की, गण्डकी प्रदेश, नेपाल",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [
+    {
+     "label": "",
+     "email": "info@pokharamun.gov.np",
+     "evidence": "info@pokharamun.gov.np, verification@pokharamun.gov.np"
+    },
+    {
+     "label": "",
+     "email": "verification@pokharamun.gov.np",
+     "evidence": "info@pokharamun.gov.np, verification@pokharamun.gov.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "information_officer",
+     "role_as_written": "सूचना अधिकारी, उपसचिव नवौं तह",
+     "name": "कृष्ण प्रसाद तिवारी",
+     "title": "उपसचिव नवौं तह",
+     "phone": "9856003045",
+     "email": "suchanaadhikari@pokharamun.gov.np",
+     "evidence": "कृष्ण प्रसाद तिवारी सूचना अधिकारी, उपसचिव नवौं तह 9856003045 suchanaadhikari@pokharamun.gov.np",
+     "source_url": "https://pokharamun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "प्रमुख प्रशासकीय अधिकृत",
+     "name": "राजन पौडेल",
+     "title": "",
+     "phone": "9856007111",
+     "email": "cao@pokharamun.gov.np",
+     "evidence": "राजन पौडेल प्रमुख प्रशासकीय अधिकृत 9856007111 cao@pokharamun.gov.np",
+     "source_url": "https://pokharamun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "नगर प्रमुख",
+     "name": "धनराज आचार्य",
+     "title": "",
+     "phone": "061575340",
+     "email": "mayor@pokharamun.gov.np",
+     "evidence": "धनराज आचार्य नगर प्रमुख 061575340 mayor@pokharamun.gov.np",
+     "source_url": "https://pokharamun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "नगर उपप्रमुख",
+     "name": "मन्जुदेवी गुरुङ",
+     "title": "",
+     "phone": "061571502",
+     "email": "deputymayor@pokharamun.gov.np",
+     "evidence": "मन्जुदेवी गुरुङ नगर उपप्रमुख 061571502 deputymayor@pokharamun.gov.np",
+     "source_url": "https://pokharamun.gov.np/"
+    }
+   ],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/pokharamun",
+    "x": "",
+    "youtube": "https://www.youtube.com/@pmc022",
+    "instagram": "",
+    "tiktok": "https://www.tiktok.com/@pmcpress",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "७ पुष, २०८३, १२:३० बजे",
+   "pages_read": [
+    "https://pokharamun.gov.np/",
+    "https://pokharamun.gov.np/contact-us/"
+   ],
+   "notes": "No general office phone on the home or contact page. name_en is the page title."
+  },
+  {
+   "key": "lalitpur",
+   "asked_name": "ललितपुर",
+   "name_ne": "",
+   "name_en": "",
+   "kind": "",
+   "district": "",
+   "website": "https://lalitpurmun.gov.np/",
+   "website_found_via": "search result (host of the pages returned)",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Tried twice (once in order, once at the very end); same error both times. The office type is not confirmed. The address is the host of pages a web search returned; nothing was read from it."
+  },
+  {
+   "key": "bharatpur",
+   "asked_name": "भरतपुर",
+   "name_ne": "",
+   "name_en": "",
+   "kind": "",
+   "district": "",
+   "website": "https://bharatpurmun.gov.np/",
+   "website_found_via": "search result (host of the pages returned)",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Tried twice (once in order, once at the very end); same error both times. The office type is not confirmed. The address is the host of pages a web search returned; nothing was read from it."
+  },
+  {
+   "key": "biratnagar",
+   "asked_name": "विराटनगर",
+   "name_ne": "विराटनगर महानगरपालिका नगर कार्यपालिकाको कार्यालय",
+   "name_en": "Biratnagar Metropolitan",
+   "kind": "महानगरपालिका",
+   "district": "मोरंग",
+   "website": "https://biratnagarmun.gov.np/",
+   "website_found_via": "search result (home page of the host returned)",
+   "opened": true,
+   "error": "",
+   "address": "विराटनगर-२, मोरंग,कोशी प्रदेश",
+   "phones": [
+    {
+     "label": "",
+     "number": "०२१-५७७३८८, ५९०३२१, ५१३५२५, ५१४०७०",
+     "evidence": "०२१-५७७३८८, ५९०३२१, ५१३५२५, ५१४०७०"
+    }
+   ],
+   "fax": "",
+   "toll_free": [],
+   "emails": [
+    {
+     "label": "",
+     "email": "info@biratnagarmun.gov.np",
+     "evidence": "info@biratnagarmun.gov.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "प्रवक्ता",
+     "name": "सन्तोष न्यौपाने",
+     "title": "",
+     "phone": "9842175234",
+     "email": "",
+     "evidence": "सन्तोष न्यौपाने प्रवक्ता 9842175234",
+     "source_url": "https://biratnagarmun.gov.np/"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "सूचना अधिकारी",
+     "name": "अर्जुन थपलिया",
+     "title": "",
+     "phone": "9852081048",
+     "email": "suchanaadhikari@biratnagarmun.gov.np",
+     "evidence": "अर्जुन थपलिया सूचना अधिकारी 9852081048 suchanaadhikari@biratnagarmun.gov.np",
+     "source_url": "https://biratnagarmun.gov.np/"
+    },
+    {
+     "role": "grievance_officer",
+     "role_as_written": "गुनासो सुनुवाई अधिकारी",
+     "name": "राम प्रसाद ढुङ्गेल",
+     "title": "",
+     "phone": "9852036332",
+     "email": "gunaso@biratnagarmun.gov.np",
+     "evidence": "राम प्रसाद ढुङ्गेल गुनासो सुनुवाई अधिकारी 9852036332 gunaso@biratnagarmun.gov.np",
+     "source_url": "https://biratnagarmun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "प्रमुख प्रशासकीय अधिकृत",
+     "name": "विजय कुमार शर्मा",
+     "title": "",
+     "phone": "9852061111",
+     "email": "cao@biratnagarmun.gov.np",
+     "evidence": "विजय कुमार शर्मा प्रमुख प्रशासकीय अधिकृत 9852061111 cao@biratnagarmun.gov.np",
+     "source_url": "https://biratnagarmun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "नगर प्रमुख",
+     "name": "नागेश कोइराला",
+     "title": "",
+     "phone": "9852020767",
+     "email": "mayor@biratnagarmun.gov.np",
+     "evidence": "नागेश कोइराला नगर प्रमुख 9852020767 mayor@biratnagarmun.gov.np",
+     "source_url": "https://biratnagarmun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "उप– प्रमुख",
+     "name": "शिल्पा निराला कार्की",
+     "title": "",
+     "phone": "9852029390",
+     "email": "deputy.mayor@biratnagarmun.gov.np",
+     "evidence": "शिल्पा निराला कार्की उप– प्रमुख 9852029390 deputy.mayor@biratnagarmun.gov.np",
+     "source_url": "https://biratnagarmun.gov.np/"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "हेलो सरकार",
+     "url": "https://gunaso.opmcm.gov.np/",
+     "phone": "",
+     "email": "",
+     "evidence": "हेलो सरकार /url: https://gunaso.opmcm.gov.np/"
+    },
+    {
+     "label": "गुनासो सुनुवाई अधिकारी",
+     "url": "",
+     "phone": "9852036332",
+     "email": "gunaso@biratnagarmun.gov.np",
+     "evidence": "गुनासो सुनुवाई अधिकारी 9852036332 gunaso@biratnagarmun.gov.np"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/biratnagarmun",
+    "x": "",
+    "youtube": "https://www.youtube.com/@BiratnagarMetropolitanCity",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "१० पुष, २०८३, १०:४८ बजे",
+   "pages_read": [
+    "https://biratnagarmun.gov.np/"
+   ],
+   "notes": "name_en is the page title. The phone line is kept as one string exactly as written (only the first number carries the area code)."
+  },
+  {
+   "key": "birgunj",
+   "asked_name": "वीरगञ्ज",
+   "name_ne": "वीरगंज महानगरपालिका",
+   "name_en": "Birgunj Metropolitan City",
+   "kind": "महानगरपालिका",
+   "district": "पर्सा",
+   "website": "https://birgunjmun.gov.np/",
+   "website_found_via": "search result (home page of the host returned)",
+   "opened": true,
+   "error": "",
+   "address": "वीरगंज-१०, पर्सा, मधेश प्रदेश",
+   "phones": [
+    {
+     "label": "",
+     "number": "9855017795",
+     "evidence": "9855017795"
+    }
+   ],
+   "fax": "",
+   "toll_free": [],
+   "emails": [
+    {
+     "label": "",
+     "email": "info@birgunjmun.gov.np",
+     "evidence": "info@birgunjmun.gov.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "information_officer",
+     "role_as_written": "उपसचिव (अधिकृत नवौँ), सूचना अधिकारी",
+     "name": "कीर्ति राज सुवेदी",
+     "title": "उपसचिव (अधिकृत नवौँ)",
+     "phone": "9855017795",
+     "email": "suchanaadhikari@birgunjmun.gov.np",
+     "evidence": "कीर्ति राज सुवेदी उपसचिव (अधिकृत नवौँ), सूचना अधिकारी 9855017795 suchanaadhikari@birgunjmun.gov.np",
+     "source_url": "https://birgunjmun.gov.np/"
+    },
+    {
+     "role": "grievance_officer",
+     "role_as_written": "हेलो सरकार सम्पर्क व्यक्ति",
+     "name": "रोशन कुमार पासवान",
+     "title": "",
+     "phone": "9815772377",
+     "email": "",
+     "evidence": "रोशन कुमार पासवान हेलो सरकार सम्पर्क व्यक्ति 9815772377",
+     "source_url": "https://birgunjmun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "अख्तियार फोकल पर्सन",
+     "name": "नेहा कुमारी",
+     "title": "",
+     "phone": "9840854729",
+     "email": "",
+     "evidence": "नेहा कुमारी अख्तियार फोकल पर्सन 9840854729",
+     "source_url": "https://birgunjmun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "विपद व्यवस्थापन",
+     "name": "निधि ठाकुर",
+     "title": "",
+     "phone": "9866654729",
+     "email": "",
+     "evidence": "निधि ठाकुर विपद व्यवस्थापन 9866654729",
+     "source_url": "https://birgunjmun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "सरसफाई व्यवस्थापन",
+     "name": "आदित्य जयसवाल",
+     "title": "",
+     "phone": "9844895695",
+     "email": "",
+     "evidence": "आदित्य जयसवाल सरसफाई व्यवस्थापन 9844895695",
+     "source_url": "https://birgunjmun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "प्रमुख प्रशासकीय अधिकृत",
+     "name": "निर्मल ढकाल",
+     "title": "",
+     "phone": "9855084111",
+     "email": "cao@birgunjmun.gov.np",
+     "evidence": "निर्मल ढकाल प्रमुख प्रशासकीय अधिकृत 9855084111 cao@birgunjmun.gov.np",
+     "source_url": "https://birgunjmun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "प्रमुख",
+     "name": "राजेश मान सिँह",
+     "title": "",
+     "phone": "9855045100",
+     "email": "mayor@birgunjmun.gov.np",
+     "evidence": "राजेश मान सिँह प्रमुख 9855045100 mayor@birgunjmun.gov.np",
+     "source_url": "https://birgunjmun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "उप-प्रमुख",
+     "name": "ईम्तियाज आलम",
+     "title": "",
+     "phone": "9855025018",
+     "email": "",
+     "evidence": "ईम्तियाज आलम उप-प्रमुख 9855025018",
+     "source_url": "https://birgunjmun.gov.np/"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "हेलो सरकार (गुनासो पोर्टल)",
+     "url": "https://gunaso.opmcm.gov.np/",
+     "phone": "",
+     "email": "",
+     "evidence": "हेलो सरकार (गुनासो पोर्टल) /url: https://gunaso.opmcm.gov.np/"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "१ पुष, २०८३",
+   "pages_read": [
+    "https://birgunjmun.gov.np/"
+   ],
+   "notes": "The site spells the city वीरगंज. The general office phone it shows (9855017795) is the same number as the information officer's. The social media heading in the footer has no links."
+  },
+  {
+   "key": "dharan",
+   "asked_name": "धरान",
+   "name_ne": "धरान उपमहानगरपालिका",
+   "name_en": "Dharan SubMetropolitan",
+   "kind": "उपमहानगरपालिका",
+   "district": "सुनसरी",
+   "website": "https://dharan.gov.np/",
+   "website_found_via": "search result (home page of the host returned)",
+   "opened": true,
+   "error": "",
+   "address": "धरान-१२, चतरा लाइन, सुनसरी, कोशी प्रदेश",
+   "phones": [
+    {
+     "label": "",
+     "number": "०२५-५७०४०७,५७०६३६,५७०८१३",
+     "evidence": "०२५-५७०४०७,५७०६३६,५७०८१३"
+    }
+   ],
+   "fax": "",
+   "toll_free": [],
+   "emails": [
+    {
+     "label": "",
+     "email": "info@dharan.gov.np",
+     "evidence": "info@dharan.gov.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "information_officer",
+     "role_as_written": "सूचना अधिकारी",
+     "name": "सुशिला अधिकारी प्रसाँई",
+     "title": "",
+     "phone": "",
+     "email": "suchanaadhikari@dharan.gov.np",
+     "evidence": "सुशिला अधिकारी प्रसाँई सूचना अधिकारी suchanaadhikari@dharan.gov.np",
+     "source_url": "https://dharan.gov.np/"
+    },
+    {
+     "role": "grievance_officer",
+     "role_as_written": "गुनासो सुन्ने अधिकारी",
+     "name": "वेद प्रसाद सापकोटा",
+     "title": "",
+     "phone": "",
+     "email": "",
+     "evidence": "वेद प्रसाद सापकोटा गुनासो सुन्ने अधिकारी",
+     "source_url": "https://dharan.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "प्रमुख प्रशासकीय अधिकृत",
+     "name": "डा. पुष्पराज शाही",
+     "title": "",
+     "phone": "",
+     "email": "cao@dharan.gov.np",
+     "evidence": "डा. पुष्पराज शाही प्रमुख प्रशासकीय अधिकृत cao@dharan.gov.np",
+     "source_url": "https://dharan.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "का. वा. नगर प्रमुख",
+     "name": "अइन्द्र विक्रम बेघा",
+     "title": "",
+     "phone": "",
+     "email": "mayor@dharan.gov.np",
+     "evidence": "अइन्द्र विक्रम बेघा का. वा. नगर प्रमुख mayor@dharan.gov.np",
+     "source_url": "https://dharan.gov.np/"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "गुनासो फारम",
+     "url": "https://dharan.gov.np/form/complaint-form/",
+     "phone": "",
+     "email": "",
+     "evidence": "गुनासो फारम /url: /form/complaint-form/"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/dharanmunicipality/",
+    "x": "",
+    "youtube": "https://www.youtube.com/@dharansubmetro7553",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "८ पुष, २०८३, १३:४८ बजे",
+   "pages_read": [
+    "https://dharan.gov.np/"
+   ],
+   "notes": "No phone numbers are shown for the named people. name_en is the page title. Phone line kept as one string as written. The complaint form link is relative on the page."
+  },
+  {
+   "key": "itahari",
+   "asked_name": "इटहरी",
+   "name_ne": "इटहरी उपमहानगरपालिका",
+   "name_en": "Itahari Upamahanagarpalika",
+   "kind": "उपमहानगरपालिका",
+   "district": "सुनसरी",
+   "website": "https://itaharimun.gov.np/",
+   "website_found_via": "search result (home page of the host returned)",
+   "opened": true,
+   "error": "",
+   "address": "इटहरी-६, सुनसरी",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [
+    {
+     "label": "",
+     "email": "itahari.municipality@gmail.com",
+     "evidence": "itahari.municipality@gmail.com"
+    }
+   ],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/itaharisubmetropolitan",
+    "x": "https://x.com/ItahariSub",
+    "youtube": "https://www.youtube.com/@itaharisub-metropolitancit6186",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "८ पुष, २०८३, १६:१४ बजे",
+   "pages_read": [
+    "https://itaharimun.gov.np/",
+    "https://itaharimun.gov.np/our-team-detail/6/"
+   ],
+   "notes": "No phone number on the pages read. The site shows one staff card, दिपक पौडेल, with no post, phone or email even on the card's own page, so no person was recorded. The general email is a gmail.com address, as shown by the site. name_en is the page title."
+  },
+  {
+   "key": "janakpurdham",
+   "asked_name": "जनकपुरधाम",
+   "name_ne": "",
+   "name_en": "",
+   "kind": "",
+   "district": "",
+   "website": "https://janakpurmun.gov.np/",
+   "website_found_via": "search result (host of the pages returned)",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: remote connection failure",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Tried twice (once in order, once at the very end); same error both times. The office type is not confirmed. The address is the host of pages a web search returned; nothing was read from it."
+  },
+  {
+   "key": "kalaiya",
+   "asked_name": "कलैया",
+   "name_ne": "कलैया उपमहानगरपालिका",
+   "name_en": "Kalaiya Sub Metropolitan",
+   "kind": "उपमहानगरपालिका",
+   "district": "बारा",
+   "website": "https://kalaiyamun.gov.np/",
+   "website_found_via": "search result (home page of the host returned)",
+   "opened": true,
+   "error": "",
+   "address": "कलैया-५, बारा",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [
+    {
+     "label": "",
+     "email": "kalaiyamun@gmail.com",
+     "evidence": "kalaiyamun@gmail.com"
+    }
+   ],
+   "people": [
+    {
+     "role": "information_officer",
+     "role_as_written": "सूचना अधिकारी",
+     "name": "सुरेश कुमार यादव",
+     "title": "",
+     "phone": "9855048819",
+     "email": "ito.kalaiyamun@gmail.com",
+     "evidence": "सुरेश कुमार यादव सूचना अधिकारी 9855048819 ito.kalaiyamun@gmail.com",
+     "source_url": "https://kalaiyamun.gov.np/"
+    },
+    {
+     "role": "grievance_officer",
+     "role_as_written": "गुनासो सुन्ने अधिकारी",
+     "name": "विजय अधिकारी",
+     "title": "",
+     "phone": "9841322890",
+     "email": "adhikarybijaya2044@gmail.com",
+     "evidence": "विजय अधिकारी गुनासो सुन्ने अधिकारी 9841322890 adhikarybijaya2044@gmail.com",
+     "source_url": "https://kalaiyamun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "प्रमुख प्रशासकीय अधिकृत",
+     "name": "रेशम लाल कँडेल",
+     "title": "",
+     "phone": "9855048816",
+     "email": "",
+     "evidence": "रेशम लाल कँडेल प्रमुख प्रशासकीय अधिकृत 9855048816",
+     "source_url": "https://kalaiyamun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "नगर प्रमुख",
+     "name": "बिनोद प्रसाद साह",
+     "title": "",
+     "phone": "9855049637",
+     "email": "",
+     "evidence": "बिनोद प्रसाद साह नगर प्रमुख 9855049637",
+     "source_url": "https://kalaiyamun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "नगर उपप्रमुख",
+     "name": "रौशन परविन",
+     "title": "",
+     "phone": "9855049636",
+     "email": "",
+     "evidence": "रौशन परविन नगर उपप्रमुख 9855049636",
+     "source_url": "https://kalaiyamun.gov.np/"
+    }
+   ],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/kalaiyamun",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "८ पुष, २०८३, १४:५८ बजे",
+   "pages_read": [
+    "https://kalaiyamun.gov.np/"
+   ],
+   "notes": "No general office phone on the home page. Emails are gmail.com addresses, as shown by the site. name_en is the page title."
+  },
+  {
+   "key": "jeetpursimara",
+   "asked_name": "जितपुर सिमरा",
+   "name_ne": "जीतपुरसिमरा उपमहानगरपालिका",
+   "name_en": "Jeetpursimara Submetropolition",
+   "kind": "उपमहानगरपालिका",
+   "district": "बारा",
+   "website": "https://jeetpursimaramun.gov.np/",
+   "website_found_via": "search result (home page of the host returned)",
+   "opened": true,
+   "error": "",
+   "address": "जीतपुरसिमरा-७, बारा, मधेश प्रदेश, नेपाल",
+   "phones": [
+    {
+     "label": "",
+     "number": "9855029110",
+     "evidence": "9855029110"
+    }
+   ],
+   "fax": "",
+   "toll_free": [],
+   "emails": [
+    {
+     "label": "",
+     "email": "info@jeetpursimaramun.gov.np",
+     "evidence": "info@jeetpursimaramun.gov.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "नगर प्रवक्ता",
+     "name": "भोज बहादुर खत्री (ईश्वर)",
+     "title": "",
+     "phone": "9855029658",
+     "email": "spokesperson@jeetpursimaramun.gov.np",
+     "evidence": "भोज बहादुर खत्री (ईश्वर) नगर प्रवक्ता 9855029658 spokesperson@jeetpursimaramun.gov.np",
+     "source_url": "https://jeetpursimaramun.gov.np/"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "सूचना आधिकारी, उपसचिव (अधिकृत नवौं)",
+     "name": "उमेश वाग्ले",
+     "title": "उपसचिव (अधिकृत नवौं)",
+     "phone": "9855029109",
+     "email": "",
+     "evidence": "उमेश वाग्ले सूचना आधिकारी, उपसचिव (अधिकृत नवौं) 9855029109",
+     "source_url": "https://jeetpursimaramun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "प्रमुख प्रशासकीय अधिकृत",
+     "name": "डमरु प्रसाद निरौला",
+     "title": "",
+     "phone": "9855075111",
+     "email": "cao@jeetpursimaramun.gov.np",
+     "evidence": "डमरु प्रसाद निरौला प्रमुख प्रशासकीय अधिकृत 9855075111 cao@jeetpursimaramun.gov.np",
+     "source_url": "https://jeetpursimaramun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "अख्तियार फोकल पर्सन",
+     "name": "रमेश सुवेदी",
+     "title": "",
+     "phone": "9766178311",
+     "email": "rameshsubedi53030@gmail.com",
+     "evidence": "रमेश सुवेदी अख्तियार फोकल पर्सन 9766178311 rameshsubedi53030@gmail.com",
+     "source_url": "https://jeetpursimaramun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "नगर प्रमुख",
+     "name": "राजन पाैडेल",
+     "title": "",
+     "phone": "9855045036",
+     "email": "mayor@jeetpursimaramun.gov.np",
+     "evidence": "राजन पाैडेल नगर प्रमुख 9855045036 mayor@jeetpursimaramun.gov.np",
+     "source_url": "https://jeetpursimaramun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "नगर उपप्रमुख",
+     "name": "भोला प्रसाद अधिकारी",
+     "title": "",
+     "phone": "9845063620",
+     "email": "deputymayor@jeetpursimaramun.gov.np",
+     "evidence": "भोला प्रसाद अधिकारी नगर उपप्रमुख 9845063620 deputymayor@jeetpursimaramun.gov.np",
+     "source_url": "https://jeetpursimaramun.gov.np/"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "हेलो सरकार",
+     "url": "https://gunaso.opmcm.gov.np/en",
+     "phone": "",
+     "email": "",
+     "evidence": "हेलो सरकार /url: https://gunaso.opmcm.gov.np/en"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/jeetpursimaraofficial/",
+    "x": "",
+    "youtube": "www.youtube.com/@jeetpursimaraSubmetropolitan",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "२ पुष, २०८३, २१:१९ बजे",
+   "pages_read": [
+    "https://jeetpursimaramun.gov.np/"
+   ],
+   "notes": "name_en is the page title, spelling as on the site. The YouTube link is written without https:// on the page. The page also lists the mayor's and deputy mayor's personal secretaries; not recorded."
+  },
+  {
+   "key": "hetauda",
+   "asked_name": "हेटौंडा",
+   "name_ne": "हेटौंडा उपमहानगरपालिका",
+   "name_en": "Hetauda Sub-Metropolitan CIty",
+   "kind": "उपमहानगरपालिका",
+   "district": "",
+   "website": "https://hetaudamun.gov.np/",
+   "website_found_via": "search result (home page of the host returned)",
+   "opened": true,
+   "error": "",
+   "address": "नगर कार्यपालिकाको कार्यालय",
+   "phones": [
+    {
+     "label": "",
+     "number": "+९७७ ०५७ ५२०३७७/५२४६८८/५२००४४/",
+     "evidence": "+९७७ ०५७ ५२०३७७/५२४६८८/५२००४४/"
+    }
+   ],
+   "fax": "",
+   "toll_free": [],
+   "emails": [
+    {
+     "label": "",
+     "email": "info@hetaudamun.gov.np",
+     "evidence": "info@hetaudamun.gov.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "प्रवक्ता",
+     "name": "सबिन न्यौपाने",
+     "title": "",
+     "phone": "9855067337",
+     "email": "",
+     "evidence": "सबिन न्यौपाने प्रवक्ता 9855067337",
+     "source_url": "https://hetaudamun.gov.np/"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "सूचना अधिकारी",
+     "name": "भानुभक्त थपलिया",
+     "title": "",
+     "phone": "9855012742",
+     "email": "info@hetaudamun.gov.np",
+     "evidence": "भानुभक्त थपलिया सूचना अधिकारी 9855012742 info@hetaudamun.gov.np",
+     "source_url": "https://hetaudamun.gov.np/"
+    },
+    {
+     "role": "grievance_officer",
+     "role_as_written": "गुनासो अधिकारी",
+     "name": "जगन्नाथ सापकोटा",
+     "title": "",
+     "phone": "9855073900",
+     "email": "jagannathsapkota72@gmail.com",
+     "evidence": "जगन्नाथ सापकोटा गुनासो अधिकारी 9855073900 jagannathsapkota72@gmail.com",
+     "source_url": "https://hetaudamun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "प्रमुख प्रशासकीय अधिकृत",
+     "name": "रविलाल शर्मा",
+     "title": "",
+     "phone": "9855010111",
+     "email": "",
+     "evidence": "रविलाल शर्मा प्रमुख प्रशासकीय अधिकृत 9855010111",
+     "source_url": "https://hetaudamun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "नगर प्रमुख",
+     "name": "मिना कुमारी लामा",
+     "title": "",
+     "phone": "9855038543",
+     "email": "",
+     "evidence": "मिना कुमारी लामा नगर प्रमुख 9855038543",
+     "source_url": "https://hetaudamun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "उप-नगर प्रमुख",
+     "name": "राजेश बानियाँ",
+     "title": "",
+     "phone": "9851317179",
+     "email": "",
+     "evidence": "राजेश बानियाँ उप-नगर प्रमुख 9851317179",
+     "source_url": "https://hetaudamun.gov.np/"
+    }
+   ],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/submetrohetauda/",
+    "x": "https://x.com/HetaudaC48940",
+    "youtube": "https://www.youtube.com/@hetaudasub-metropolitancit8453/videos",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "८ पुष, २०८३, १४:५३ बजे",
+   "pages_read": [
+    "https://hetaudamun.gov.np/"
+   ],
+   "notes": "The address line on the site holds only the office name, no street or district. Phone line kept as one string as written. name_en is the page title."
+  },
+  {
+   "key": "butwal",
+   "asked_name": "बुटवल",
+   "name_ne": "बुटवल उपमहानगरपालिका",
+   "name_en": "Butwal Sub Metropolitan",
+   "kind": "उपमहानगरपालिका",
+   "district": "रुपन्देही",
+   "website": "https://butwalmun.gov.np/",
+   "website_found_via": "search result (home page of the host returned)",
+   "opened": true,
+   "error": "",
+   "address": "बुटवल, रुपन्देही, लुम्बिनी प्रदेश, नेपाल",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [
+    {
+     "label": "",
+     "email": "info@butwalmun.gov.np",
+     "evidence": "info@butwalmun.gov.np, ito.butwalmun@gmail.com"
+    },
+    {
+     "label": "",
+     "email": "ito.butwalmun@gmail.com",
+     "evidence": "info@butwalmun.gov.np, ito.butwalmun@gmail.com"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "प्रवक्ता/वडा अध्यक्ष",
+     "name": "शिव राना",
+     "title": "वडा अध्यक्ष",
+     "phone": "9857070039",
+     "email": "shivarana70039@gmail.com",
+     "evidence": "शिव राना प्रवक्ता/वडा अध्यक्ष 9857070039 shivarana70039@gmail.com",
+     "source_url": "https://butwalmun.gov.np/"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "वरिष्ठ उपसचिव(निर्देशक)/सूचना अधिकारी",
+     "name": "तुलसा अर्याल पाण्डे",
+     "title": "वरिष्ठ उपसचिव(निर्देशक)",
+     "phone": "9857074112",
+     "email": "aryaltulsa11@gmail.com",
+     "evidence": "तुलसा अर्याल पाण्डे वरिष्ठ उपसचिव(निर्देशक)/सूचना अधिकारी 9857074112 aryaltulsa11@gmail.com",
+     "source_url": "https://butwalmun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "प्रमुख प्रशासकीय अधिकृत",
+     "name": "दीपक ज्ञवाली",
+     "title": "",
+     "phone": "9857078111",
+     "email": "cao.bsmc@gmail.com",
+     "evidence": "दीपक ज्ञवाली प्रमुख प्रशासकीय अधिकृत 9857078111 cao.bsmc@gmail.com",
+     "source_url": "https://butwalmun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "प्रमुख",
+     "name": "खेलराज पाण्डेय",
+     "title": "",
+     "phone": "9857031255",
+     "email": "khelrajpandey@gmail.com",
+     "evidence": "खेलराज पाण्डेय प्रमुख 9857031255 khelrajpandey@gmail.com",
+     "source_url": "https://butwalmun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "उपप्रमुख",
+     "name": "सावित्रादेवी अर्याल",
+     "title": "",
+     "phone": "9857030622",
+     "email": "sabitraa55@gmail.com",
+     "evidence": "सावित्रादेवी अर्याल उपप्रमुख 9857030622 sabitraa55@gmail.com",
+     "source_url": "https://butwalmun.gov.np/"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "हेलो सरकार गुनासो पोर्टल",
+     "url": "https://gunaso.opmcm.gov.np/en",
+     "phone": "",
+     "email": "",
+     "evidence": "हेलो सरकार गुनासो पोर्टल /url: https://gunaso.opmcm.gov.np/en"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/butwalmun",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "२०८३।०९।०७",
+   "pages_read": [
+    "https://butwalmun.gov.np/"
+   ],
+   "notes": "name_en is the page title. No general office phone on the home page. latest_date_seen is from the notice ticker: बोलपत्र स्वीकृतिको आशयपत्र सम्बन्धी सूचना मिति २०८३।०९।०७."
+  },
+  {
+   "key": "ghorahi",
+   "asked_name": "घोराही",
+   "name_ne": "घोराही उप-महानगरपालिका, नगर कार्यपालिकाको कार्यालय",
+   "name_en": "Ghorahi Upamahanagarpalika",
+   "kind": "उप-महानगरपालिका",
+   "district": "दाङ",
+   "website": "https://ghorahimun.gov.np/",
+   "website_found_via": "search result (home page of the host returned)",
+   "opened": true,
+   "error": "",
+   "address": "घोराही, दाङ, लुम्बिनी प्रदेश, नेपाल",
+   "phones": [
+    {
+     "label": "",
+     "number": "082-560700",
+     "evidence": "082-560700"
+    }
+   ],
+   "fax": "",
+   "toll_free": [],
+   "emails": [
+    {
+     "label": "",
+     "email": "info@ghorahimun.gov.np",
+     "evidence": "info@ghorahimun.gov.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "प्रवक्ता (वडा अध्यक्ष, १ नं. वडा)",
+     "name": "राममणी पाण्डेय",
+     "title": "वडा अध्यक्ष, १ नं. वडा",
+     "phone": "9857832244",
+     "email": "",
+     "evidence": "राममणी पाण्डेय प्रवक्ता (वडा अध्यक्ष, १ नं. वडा) 9857832244",
+     "source_url": "https://ghorahimun.gov.np/"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "सूचना अधिकारी (बरिष्ठ तथ्याङ्क अधिकृत)",
+     "name": "भीम बहादुर चौधरी",
+     "title": "बरिष्ठ तथ्याङ्क अधिकृत",
+     "phone": "9847862678",
+     "email": "bhimchaudhary2009@gmail.com",
+     "evidence": "भीम बहादुर चौधरी सूचना अधिकारी (बरिष्ठ तथ्याङ्क अधिकृत) 9847862678 bhimchaudhary2009@gmail.com",
+     "source_url": "https://ghorahimun.gov.np/"
+    },
+    {
+     "role": "grievance_officer",
+     "role_as_written": "गुनासो सुन्ने अधिकारी (उपसचिव)",
+     "name": "बासुदेब आचार्य",
+     "title": "उपसचिव",
+     "phone": "9847841964",
+     "email": "",
+     "evidence": "बासुदेब आचार्य गुनासो सुन्ने अधिकारी (उपसचिव) 9847841964",
+     "source_url": "https://ghorahimun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "प्रमुख प्रशासकीय अधिकृत (सहसचिव)",
+     "name": "राम कृष्ण पुडासैनी",
+     "title": "सहसचिव",
+     "phone": "9857828111",
+     "email": "",
+     "evidence": "राम कृष्ण पुडासैनी प्रमुख प्रशासकीय अधिकृत (सहसचिव) 9857828111",
+     "source_url": "https://ghorahimun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "नगर प्रमुख",
+     "name": "नरुलाल चौधरी",
+     "title": "",
+     "phone": "9857815000",
+     "email": "",
+     "evidence": "नरुलाल चौधरी नगर प्रमुख 9857815000",
+     "source_url": "https://ghorahimun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "नगर उपप्रमुख",
+     "name": "हुमा कुमारी डि.सी.",
+     "title": "",
+     "phone": "9857832550",
+     "email": "",
+     "evidence": "हुमा कुमारी डि.सी. नगर उपप्रमुख 9857832550",
+     "source_url": "https://ghorahimun.gov.np/"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "हेलो सरकार",
+     "url": "https://gunaso.opmcm.gov.np/",
+     "phone": "",
+     "email": "",
+     "evidence": "Portal list: हेलो सरकार /url: https://gunaso.opmcm.gov.np/"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "८ पुष, २०८३, १०:५८ बजे",
+   "pages_read": [
+    "https://ghorahimun.gov.np/"
+   ],
+   "notes": "name_en is the page title. The social media heading in the footer has no links."
+  },
+  {
+   "key": "tulsipur",
+   "asked_name": "तुल्सीपुर",
+   "name_ne": "तुलसीपुर उपमहानगरपालिका",
+   "name_en": "Tulsipur Upamahanagarpalika",
+   "kind": "उपमहानगरपालिका",
+   "district": "दाङ",
+   "website": "https://tulsipurmun.gov.np/",
+   "website_found_via": "search result (home page of the host returned)",
+   "opened": true,
+   "error": "",
+   "address": "तुलसीपुर,दाङ",
+   "phones": [
+    {
+     "label": "",
+     "number": "082522283",
+     "evidence": "082522283"
+    }
+   ],
+   "fax": "",
+   "toll_free": [],
+   "emails": [
+    {
+     "label": "",
+     "email": "info@tulsipurmun.gov.np",
+     "evidence": "info@tulsipurmun.gov.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "प्रवक्ता",
+     "name": "माधव वली",
+     "title": "",
+     "phone": "9857831919",
+     "email": "ward18.tulsipurmun@gmail.com",
+     "evidence": "माधव वली प्रवक्ता 9857831919 ward18.tulsipurmun@gmail.com",
+     "source_url": "https://tulsipurmun.gov.np/"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "जनस्वास्थ्य निरिक्षक (सूचना अधिकारी/गुनासो सुन्ने अधिकारी )",
+     "name": "यज्ञ बहादुर के सी",
+     "title": "जनस्वास्थ्य निरिक्षक",
+     "phone": "9857825307",
+     "email": "",
+     "evidence": "यज्ञ बहादुर के सी जनस्वास्थ्य निरिक्षक (सूचना अधिकारी/गुनासो सुन्ने अधिकारी ) 9857825307",
+     "source_url": "https://tulsipurmun.gov.np/"
+    },
+    {
+     "role": "grievance_officer",
+     "role_as_written": "जनस्वास्थ्य निरिक्षक (सूचना अधिकारी/गुनासो सुन्ने अधिकारी )",
+     "name": "यज्ञ बहादुर के सी",
+     "title": "जनस्वास्थ्य निरिक्षक",
+     "phone": "9857825307",
+     "email": "",
+     "evidence": "यज्ञ बहादुर के सी जनस्वास्थ्य निरिक्षक (सूचना अधिकारी/गुनासो सुन्ने अधिकारी ) 9857825307",
+     "source_url": "https://tulsipurmun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "प्रमुख प्रशासकीय अधिकृत",
+     "name": "सुवास चन्द्र शिवाकोटी",
+     "title": "",
+     "phone": "9857829111",
+     "email": "info@tulsipurmun.gov.np",
+     "evidence": "सुवास चन्द्र शिवाकोटी प्रमुख प्रशासकीय अधिकृत 9857829111 info@tulsipurmun.gov.np",
+     "source_url": "https://tulsipurmun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "नगर प्रमुख",
+     "name": "टिकाराम खड्का",
+     "title": "",
+     "phone": "9857822140",
+     "email": "",
+     "evidence": "टिकाराम खड्का नगर प्रमुख 9857822140",
+     "source_url": "https://tulsipurmun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "नगर उप-प्रमुख",
+     "name": "स्यानी चौधरी",
+     "title": "",
+     "phone": "9857825306",
+     "email": "",
+     "evidence": "स्यानी चौधरी नगर उप-प्रमुख 9857825306",
+     "source_url": "https://tulsipurmun.gov.np/"
+    }
+   ],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "९ पुष, २०८३, १३:३७ बजे",
+   "pages_read": [
+    "https://tulsipurmun.gov.np/"
+   ],
+   "notes": "name_en is the page title. The site spells the city तुलसीपुर. One person is both information officer and grievance officer, so they appear twice. The social media heading in the footer has no links."
+  },
+  {
+   "key": "nepalgunj",
+   "asked_name": "नेपालगञ्ज",
+   "name_ne": "नेपालगञ्‍ज उपमहानगरपालिका",
+   "name_en": "Nepalgunj Upamahanagarpalika",
+   "kind": "उपमहानगरपालिका",
+   "district": "बाँके",
+   "website": "https://nepalgunjmun.gov.np/",
+   "website_found_via": "search result (home page of the host returned)",
+   "opened": true,
+   "error": "",
+   "address": "लुम्बिनी प्रदेश, नेपालगञ्‍ज बाँके",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [
+    {
+     "label": "",
+     "email": "nepalgunjmun@gmail.com",
+     "evidence": "nepalgunjmun@gmail.com, info@nepalgunjmun.gov.np"
+    },
+    {
+     "label": "",
+     "email": "info@nepalgunjmun.gov.np",
+     "evidence": "nepalgunjmun@gmail.com, info@nepalgunjmun.gov.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "नगर प्रवक्ता",
+     "name": "प्रमोद रिजाल",
+     "title": "",
+     "phone": "9848024708",
+     "email": "",
+     "evidence": "प्रमोद रिजाल नगर प्रवक्ता 9848024708",
+     "source_url": "https://nepalgunjmun.gov.np/"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "सूचना अधिकारी, गुनासो सुन्ने अधिकारी",
+     "name": "लोकेन्द्र शाही",
+     "title": "",
+     "phone": "9851243491",
+     "email": "lokendailekh@gmail.com",
+     "evidence": "लोकेन्द्र शाही सूचना अधिकारी, गुनासो सुन्ने अधिकारी 9851243491 lokendailekh@gmail.com",
+     "source_url": "https://nepalgunjmun.gov.np/"
+    },
+    {
+     "role": "grievance_officer",
+     "role_as_written": "सूचना अधिकारी, गुनासो सुन्ने अधिकारी",
+     "name": "लोकेन्द्र शाही",
+     "title": "",
+     "phone": "9851243491",
+     "email": "lokendailekh@gmail.com",
+     "evidence": "लोकेन्द्र शाही सूचना अधिकारी, गुनासो सुन्ने अधिकारी 9851243491 lokendailekh@gmail.com",
+     "source_url": "https://nepalgunjmun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "प्रमुख प्रशासकीय अधिकृत",
+     "name": "मानबहादुर बम",
+     "title": "",
+     "phone": "9858066111",
+     "email": "nepalgunjmun@gmail.com",
+     "evidence": "मानबहादुर बम प्रमुख प्रशासकीय अधिकृत 9858066111 nepalgunjmun@gmail.com",
+     "source_url": "https://nepalgunjmun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "उप-सचिव (प्रा.)",
+     "name": "गोर्ख बहादुर थापा",
+     "title": "",
+     "phone": "9858040026",
+     "email": "gthapa992@gmail.com",
+     "evidence": "गोर्ख बहादुर थापा उप-सचिव (प्रा.) 9858040026 gthapa992@gmail.com",
+     "source_url": "https://nepalgunjmun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "नगर प्रमुख",
+     "name": "प्रशान्त विष्ट",
+     "title": "",
+     "phone": "9858020067",
+     "email": "mayorprashant@gmail.com",
+     "evidence": "प्रशान्त विष्ट नगर प्रमुख 9858020067 mayorprashant@gmail.com",
+     "source_url": "https://nepalgunjmun.gov.np/"
+    }
+   ],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/nepalgunjmun",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "८ पुष, २०८३, २१:५२ बजे",
+   "pages_read": [
+    "https://nepalgunjmun.gov.np/"
+   ],
+   "notes": "name_en is the page title. No general office phone on the home page. One person is both information officer and grievance officer, so they appear twice. The page shows no deputy mayor."
+  },
+  {
+   "key": "dhangadhi",
+   "asked_name": "धनगढी",
+   "name_ne": "धनगढी उपमहानगरपालिका",
+   "name_en": "Dhangadhi Sub-Metro",
+   "kind": "उपमहानगरपालिका",
+   "district": "कैलाली",
+   "website": "https://dhangadhimun.gov.np/",
+   "website_found_via": "search result",
+   "opened": true,
+   "error": "",
+   "address": "धनगढी, कैलाली, सुदूरपश्चिम प्रदेश",
+   "phones": [
+    {
+     "label": "",
+     "number": "०९१-५९०६९०",
+     "evidence": "०९१-५९०६९०, ०९१-५२१४२९"
+    },
+    {
+     "label": "",
+     "number": "०९१-५२१४२९",
+     "evidence": "०९१-५९०६९०, ०९१-५२१४२९"
+    }
+   ],
+   "fax": "",
+   "toll_free": [],
+   "emails": [
+    {
+     "label": "",
+     "email": "info@dhangadhimun.gov.np",
+     "evidence": "info@dhangadhimun.gov.np, dhangadhimun2013@gmail.com"
+    },
+    {
+     "label": "",
+     "email": "dhangadhimun2013@gmail.com",
+     "evidence": "info@dhangadhimun.gov.np, dhangadhimun2013@gmail.com"
+    }
+   ],
+   "people": [
+    {
+     "role": "information_officer",
+     "role_as_written": "प्रशासकीय अधिकृत, सूचना तथा गुनासो अधिकारी",
+     "name": "सुरेन्द्र सिंह कार्की",
+     "title": "प्रशासकीय अधिकृत",
+     "phone": "9762770029",
+     "email": "dhangadhimun2013@gmail.com",
+     "evidence": "सुरेन्द्र सिंह कार्की प्रशासकीय अधिकृत, सूचना तथा गुनासो अधिकारी 9762770029 dhangadhimun2013@gmail.com",
+     "source_url": "https://dhangadhimun.gov.np/"
+    },
+    {
+     "role": "grievance_officer",
+     "role_as_written": "प्रशासकीय अधिकृत, सूचना तथा गुनासो अधिकारी",
+     "name": "सुरेन्द्र सिंह कार्की",
+     "title": "प्रशासकीय अधिकृत",
+     "phone": "9762770029",
+     "email": "dhangadhimun2013@gmail.com",
+     "evidence": "सुरेन्द्र सिंह कार्की प्रशासकीय अधिकृत, सूचना तथा गुनासो अधिकारी 9762770029 dhangadhimun2013@gmail.com",
+     "source_url": "https://dhangadhimun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "प्रमुख प्रशासकीय अधिकृत",
+     "name": "जनकराज भट्ट",
+     "title": "",
+     "phone": "9858433111",
+     "email": "eo@dhangadhimun.gov.np",
+     "evidence": "जनकराज भट्ट प्रमुख प्रशासकीय अधिकृत 9858433111 eo@dhangadhimun.gov.np",
+     "source_url": "https://dhangadhimun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "नगर प्रमुख",
+     "name": "गोपाल हमाल",
+     "title": "",
+     "phone": "9858488895",
+     "email": "mayor@dhangadhimun.gov.np",
+     "evidence": "गोपाल हमाल नगर प्रमुख 9858488895 mayor@dhangadhimun.gov.np",
+     "source_url": "https://dhangadhimun.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "उप-प्रमुख",
+     "name": "कन्दकला कुमारी राना",
+     "title": "",
+     "phone": "9848488901",
+     "email": "deputy.mayor@dhangadhimun.gov.np",
+     "evidence": "कन्दकला कुमारी राना उप-प्रमुख 9848488901 deputy.mayor@dhangadhimun.gov.np",
+     "source_url": "https://dhangadhimun.gov.np/"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "नमस्ते मेयर (गुनासो व्यवस्थापन प्रणाली)",
+     "url": "https://gunaso.dhangadhimun.gov.np/",
+     "phone": "",
+     "email": "",
+     "evidence": "नमस्ते मेयर (गुनासो व्यवस्थापन प्रणाली) /url: https://gunaso.dhangadhimun.gov.np/"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/dhangadhimun",
+    "x": "www.twitter.com/DhangadhiNepal",
+    "youtube": "https://www.youtube.com/@DhangadhiCity",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "९ पुष, २०८३, १३:२८ बजे",
+   "pages_read": [
+    "https://dhangadhimun.gov.np/"
+   ],
+   "notes": "name_en is the page title. One person is information and grievance officer, so they appear twice. The X link is written without https:// on the page. The page also shows an internal auditor, an engineer and two section officers; not recorded."
+  }
+ ]
+}

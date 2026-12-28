@@ -1,0 +1,157 @@
+{
+ "checked_on": "2026-12-28",
+ "offices": [
+  {
+   "id": "ecn",
+   "pages_opened": [
+    "https://election.gov.np/en/contact-us"
+   ],
+   "matches": true,
+   "differences": [],
+   "missing_from_file": [
+    "Contact page also links a second X account, https://twitter.com/ECNepal (the entry note mentions two accounts but not the address)",
+    "Dialling note: tel is empty for the main phone (977-1) 5328663"
+   ],
+   "could_not_check": "The home page and the province/district offices page were not opened; every contact field in the entry is on the contact page."
+  },
+  {
+   "id": "psc",
+   "pages_opened": [
+    "https://psc.gov.np/",
+    "https://psc.gov.np/article/contact-us"
+   ],
+   "matches": true,
+   "differences": [],
+   "missing_from_file": [
+    "From page 1 of the PDF embedded on the contact page: सचिव ४७७१५१३, आर्थिक प्रशासन शाखा ४७७१५१५/४७७०९८५, परीक्षा सञ्चालन शाखा ४७७०४४६/४७७१४७३, लिखित परीक्षा नतिजा तयारी शाखा (अप्रा.) ४७७१५१६",
+    "Dialling note: the tel values 4771174, 4771355 and 4771429 have no 01 area code (the PDF also prints them without it)"
+   ],
+   "could_not_check": "The contact numbers sit in a 3-page embedded PDF; only the upper part of page 1 was read, which holds every number in the entry. The rest was not read for omissions."
+  },
+  {
+   "id": "nrb",
+   "pages_opened": [
+    "https://www.nrb.org.np/contact/"
+   ],
+   "matches": true,
+   "differences": [],
+   "missing_from_file": [
+    "Central Office phones 977-1-5719644 and 977-1-5719645, listed on the contact page (the entry copies the shorter footer list)",
+    "Fax of the Banking Department 977-1-5719687 and the faxes of seven provincial offices (Biratnagar 021-442319, Janakpur 041 520302, Birgunj 051-418102, Pokhara 977 061-462561, Siddharthanagar 071 520189, Nepalgunj 081 520226, Dhangadhi 091 521322)"
+   ],
+   "could_not_check": ""
+  },
+  {
+   "id": "ciaa",
+   "pages_opened": [
+    "https://ciaa.gov.np/contact",
+    "https://ciaa.gov.np/"
+   ],
+   "matches": true,
+   "differences": [],
+   "missing_from_file": [
+    "Eight subordinate offices with phones: Itahari ०२५-५८६९७०, Bardibas ०४४-५५०६८६, Hetauda ०५७-५२३२७७, Pokhara ०६१-५७२७०१, Butwal ०७१-५३१९५८, Nepalgunj ०८१-५५०६२६, Surkhet ०८३-५२१९६०, Kanchanpur ०९९-५२१११७",
+    "Page says complaints are also taken by Viber/SMS, without giving a number"
+   ],
+   "could_not_check": ""
+  },
+  {
+   "id": "moha",
+   "pages_opened": [
+    "https://www.moha.gov.np/contact",
+    "https://www.moha.gov.np/"
+   ],
+   "matches": true,
+   "differences": [],
+   "missing_from_file": [
+    "Telephone directory page linked from the header: https://www.moha.gov.np/directory"
+   ],
+   "could_not_check": ""
+  },
+  {
+   "id": "president",
+   "pages_opened": [
+    "https://president.gov.np/7457-2/",
+    "https://president.gov.np/home/"
+   ],
+   "matches": true,
+   "differences": [],
+   "missing_from_file": [],
+   "could_not_check": ""
+  },
+  {
+   "id": "hello-sarkar",
+   "pages_opened": [
+    "https://gunaso.opmcm.gov.np/en"
+   ],
+   "matches": true,
+   "differences": [],
+   "missing_from_file": [],
+   "could_not_check": ""
+  },
+  {
+   "id": "ssf",
+   "pages_opened": [
+    "https://ssf.gov.np/contact",
+    "https://ssf.gov.np/"
+   ],
+   "matches": true,
+   "differences": [],
+   "missing_from_file": [
+    "Emails: reconcsupport@ssf.gov.np (account reconciliation), ssfnepal@ssf.gov.np (legal advice), collection@ssf.gov.np (contribution collection), ed@ssf.gov.np (executive director)",
+    "Branch/contact office emails: biratnagar@, simara@, butwal@, nepalgunj@, pokhara@, janakpur@ssf.gov.np",
+    "Rapid Response Team on the home page: ऋषिराम पाण्डेय (health institutions) 9851345814; गोपाल कर्ण (IT) 9851345813; लक्ष्मण अर्याल (foreign employment) 9851351754"
+   ],
+   "could_not_check": ""
+  },
+  {
+   "id": "kathmandu",
+   "pages_opened": [
+    "https://kathmandu.gov.np/np/contact",
+    "https://kathmandu.gov.np/np"
+   ],
+   "matches": true,
+   "differences": [],
+   "missing_from_file": [
+    "का.वा. प्रमुख (acting mayor) सुनिता डंगोल, 9851279899, mayor@kathmandu.gov.np"
+   ],
+   "could_not_check": ""
+  },
+  {
+   "id": "biratnagar",
+   "pages_opened": [
+    "https://biratnagarmun.gov.np/"
+   ],
+   "matches": true,
+   "differences": [],
+   "missing_from_file": [
+    "नगर प्रमुख नागेश कोइराला 9852020767 mayor@biratnagarmun.gov.np",
+    "उप-प्रमुख शिल्पा निराला कार्की 9852029390 deputy.mayor@biratnagarmun.gov.np"
+   ],
+   "could_not_check": ""
+  },
+  {
+   "id": "lumbini-ocmcm",
+   "pages_opened": [
+    "https://ocmcm.lumbini.gov.np/",
+    "https://ocmcm.lumbini.gov.np/useful-links"
+   ],
+   "matches": true,
+   "differences": [],
+   "missing_from_file": [
+    "मुख्यमन्त्री चेतनारायण आचार्य ९८५७०२८२३६"
+   ],
+   "could_not_check": ""
+  },
+  {
+   "id": "sudurpashchim-assembly",
+   "pages_opened": [
+    "https://assembly.sudurpashchim.gov.np/"
+   ],
+   "matches": true,
+   "differences": [],
+   "missing_from_file": [],
+   "could_not_check": ""
+  }
+ ]
+}

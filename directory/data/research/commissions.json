@@ -1,0 +1,1188 @@
+{
+ "slice": "commissions",
+ "read_on": "2026-12-28",
+ "offices": [
+  {
+   "key": "psc",
+   "asked_name": "लोक सेवा आयोग (Public Service Commission)",
+   "name_ne": "लोक सेवा आयोग",
+   "name_en": "Public Service Commission",
+   "website": "https://psc.gov.np/",
+   "website_found_via": "search result (a page on the same host; home linked from it)",
+   "opened": true,
+   "error": "",
+   "address": "कमलपोखरी, काठमाडौं, नेपाल (पो.ब.नं. : ८९७९)",
+   "phones": [
+    {
+     "label": "फोन नम्बर",
+     "number": "९७७-१-४७७१४९०",
+     "evidence": "फोन नम्बर : ९७७-१-४७७१४९०"
+    },
+    {
+     "label": "दर्ता चलानी तथा हेल्प डेस्क",
+     "number": "४७७११७४",
+     "evidence": "contact page PDF table: ५ दर्ता चलानी तथा हेल्प डेस्क ४७७११७४"
+    },
+    {
+     "label": "दरखास्त व्यवस्थापन केन्द्र",
+     "number": "०१४७७०२३४, ९७६८७७१८०३",
+     "evidence": "दरखास्त व्यवस्थापन केन्द्र : ०१४७७०२३४, ९७६८७७१८०३"
+    },
+    {
+     "label": "कम्प्यूटर इन्जिनियर",
+     "number": "९८४९३५४८४६, ९८६८७५२३६३",
+     "evidence": "कम्प्यूटर इन्जिनियर : ९८४९३५४८४६, ९८६८७५२३६३"
+    },
+    {
+     "label": "आइटी सहयोगका लागि",
+     "number": "०१४७७१५१७",
+     "evidence": "आइटी सहयोगका लागि : ०१४७७१५१७"
+    },
+    {
+     "label": "सूचना तथा प्रकाशन शाखा",
+     "number": "४७७१३५५",
+     "evidence": "contact page PDF table: २ सूचना तथा प्रकाशन शाखा ४७७१३५५"
+    },
+    {
+     "label": "प्रशासन शाखा",
+     "number": "४७७००७८/४७७१४९२",
+     "evidence": "contact page PDF table: १ प्रशासन शाखा ४७७००७८/४७७१४९२"
+    },
+    {
+     "label": "परीक्षा महाशाखा",
+     "number": "४७७१४२९",
+     "evidence": "contact page PDF table: ३ परीक्षा महाशाखा ४७७१४२९"
+    }
+   ],
+   "fax": "",
+   "toll_free": [],
+   "emails": [
+    {
+     "label": "इमेल",
+     "email": "info@psc.gov.np",
+     "evidence": "इमेल : info@psc.gov.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "प्रवक्ता/सहसचिव",
+     "name": "पुरुषोत्तम शर्मा",
+     "title": "सहसचिव",
+     "phone": "०१-४७७१४०२/ ९८५१३४०८०१",
+     "email": "",
+     "evidence": "पुरुषोत्तम शर्मा / प्रवक्ता/सहसचिव ०१-४७७१४०२/ ९८५१३४०८०१",
+     "source_url": "https://psc.gov.np/"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "सूचना अधिकारी",
+     "name": "खुबी राम पोख्रेल",
+     "title": "",
+     "phone": "०१-४७७१३५५/ ९८५१३४०८०२",
+     "email": "",
+     "evidence": "खुबी राम पोख्रेल / सूचना अधिकारी ०१-४७७१३५५/ ९८५१३४०८०२",
+     "source_url": "https://psc.gov.np/"
+    }
+   ],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/hello.psc",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "२०८३-०९-१२",
+   "pages_read": [
+    "https://psc.gov.np/",
+    "https://psc.gov.np/article/contact-us"
+   ],
+   "notes": "No complaint (गुनासो) link or officer on the home page. The contact page is a 3-page PDF of division/section and (probably) branch-office numbers; only the start of it was read, by eye from a screenshot."
+  },
+  {
+   "key": "ecn",
+   "asked_name": "निर्वाचन आयोग (Election Commission)",
+   "name_ne": "निर्वाचन आयोग नेपाल",
+   "name_en": "Election Commission Nepal",
+   "website": "https://election.gov.np/np/",
+   "website_found_via": "search result",
+   "opened": true,
+   "error": "",
+   "address": "Kantipath, Kathmandu",
+   "phones": [
+    {
+     "label": "Phone",
+     "number": "(977-1) 5328663",
+     "evidence": "Phone: (977-1) 5328663, (टोल फ्री 1102 )"
+    }
+   ],
+   "fax": "+977-1-4225580, 4221227",
+   "toll_free": [
+    {
+     "label": "टोल फ्री",
+     "number": "1102",
+     "evidence": "Phone: (977-1) 5328663, (टोल फ्री 1102 )"
+    }
+   ],
+   "emails": [
+    {
+     "label": "Email",
+     "email": "info@election.gov.np",
+     "evidence": "Email : info@election.gov.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "Spokesperson",
+     "name": "Narayan Prasad Bhattarai",
+     "title": "",
+     "phone": "",
+     "email": "spokesperson@election.gov.np",
+     "evidence": "Spokesperson / Narayan Prasad Bhattarai / Phone: - / Email: spokesperson@election.gov.np",
+     "source_url": "https://election.gov.np/en/contact-us"
+    },
+    {
+     "role": "assistant_spokesperson",
+     "role_as_written": "Assistant Spokesperson",
+     "name": "Prakash Neupane",
+     "title": "",
+     "phone": "9851321385",
+     "email": "infoa@election.gov.np",
+     "evidence": "Assistant Spokesperson / Prakash Neupane / Phone: 9851321385 / Email: infoa@election.gov.np",
+     "source_url": "https://election.gov.np/en/contact-us"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "Contact Form (general, not labelled as a complaint form)",
+     "url": "https://election.gov.np/en/contact-us",
+     "phone": "",
+     "email": "",
+     "evidence": "Contact Form / name (required) / email (required) / message (required) / Send"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/ecnofficial/",
+    "x": "https://twitter.com/ECNOfficial",
+    "youtube": "https://www.youtube.com/channel/UCQ1iYWQDmp5cAB-bb-107AQ",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "Dec 18 (embedded Facebook feed on the home page, no year shown)",
+   "pages_read": [
+    "https://election.gov.np/np/",
+    "https://election.gov.np/en/contact-us",
+    "https://election.gov.np/en/page/provincedistrict-election-offices"
+   ],
+   "notes": "TWO DIFFERENT X ADDRESSES: the footer links https://twitter.com/ECNOfficial on every page, but the contact page body links https://twitter.com/ECNepal ; the footer one is recorded. The spokesperson phone is shown as \"-\". No one is titled information officer on the pages read. Phone numbers of all province and district election offices are listed on https://election.gov.np/en/page/provincedistrict-election-offices ."
+  },
+  {
+   "key": "ciaa",
+   "asked_name": "अख्तियार दुरुपयोग अनुसन्धान आयोग (CIAA)",
+   "name_ne": "अख्तियार दुरुपयोग अनुसन्धान आयोग",
+   "name_en": "",
+   "website": "https://ciaa.gov.np/",
+   "website_found_via": "linked from https://ciaa.gov.np/complaint (search result)",
+   "opened": true,
+   "error": "",
+   "address": "टङ्गाल, काठमाडौं, नेपाल; थिरबम सडक, काठमाडौं, बागमती प्रदेश ४४६०० (पो.ब.नं.: ९९९६)",
+   "phones": [
+    {
+     "label": "फोन",
+     "number": "०१-५२६२१५१",
+     "evidence": "फोन: ०१-५२६२१५१, ०१-५२६२११९, ०१-५२६२१७३, ०१-५२६२१०२, ०१-५२६२०५९"
+    },
+    {
+     "label": "फोन",
+     "number": "०१-५२६२११९",
+     "evidence": "फोन: ०१-५२६२१५१, ०१-५२६२११९, ०१-५२६२१७३, ०१-५२६२१०२, ०१-५२६२०५९"
+    },
+    {
+     "label": "फोन",
+     "number": "०१-५२६२१७३",
+     "evidence": "फोन: ०१-५२६२१५१, ०१-५२६२११९, ०१-५२६२१७३, ०१-५२६२१०२, ०१-५२६२०५९"
+    },
+    {
+     "label": "फोन",
+     "number": "०१-५२६२१०२",
+     "evidence": "फोन: ०१-५२६२१५१, ०१-५२६२११९, ०१-५२६२१७३, ०१-५२६२१०२, ०१-५२६२०५९"
+    },
+    {
+     "label": "फोन",
+     "number": "०१-५२६२०५९",
+     "evidence": "फोन: ०१-५२६२१५१, ०१-५२६२११९, ०१-५२६२१७३, ०१-५२६२१०२, ०१-५२६२०५९"
+    }
+   ],
+   "fax": "",
+   "toll_free": [
+    {
+     "label": "हटलाइन",
+     "number": "१०७",
+     "evidence": "हटलाइन १०७"
+    },
+    {
+     "label": "टोल फ्री",
+     "number": "१६६०-०१-२२२३३",
+     "evidence": "टोल फ्री १६६०-०१-२२२३३"
+    }
+   ],
+   "emails": [
+    {
+     "label": "इमेल",
+     "email": "info@ciaa.gov.np",
+     "evidence": "इमेल: info@ciaa.gov.np"
+    },
+    {
+     "label": "उजुरी",
+     "email": "ujuri@ciaa.gov.np",
+     "evidence": "उजुरी गर्ने माध्यमहरू / इमेल: ujuri@ciaa.gov.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "प्रवक्ता",
+     "name": "सुरेश न्यौपाने",
+     "title": "",
+     "phone": "९८५१२३३२८१",
+     "email": "",
+     "evidence": "सुरेश न्यौपाने / प्रवक्ता / ९८५१२३३२८१",
+     "source_url": "https://ciaa.gov.np/"
+    },
+    {
+     "role": "assistant_spokesperson",
+     "role_as_written": "सहायक प्रवक्ता एवं सूचना अधिकारी",
+     "name": "हरि प्रसाद गुरागाई",
+     "title": "",
+     "phone": "९८५११८७३०८",
+     "email": "",
+     "evidence": "हरि प्रसाद गुरागाई / सहायक प्रवक्ता एवं सूचना अधिकारी / ९८५११८७३०८",
+     "source_url": "https://ciaa.gov.np/"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "सहायक प्रवक्ता एवं सूचना अधिकारी",
+     "name": "हरि प्रसाद गुरागाई",
+     "title": "",
+     "phone": "९८५११८७३०८",
+     "email": "",
+     "evidence": "हरि प्रसाद गुरागाई / सहायक प्रवक्ता एवं सूचना अधिकारी / ९८५११८७३०८",
+     "source_url": "https://ciaa.gov.np/"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "अनलाइन उजुरी",
+     "url": "https://ciaa.gov.np/complaint",
+     "phone": "१०७",
+     "email": "ujuri@ciaa.gov.np",
+     "evidence": "उजुरी गर्ने माध्यमहरू: अनलाइन उजुरी फारम https://ciaa.gov.np/complaint ; हटलाइन: १०७ ; टोल फ्री: १६६०-०१-२२२३३ ; इमेल: ujuri@ciaa.gov.np"
+    },
+    {
+     "label": "गुनासो तथा सुझाव",
+     "url": "https://ciaa.gov.np/contact",
+     "phone": "",
+     "email": "",
+     "evidence": "›गुनासो तथा सुझाव /url: https://ciaa.gov.np/contact"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/NepalCIAA",
+    "x": "https://twitter.com/ciaa_nepal",
+    "youtube": "https://www.youtube.com/@ciaanepal7566",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "२०८३-०९-०८",
+   "pages_read": [
+    "https://ciaa.gov.np/complaint",
+    "https://ciaa.gov.np/",
+    "https://ciaa.gov.np/contact"
+   ],
+   "notes": "One person holds both the assistant spokesperson and information officer roles, so the person is listed twice. The contact page says complaints are also taken by Viber / SMS (\"भाइबर / एसएमएस, फेसबुक तथा ट्विटर सन्देश\") but gives no Viber number. Phones, fax and emails of 8 regional offices are on the home and contact pages and https://ciaa.gov.np/offices . Three pages were read (the complaint page first, because the site root was not in the search results)."
+  },
+  {
+   "key": "oag",
+   "asked_name": "महालेखापरीक्षकको कार्यालय (Office of the Auditor General)",
+   "name_ne": "महालेखापरीक्षकको कार्यालय",
+   "name_en": "Office of the Auditor General",
+   "website": "https://oag.gov.np/",
+   "website_found_via": "search result",
+   "opened": true,
+   "error": "",
+   "address": "अनामनगर , काठमाण्डौ नेपाल (पोष्ट बक्स नम्बर : १३३२८)",
+   "phones": [
+    {
+     "label": "व्यवस्थापन",
+     "number": "+९७७-१-४७७१२७०",
+     "evidence": "व्यवस्थापन : +९७७-१-४७७१२७०"
+    },
+    {
+     "label": "आर्थिक प्रशासन",
+     "number": "+९७७-१-४७७०६२३",
+     "evidence": "आर्थिक प्रशासन : +९७७-१-४७७०६२३"
+    },
+    {
+     "label": "सूचना पाटी",
+     "number": "९८५१३५४००७/ ९८५१३५४०२३",
+     "evidence": "सूचना पाटी : ९८५१३५४००७/ ९८५१३५४०२३"
+    }
+   ],
+   "fax": "",
+   "toll_free": [
+    {
+     "label": "टोल-फ्रि नम्बर",
+     "number": "१८१०५००००६१",
+     "evidence": "टोल-फ्रि नम्बर : १८१०५००००६१"
+    }
+   ],
+   "emails": [
+    {
+     "label": "इमेल",
+     "email": "oagnep@ntc.net.np",
+     "evidence": "इमेल : oagnep@ntc.net.np / dir.admin@oagnep.gov.np"
+    },
+    {
+     "label": "इमेल",
+     "email": "dir.admin@oagnep.gov.np",
+     "evidence": "इमेल : oagnep@ntc.net.np / dir.admin@oagnep.gov.np"
+    },
+    {
+     "label": "व्यवस्थापन ईमेल",
+     "email": "info@oagnep.gov.np",
+     "evidence": "व्यवस्थापन ईमेल : info@oagnep.gov.np"
+    },
+    {
+     "label": "नाम्स सहायता",
+     "email": "nams@oag.gov.np",
+     "evidence": "नाम्स सहायता:nams@oag.gov.np:-"
+    }
+   ],
+   "people": [],
+   "complaints": [
+    {
+     "label": "gunaso@oagnep.gov.np (shown under the Auditor General, home page)",
+     "url": "",
+     "phone": "",
+     "email": "gunaso@oagnep.gov.np",
+     "evidence": "तोयम राया / महालेखापरीक्षक / gunaso@oagnep.gov.np"
+    },
+    {
+     "label": "गुनासो तथा उजुरी QR (footer image, no link address)",
+     "url": "",
+     "phone": "",
+     "email": "",
+     "evidence": "गुनासो तथा उजुरी भएमा QR स्क्यान गर्नुहोस्।"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "अन्तिम पटक अपडेट गरिएक: 2026-12-28 (may be automatic; newest dated item २०८३-०२-०४)",
+   "pages_read": [
+    "https://oag.gov.np/",
+    "https://oag.gov.np/contact"
+   ],
+   "notes": "No spokesperson or information officer and no social media links on the two pages read. The English name is from the page title \"OAGN-Office of the Auditor General\" and the logo text. A staff list is linked at https://oag.gov.np/member-list (not opened)."
+  },
+  {
+   "key": "nhrc",
+   "asked_name": "राष्ट्रिय मानव अधिकार आयोग (National Human Rights Commission)",
+   "name_ne": "राष्ट्रिय मानव अधिकार आयोग",
+   "name_en": "National Human Rights Commission - Nepal",
+   "website": "https://www.nhrcnepal.org/",
+   "website_found_via": "search result",
+   "opened": true,
+   "error": "",
+   "address": "Harihar Bhawan, Pulchowk, Lalitpur, Nepal (G.P.O. Box: 9182, Kathmandu, Nepal)",
+   "phones": [
+    {
+     "label": "Telephone (Hunting Line)",
+     "number": "00977-(0)1-5010015",
+     "evidence": "Telephone : 00977-(0)1-5010015 (Hunting Line)"
+    },
+    {
+     "label": "NHRC Hotline (24 Hours, 365 Days)",
+     "number": "+977-1-5010000",
+     "evidence": "NHRC Hotline - +977-1-5010000 (24 Hours, 365 Days)"
+    },
+    {
+     "label": "Audio Notice Board Service No",
+     "number": "1618-01-5010015",
+     "evidence": "Audio Notice Board Service No : 1618-01-5010015"
+    }
+   ],
+   "fax": "00977-(0)1-5547973",
+   "toll_free": [],
+   "emails": [
+    {
+     "label": "Email Address",
+     "email": "nhrc@nhrcnepal.org",
+     "evidence": "Email Address : nhrc@nhrcnepal.org"
+    },
+    {
+     "label": "Complaints",
+     "email": "complaints@nhrcnepal.org",
+     "evidence": "Complaints : complaints@nhrcnepal.org"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "Spokesperson",
+     "name": "Dr. Tikaram Pokharel",
+     "title": "Joint Secretary",
+     "phone": "Phone: 15010015 Ext: 108; Mobile: 9851053127",
+     "email": "tikaram.pokharel@nhrcnepal.org",
+     "evidence": "Spokesperson / Dr. Tikaram Pokharel / Joint Secretary / Phone: 15010015 / Ext: 108 / Mobile: 9851053127 / Email: tikaram.pokharel@nhrcnepal.org",
+     "source_url": "https://www.nhrcnepal.org/"
+    },
+    {
+     "role": "assistant_spokesperson",
+     "role_as_written": "Assistant Spokesperson",
+     "name": "Shyam Babu Kafle",
+     "title": "Under Secretary",
+     "phone": "Phone: 15010015 Ext: 189; Mobile: 9851199095",
+     "email": "shyam.kafle@nhrcnepal.org",
+     "evidence": "Assistant Spokesperson / Shyam Babu Kafle / Under Secretary / Phone: 15010015 / Ext: 189 / Mobile: 9851199095 / Email: shyam.kafle@nhrcnepal.org",
+     "source_url": "https://www.nhrcnepal.org/"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "Information Officer",
+     "name": "Pawan Kumar Bhatta",
+     "title": "Under Secretary",
+     "phone": "Phone: 15010015 Ext: 160; Mobile: 9851222525",
+     "email": "Information.officer@nhrcnepal.org",
+     "evidence": "Information Officer / Pawan Kumar Bhatta / Under Secretary / Phone: 15010015 / Ext: 160 / Mobile: 9851222525 / Email: Information.officer@nhrcnepal.org",
+     "source_url": "https://www.nhrcnepal.org/"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "Online Complaint Registration",
+     "url": "https://www.nhrcnepal.org/online_complaint",
+     "phone": "",
+     "email": "complaints@nhrcnepal.org",
+     "evidence": "Online Complaint Registration /url: https://www.nhrcnepal.org/online_complaint ; Complaints : complaints@nhrcnepal.org"
+    },
+    {
+     "label": "NHRC Hotline",
+     "url": "",
+     "phone": "+977-1-5010000",
+     "email": "",
+     "evidence": "NHRC Hotline - +977-1-5010000 (24 Hours, 365 Days)"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/NepalNHRC/",
+    "x": "https://twitter.com/NepalNHRC/",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "मिति २०८३/०९/०१ (newest press release: 2026-12-09)",
+   "pages_read": [
+    "https://www.nhrcnepal.org/",
+    "https://www.nhrcnepal.org/contact_us"
+   ],
+   "notes": "FAX CONFLICT: the footer gives 00977-(0)1-5547973, the central office box on the contact page gives 00977-(0)1-5447973; the footer one is recorded. The staff boxes write the phone as \"15010015\" (as shown), while the main line is written 00977-(0)1-5010015. The YouTube icon links to \"#\" (no address). English version read; the Nepali name is from Nepali notice titles on the same page. An automatic \"request is being verified\" page showed first and passed by itself with no interaction. Province office contacts are on the contact page; provincial information officers are listed at https://www.nhrcnepal.org/member/information_officer (not opened)."
+  },
+  {
+   "key": "nnrfc",
+   "asked_name": "राष्ट्रिय प्राकृतिक स्रोत तथा वित्त आयोग (National Natural Resources and Fiscal Commission)",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://nnrfc.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout (same on the single retry)",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"राष्ट्रिय प्राकृतिक स्रोत तथा वित्त आयोग\"."
+  },
+  {
+   "key": "nwc",
+   "asked_name": "राष्ट्रिय महिला आयोग (National Women Commission)",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://nwc.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout (same on the single retry)",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"National Women Commission\"."
+  },
+  {
+   "key": "ndc",
+   "asked_name": "राष्ट्रिय दलित आयोग (National Dalit Commission)",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://ndc.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout (same on the single retry)",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"राष्ट्रिय दलित आयोग\"."
+  },
+  {
+   "key": "ninc",
+   "asked_name": "राष्ट्रिय समावेशी आयोग (National Inclusion Commission)",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://ninc.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout (same on the single retry)",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"राष्ट्रिय समावेशी आयोग\"."
+  },
+  {
+   "key": "inc",
+   "asked_name": "आदिवासी जनजाति आयोग (Indigenous Nationalities Commission)",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://inc.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout (same on the single retry)",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"आदिवासी जनजाति आयोग\"."
+  },
+  {
+   "key": "madhesi",
+   "asked_name": "मधेशी आयोग (Madhesi Commission)",
+   "name_ne": "मधेशी आयोग",
+   "name_en": "Madheshi Commission",
+   "website": "https://madheshicommission.gov.np/",
+   "website_found_via": "search result (https://madheshicommission.gov.np/team); home linked from it",
+   "opened": true,
+   "error": "",
+   "address": "",
+   "phones": [
+    {
+     "label": "फोन नं.",
+     "number": "01-5269185",
+     "evidence": "गुनासो / उजुरीका लागि /सम्पर्क: 01-5269185 (फोन नं.)"
+    },
+    {
+     "label": "प्रशासकीय विषयका लागि",
+     "number": "1148",
+     "evidence": "गुनासो / उजुरीका लागि /सम्पर्क: 1148 (प्रशासकीय विषयका लागि)"
+    }
+   ],
+   "fax": "01-5269185",
+   "toll_free": [
+    {
+     "label": "टोल फ्री नं .",
+     "number": "16600116185",
+     "evidence": "गुनासो / उजुरीका लागि /सम्पर्क: 16600116185 (टोल फ्री नं .)"
+    }
+   ],
+   "emails": [
+    {
+     "label": "ईमेल",
+     "email": "madheshicommission@gmail.com",
+     "evidence": "madheshicommission@gmail.com (ईमेल)"
+    }
+   ],
+   "people": [
+    {
+     "role": "grievance_officer",
+     "role_as_written": "गुनासो सुन्ने अधिकारी",
+     "name": "नरेश राज खरेल",
+     "title": "सचिव",
+     "phone": "9841813102",
+     "email": "nareshraj.kharel@nepal.gov.np",
+     "evidence": "नरेश राज खरेल / 9841813102 / nareshraj.kharel@nepal.gov.np / गुनासो सुन्ने अधिकारी",
+     "source_url": "https://madheshicommission.gov.np/"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "सुचना अधिकारी",
+     "name": "रमेश कुमार दास",
+     "title": "",
+     "phone": "9851179936",
+     "email": "ramesh.das@nepal.gov.np",
+     "evidence": "रमेश कुमार दास / 9851179936 / ramesh.das@nepal.gov.np / सुचना अधिकारी",
+     "source_url": "https://madheshicommission.gov.np/"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "अनलाईन उजुरी",
+     "url": "https://madheshicommission.gov.np/complain",
+     "phone": "",
+     "email": "",
+     "evidence": "अनलाईन उजुरी"
+    },
+    {
+     "label": "Hello Sarkar",
+     "url": "https://gunaso.opmcm.gov.np/en",
+     "phone": "",
+     "email": "",
+     "evidence": "Hello Sarkar"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/profile.php?id=61574306476082",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "२०८३-०८-१२",
+   "pages_read": [
+    "https://madheshicommission.gov.np/team",
+    "https://madheshicommission.gov.np/"
+   ],
+   "notes": "Spelling on the site: \"मधेशी आयोग\" / \"Madheshi Commission\" (page title: \"मधेसी आयोग\"). A second address, http://mcommission.gov.np/ (search title \"मधेसी आयोग\"), did not open (connection timeout, tried once), so which of the two is the current site could not be compared; this one has notices up to २०८३-०८-१२. The page gives the same number for phone and fax. No spokesperson and no street address on the pages read. Two social icons both link to the same Facebook page."
+  },
+  {
+   "key": "tharu",
+   "asked_name": "थारू आयोग (Tharu Commission)",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://tharucommission.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout (same on the single retry)",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"थारू आयोग\"."
+  },
+  {
+   "key": "muslim",
+   "asked_name": "मुस्लिम आयोग (Muslim Commission)",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://muslimcommission.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout (same on the single retry)",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"मुस्लिम आयोग\"."
+  },
+  {
+   "key": "attorney-general",
+   "asked_name": "महान्यायाधिवक्ताको कार्यालय (Office of the Attorney General)",
+   "name_ne": "महान्यायाधिवक्ताको कार्यालय, नेपाल",
+   "name_en": "",
+   "website": "https://ag.gov.np/",
+   "website_found_via": "search result",
+   "opened": true,
+   "error": "",
+   "address": "रामशाहपथ, काठमाडौं, नेपाल",
+   "phones": [
+    {
+     "label": "सम्पर्क ठेगाना",
+     "number": "०१-४२००८१८, ४२००८२५, ४२००८०७",
+     "evidence": "सम्पर्क ठेगाना / ☎ ०१-४२००८१८, ४२००८२५, ४२००८०७"
+    },
+    {
+     "label": "हेल्प डेस्क",
+     "number": "014200800",
+     "evidence": "हेल्प डेस्क 014200800"
+    },
+    {
+     "label": "top bar",
+     "number": "+977-1-4200000",
+     "evidence": "☎ +977-1-4200000"
+    }
+   ],
+   "fax": "",
+   "toll_free": [],
+   "emails": [
+    {
+     "label": "",
+     "email": "info@ag.gov.np",
+     "evidence": "info@ag.gov.np | ags@ag.gov.np"
+    },
+    {
+     "label": "",
+     "email": "ags@ag.gov.np",
+     "evidence": "info@ag.gov.np | ags@ag.gov.np"
+    },
+    {
+     "label": "प्रशासन शाखा",
+     "email": "prasasan@ag.gov.np",
+     "evidence": "प्रशासन शाखा prasasan@ag.gov.np"
+    },
+    {
+     "label": "लेखा शाखा",
+     "email": "account@ag.gov.np",
+     "evidence": "लेखा शाखा account@ag.gov.np"
+    },
+    {
+     "label": "मुद्दा शाखा",
+     "email": "muddha@ag.gov.np",
+     "evidence": "मुद्दा शाखा muddha@ag.gov.np"
+    },
+    {
+     "label": "पुनरावेदन शाखा",
+     "email": "appeal@ag.gov.np",
+     "evidence": "पुनरावेदन शाखा appeal@ag.gov.np"
+    },
+    {
+     "label": "रिट शाखा",
+     "email": "writ@ag.gov.np",
+     "evidence": "रिट शाखा writ@ag.gov.np"
+    },
+    {
+     "label": "दर्ता चलानी शाखा",
+     "email": "dartachalani@ag.gov.np",
+     "evidence": "दर्ता चलानी शाखा dartachalani@ag.gov.np"
+    },
+    {
+     "label": "योजना महाशाखा",
+     "email": "planning@ag.gov.np",
+     "evidence": "योजना महाशाखा planning@ag.gov.np"
+    },
+    {
+     "label": "सूचना प्रविधि महाशाखा",
+     "email": "it@ag.gov.np",
+     "evidence": "सूचना प्रविधि महाशाखा it@ag.gov.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "प्रवक्ता",
+     "name": "श्री दिनेशप्रसाद घिमिरे",
+     "title": "",
+     "phone": "9851406924",
+     "email": "",
+     "evidence": "प्रवक्ता / श्री दिनेशप्रसाद घिमिरे / 9851406924",
+     "source_url": "https://ag.gov.np/"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "सूचना अधिकारी",
+     "name": "श्री पुष्पराज बास्तोला",
+     "title": "",
+     "phone": "9851311039",
+     "email": "",
+     "evidence": "सूचना अधिकारी / श्री पुष्पराज बास्तोला / 9851311039",
+     "source_url": "https://ag.gov.np/"
+    }
+   ],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://facebook.com/oagnepal/",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "२०८३-०९-०१",
+   "pages_read": [
+    "https://ag.gov.np/"
+   ],
+   "notes": "THREE DIFFERENT PHONES on one page: footer contact box, help desk, and a top-bar number +977-1-4200000 that looks like a template placeholder (my judgement, not stated on the site); prefer the footer and help desk numbers. The \"गुनासो तथा सुझाव\" tile links to \"#\", so no complaint address. The site has been rebuilt: older addresses from search (/informationOfficer, /contact, /oag-post/...) give 404. Lists of special, high and district attorney offices: https://ag.gov.np/offices/special , /offices/high , /offices/district ."
+  },
+  {
+   "key": "npc",
+   "asked_name": "राष्ट्रिय योजना आयोग (National Planning Commission)",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://npc.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout (same on the single retry)",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"राष्ट्रिय योजना आयोग\"."
+  },
+  {
+   "key": "nic",
+   "asked_name": "राष्ट्रिय सूचना आयोग (National Information Commission)",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://nic.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout (same on the single retry)",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"राष्ट्रिय सूचना आयोग\". Search also lists https://nic.gov.np/category/pio-list-download (by its address, a download list of public information officers of other bodies); not opened, not confirmed."
+  },
+  {
+   "key": "ugc",
+   "asked_name": "विश्वविद्यालय अनुदान आयोग (University Grants Commission)",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://ugcnepal.edu.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout (same on the single retry)",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"विश्वविद्यालय अनुदान आयोग\"."
+  },
+  {
+   "key": "erc",
+   "asked_name": "विद्युत नियमन आयोग (Electricity Regulatory Commission)",
+   "name_ne": "विद्युत नियमन आयोग",
+   "name_en": "",
+   "website": "https://erc.gov.np/",
+   "website_found_via": "search result",
+   "opened": true,
+   "error": "",
+   "address": "सानो गौचरण, काठमाडौं, नेपाल",
+   "phones": [
+    {
+     "label": "फोन नं",
+     "number": "(+९७७)-०१-४५२२४४२",
+     "evidence": "फोन नं: (+९७७)-०१-४५२२४४२"
+    }
+   ],
+   "fax": "",
+   "toll_free": [
+    {
+     "label": "Toll Free Number",
+     "number": "११६२",
+     "evidence": "अन्य सम्पर्क नम्बर-१:(+९७७)-Toll Free Number: ११६२"
+    }
+   ],
+   "emails": [
+    {
+     "label": "इमेल",
+     "email": "info@erc.gov.np",
+     "evidence": "इमेल: info@erc.gov.np, erc@ntc.net.np"
+    },
+    {
+     "label": "इमेल",
+     "email": "erc@ntc.net.np",
+     "evidence": "इमेल: info@erc.gov.np, erc@ntc.net.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "सचिव/ प्रवक्ता",
+     "name": "मन देवी श्रेष्ठ",
+     "title": "सचिव",
+     "phone": "९८४१४५८८८९",
+     "email": "",
+     "evidence": "मन देवी श्रेष्ठ / सचिव/ प्रवक्ता / ९८४१४५८८८९",
+     "source_url": "https://erc.gov.np/"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "गुनासो सुन्ने अधिकारी/ सूचना अधिकारी",
+     "name": "दिपेन्द्र न्यौपाने",
+     "title": "",
+     "phone": "९७६८५८०६९१",
+     "email": "",
+     "evidence": "दिपेन्द्र न्यौपाने / गुनासो सुन्ने अधिकारी/ सूचना अधिकारी / ९७६८५८०६९१",
+     "source_url": "https://erc.gov.np/"
+    },
+    {
+     "role": "grievance_officer",
+     "role_as_written": "गुनासो सुन्ने अधिकारी/ सूचना अधिकारी",
+     "name": "दिपेन्द्र न्यौपाने",
+     "title": "",
+     "phone": "९७६८५८०६९१",
+     "email": "",
+     "evidence": "दिपेन्द्र न्यौपाने / गुनासो सुन्ने अधिकारी/ सूचना अधिकारी / ९७६८५८०६९१",
+     "source_url": "https://erc.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "GCMC सम्पर्क व्यक्ति",
+     "name": "शिक्षा भुसाल",
+     "title": "",
+     "phone": "९८४०१७६०००",
+     "email": "",
+     "evidence": "शिक्षा भुसाल / GCMC सम्पर्क व्यक्ति / ९८४०१७६०००",
+     "source_url": "https://erc.gov.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "सूचना प्रविधि अधिकृत",
+     "name": "प्रवेश पोख्रेल",
+     "title": "",
+     "phone": "९८५१४०७८५९",
+     "email": "",
+     "evidence": "प्रवेश पोख्रेल / सूचना प्रविधि अधिकृत / ९८५१४०७८५९",
+     "source_url": "https://erc.gov.np/"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "गुनासो व्यवस्थापन",
+     "url": "https://erc.gov.np/contact-us",
+     "phone": "",
+     "email": "",
+     "evidence": "link \"गुनासो व्यवस्थापन\" /url: /contact-us"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/profile.php?id=61592295556758",
+    "x": "https://x.com/Erc2074",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "२०८३ कार्तिक १२ गते",
+   "pages_read": [
+    "https://erc.gov.np/"
+   ],
+   "notes": "One person holds both the grievance and information officer roles, listed twice. A third social icon links to \"#\" (no address)."
+  },
+  {
+   "key": "nvc",
+   "asked_name": "राष्ट्रिय सतर्कता केन्द्र (National Vigilance Centre)",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://nvc.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout (same on the single retry)",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Address from search only, not confirmed live. Search result title for it: \"राष्ट्रिय सतर्कता केन्द्र\"."
+  }
+ ]
+}

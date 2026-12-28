@@ -1,0 +1,37 @@
+{
+ "slice": "local",
+ "read_on": "2026-12-28",
+ "found": false,
+ "tried": [
+  {
+   "url": "https://mofaga.gov.np/local-contact?visible=753",
+   "why": "search result titled सङ्‍घीय मामिला तथा सामान्य प्रशासन मन्त्रालय-स्थानीय तहको सम्पर्क; by its title and address this is probably the full list",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout",
+   "tries": 2
+  },
+  {
+   "url": "https://molcfaga.gov.np/",
+   "why": "the ministry's new-name site, linked from the Pokhara and Butwal city sites",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout",
+   "tries": 2
+  },
+  {
+   "url": "https://www.moga.gov.np/local-contact?page=51",
+   "why": "search result with the same title on the ministry's older domain; the address suggests a paginated list",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout",
+   "tries": 2
+  },
+  {
+   "url": "https://ocmcm.bagamati.gov.np/pages/local-level-details/",
+   "why": "search result titled स्थानीय तहका विवरण; one province only",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout",
+   "tries": 2
+  }
+ ],
+ "rows": [],
+ "notes": "No official list opened, so no rows were copied. Search also returned https://mofaga.gov.np/local-contact, https://www.mofaga.gov.np/local-contact/sub-metro-prov-2, https://mofald.gov.np/en/municipality-contact-details and https://dccpalpa.gov.np/lg-contact; these were not opened because the limit was four pages."
+}

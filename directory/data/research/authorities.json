@@ -1,0 +1,2050 @@
+{
+ "slice": "authorities",
+ "read_on": "2026-12-28",
+ "offices": [
+  {
+   "key": "nrb",
+   "asked_name": "नेपाल राष्ट्र बैंक (Nepal Rastra Bank)",
+   "name_ne": "नेपाल राष्ट्र बैंक",
+   "name_en": "Nepal Rastra Bank",
+   "website": "https://www.nrb.org.np/",
+   "website_found_via": "search result",
+   "opened": true,
+   "error": "",
+   "address": "Baluwatar Kathmandu, Nepal, P.O. Box 73",
+   "phones": [
+    {
+     "label": "Central Office",
+     "number": "977 1 5719641, 5719642, 5719643, 5719653, 5719659",
+     "evidence": "Central Office / 977 1 5719641, 5719642, 5719643, 5719653, 5719659"
+    },
+    {
+     "label": "Banking Department, Thapathali",
+     "number": "977-1-5925572, 977-1-5925573, 977-1-5925574, 977-1-5925575",
+     "evidence": "Nepal Rastra Bank Banking Department / Thapathali Kathmandu, Nepal / Phones: 977-1-5925572 977-1-5925573 977-1-5925574 977-1-5925575"
+    },
+    {
+     "label": "Nepal Rastra Bank, Biratnagar",
+     "number": "977-21-442190, 977-21-442058, 977-21-442772",
+     "evidence": "Nepal Rastra Bank, Biratnagar / Phones: 977-21-442190, 977-21-442058, 977-21-442772"
+    },
+    {
+     "label": "Nepal Rastra Bank, Janakpur",
+     "number": "977-41-520362",
+     "evidence": "Nepal Rastra Bank, Janakpur / Phones: 977-41-520362"
+    },
+    {
+     "label": "Nepal Rastra Bank, Birgunj",
+     "number": "977-51-418098, 977-51-418272, 977-51-418165",
+     "evidence": "Nepal Rastra Bank, Birgunj / Phones: 977-51-418098, 977-51-418272, 977-51-418165"
+    },
+    {
+     "label": "Nepal Rastra Bank, Pokhara",
+     "number": "977-61-462714, 977-61-465115",
+     "evidence": "Nepal Rastra Bank, Pokhara / Phones: 977-61-462714, 977-61-465115"
+    },
+    {
+     "label": "Nepal Rastra Bank, Siddharthanagar",
+     "number": "977-71-520188",
+     "evidence": "Nepal Rastra Bank, Siddharthanagar / Phones: 977-71-520188"
+    },
+    {
+     "label": "Nepal Rastra Bank, Nepalgunj",
+     "number": "977-81-520683",
+     "evidence": "Nepal Rastra Bank, Nepalgunj / Phones: 977-81-520683"
+    },
+    {
+     "label": "Nepal Rastra Bank, Dhangadhi",
+     "number": "977-91-523172",
+     "evidence": "Nepal Rastra Bank, Dhangadhi / Phones: 977-91-523172"
+    },
+    {
+     "label": "Nepal Rastra Bank, Surkhet",
+     "number": "977-83-520517",
+     "evidence": "Nepal Rastra Bank, Surkhet / Phones: 977-83-520517"
+    }
+   ],
+   "fax": "977 1 5719601",
+   "toll_free": [],
+   "emails": [],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "Spokesperson",
+     "name": "Mr. Guru Prasad Paudel",
+     "title": "",
+     "phone": "+977-1-5719641/42/43/44, (Ext: 2105); Mob: +977-9767983232",
+     "email": "spokesperson@nrb.org.np",
+     "evidence": "Spokesperson / Mr. Guru Prasad Paudel / Office-Tel: +977-1-5719641/42/43/44, (Ext: 2105) / Mob: +977-9767983232 / Email: spokesperson@nrb.org.np",
+     "source_url": "https://www.nrb.org.np/"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "Deputy Spokesperson & Information Officer",
+     "name": "Ms. Sudha Shrestha",
+     "title": "",
+     "phone": "+977-01-5719603 (Ext. 2141); Mob: +977-9741803278",
+     "email": "information@nrb.org.np",
+     "evidence": "Deputy Spokesperson & Information Officer / Ms. Sudha Shrestha / Office-Tel: +977-01-5719603 (Ext. 2141) / Mob: +977-9741803278 / Email: information@nrb.org.np",
+     "source_url": "https://www.nrb.org.np/"
+    },
+    {
+     "role": "assistant_spokesperson",
+     "role_as_written": "Deputy Spokesperson & Information Officer",
+     "name": "Ms. Sudha Shrestha",
+     "title": "",
+     "phone": "+977-01-5719603 (Ext. 2141); Mob: +977-9741803278",
+     "email": "information@nrb.org.np",
+     "evidence": "Deputy Spokesperson & Information Officer / Ms. Sudha Shrestha / Office-Tel: +977-01-5719603 (Ext. 2141) / Mob: +977-9741803278 / Email: information@nrb.org.np",
+     "source_url": "https://www.nrb.org.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "Assistant Information Officer",
+     "name": "Mr. Sushil Gyawali",
+     "title": "",
+     "phone": "+977-01-5719603 (Ext. 2139)",
+     "email": "information@nrb.org.np",
+     "evidence": "Assistant Information Officer / Mr. Sushil Gyawali / Office-Tel: +977-01-5719603 (Ext. 2139) / Email: information@nrb.org.np",
+     "source_url": "https://www.nrb.org.np/"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "Financial Consumer Protection Portal (गुनासो दर्ता)",
+     "url": "http://gunaso.nrb.org.np/",
+     "phone": "",
+     "email": "",
+     "evidence": "Financial Consumer Protection Portal (गुनासो दर्ता) /url: http://gunaso.nrb.org.np/"
+    },
+    {
+     "label": "Feedback",
+     "url": "https://www.nrb.org.np/feedback/",
+     "phone": "",
+     "email": "",
+     "evidence": "Feedback /url: /feedback/"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/NRB.CentralBank",
+    "x": "https://twitter.com/NepalRastraBank",
+    "youtube": "https://www.youtube.com/channel/UCzIWcAGlJDssOei-uW3cWcQ",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "December 28, 2026",
+   "pages_read": [
+    "https://www.nrb.org.np/",
+    "https://www.nrb.org.np/contact/"
+   ],
+   "notes": "One person holds the combined post \"Deputy Spokesperson & Information Officer\"; listed under both roles. The contact page adds 977-1-5719644 and 977-1-5719645 to the central office numbers that the footer lists. Officer number is written +977-01-5719603 (with both 977 and 01) on the site. No general office email on the pages read. https://www.nrb.org.np/social-media failed once (\"connection termination\") and was not needed: the footer links the accounts. The gunaso.nrb.org.np portal was not opened."
+  },
+  {
+   "key": "sebon",
+   "asked_name": "नेपाल धितोपत्र बोर्ड (Securities Board of Nepal, SEBON)",
+   "name_ne": "नेपाल धितोपत्र बोर्ड",
+   "name_en": "Securities Board of Nepal",
+   "website": "https://www.sebon.gov.np/",
+   "website_found_via": "given in task",
+   "opened": true,
+   "error": "",
+   "address": "Khumaltar, Lalitpur, Nepal, PO Box: 9031",
+   "phones": [
+    {
+     "label": "Phone",
+     "number": "+977 1 5254057, 5253162, 5444077",
+     "evidence": "Phone: +977 1 5254057, 5253162, 5444077, Fax: +977 1 5541058"
+    }
+   ],
+   "fax": "+977 1 5541058",
+   "toll_free": [
+    {
+     "label": "Toll Free Number",
+     "number": "1660 01 44433",
+     "evidence": "Toll Free Number: 1660 01 44433"
+    }
+   ],
+   "emails": [
+    {
+     "label": "Email",
+     "email": "support@sebon.gov.np",
+     "evidence": "support@sebon.gov.np"
+    },
+    {
+     "label": "Grievances Email",
+     "email": "gunaso@sebon.gov.np",
+     "evidence": "Grievances Email: gunaso@sebon.gov.np"
+    },
+    {
+     "label": "For International Communication",
+     "email": "oia@sebon.gov.np",
+     "evidence": "For International Communication: oia@sebon.gov.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "Spokesperson",
+     "name": "Mr. Niranjaya Ghimire",
+     "title": "Deputy Executive Director",
+     "phone": "+977 1 5444077 Ext 415",
+     "email": "niranjaya.ghimire@sebon.gov.np",
+     "evidence": "Mr. Niranjaya Ghimire / Deputy Executive Director Spokesperson / Phone : +977 1 5444077 Ext 415 / Email : niranjaya.ghimire@sebon.gov.np",
+     "source_url": "https://www.sebon.gov.np/"
+    },
+    {
+     "role": "assistant_spokesperson",
+     "role_as_written": "Assistant Spokesperson",
+     "name": "Mr. Tola Kanta Neupane, CFA",
+     "title": "Director",
+     "phone": "+977 1 5444077 Ext 185",
+     "email": "tola.kn@sebon.gov.np",
+     "evidence": "Mr. Tola Kanta Neupane, CFA / Director Assistant Spokesperson / Phone : +977 1 5444077 Ext 185 / Email: tola.kn@sebon.gov.np",
+     "source_url": "https://www.sebon.gov.np/"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "Information Officer",
+     "name": "Mr. Suraj Pradhananga",
+     "title": "Director",
+     "phone": "+977 1 5444077 Ext 314",
+     "email": "suraj.pradhananga@sebon.gov.np",
+     "evidence": "Mr. Suraj Pradhananga / Director Information Officer / Phone : +977 1 5444077 Ext 314 / Email: suraj.pradhananga@sebon.gov.np",
+     "source_url": "https://www.sebon.gov.np/"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "Register a Complain",
+     "url": "https://www.sebon.gov.np/grievance",
+     "phone": "",
+     "email": "",
+     "evidence": "Register a Complain /url: https://www.sebon.gov.np/grievance"
+    },
+    {
+     "label": "View Complaint Status",
+     "url": "https://www.sebon.gov.np/grievance#status",
+     "phone": "",
+     "email": "",
+     "evidence": "View Complaint Status /url: https://www.sebon.gov.np/grievance#status"
+    },
+    {
+     "label": "Grievances Hotline",
+     "url": "",
+     "phone": "+977-01-5254076",
+     "email": "",
+     "evidence": "Grievances Hotline: +977-01-5254076"
+    },
+    {
+     "label": "Grievances Email",
+     "url": "",
+     "phone": "",
+     "email": "gunaso@sebon.gov.np",
+     "evidence": "Grievances Email: gunaso@sebon.gov.np"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/SebonOfficial",
+    "x": "https://twitter.com/SEBON_Nepal",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "२०८३।०८।२५ (news item); an annual report file dated 2026/12/21 in its link",
+   "pages_read": [
+    "https://www.sebon.gov.np/",
+    "https://www.sebon.gov.np/contact-us"
+   ],
+   "notes": "A third social icon in the footer has an empty link address; the home page embeds one YouTube video but links no channel."
+  },
+  {
+   "key": "nia",
+   "asked_name": "नेपाल बीमा प्राधिकरण (Nepal Insurance Authority)",
+   "name_ne": "नेपाल बीमा प्राधिकरण",
+   "name_en": "Nepal Insurance Authority",
+   "website": "https://nia.gov.np/",
+   "website_found_via": "search result",
+   "opened": true,
+   "error": "",
+   "address": "Lalitpur-10, Kupondole, Nepal",
+   "phones": [
+    {
+     "label": "Phone Number",
+     "number": "+977-1-5421079, 5428604, 5438743",
+     "evidence": "+977-1-5421079, 5428604, 5438743,मध्यस्थकर्ता व्यवस्थापन शाखा (9744464038)"
+    },
+    {
+     "label": "मध्यस्थकर्ता व्यवस्थापन शाखा",
+     "number": "9744464038",
+     "evidence": "मध्यस्थकर्ता व्यवस्थापन शाखा (9744464038)"
+    },
+    {
+     "label": "Koshi Province Office",
+     "number": "021-590404",
+     "evidence": "Koshi Province Office / Phone Number : 021-590404"
+    },
+    {
+     "label": "Madhesh Province Office",
+     "number": "051-591062",
+     "evidence": "Madhesh Province Office / Phone Number : 051-591062"
+    },
+    {
+     "label": "Gandaki Province Office",
+     "number": "061-582985",
+     "evidence": "Gandaki Province Office / Phone Number : 061-582985"
+    },
+    {
+     "label": "Lumbini Province office",
+     "number": "071-591501",
+     "evidence": "Lumbini Province office / Phone Number : 071-591501"
+    },
+    {
+     "label": "Karnali Province Office",
+     "number": "083-590743",
+     "evidence": "Karnali Province Office / Phone Number : 083-590743"
+    },
+    {
+     "label": "Sudurpashchim Province Office",
+     "number": "091-590018",
+     "evidence": "Sudurpashchim Province Office / Phone Number : 091-590018"
+    }
+   ],
+   "fax": "",
+   "toll_free": [
+    {
+     "label": "Toll Free Number",
+     "number": "1660-01-56789",
+     "evidence": "1660-01-56789 (Toll Free Number)"
+    }
+   ],
+   "emails": [
+    {
+     "label": "Email Address",
+     "email": "info@nia.gov.np",
+     "evidence": "info@nia.gov.np, ir@nia.gov.np, ujuri@nia.gov.np, gunaso@nia.gov.np, itsupport@nia.gov.np"
+    },
+    {
+     "label": "Email Address",
+     "email": "ir@nia.gov.np",
+     "evidence": "info@nia.gov.np, ir@nia.gov.np, ujuri@nia.gov.np, gunaso@nia.gov.np, itsupport@nia.gov.np"
+    },
+    {
+     "label": "Email Address",
+     "email": "itsupport@nia.gov.np",
+     "evidence": "info@nia.gov.np, ir@nia.gov.np, ujuri@nia.gov.np, gunaso@nia.gov.np, itsupport@nia.gov.np"
+    },
+    {
+     "label": "Koshi Province Office",
+     "email": "infokoshi@nia.gov.np",
+     "evidence": "Koshi Province Office / Email : infokoshi@nia.gov.np"
+    },
+    {
+     "label": "Madhesh Province Office",
+     "email": "infomp@nia.gov.np",
+     "evidence": "Madhesh Province Office / Email : infomp@nia.gov.np"
+    },
+    {
+     "label": "Gandaki Province Office",
+     "email": "infogp@nia.gov.np",
+     "evidence": "Gandaki Province Office / Email : infogp@nia.gov.np"
+    },
+    {
+     "label": "Lumbini Province office",
+     "email": "infolp@nia.gov.np",
+     "evidence": "Lumbini Province office / Email : infolp@nia.gov.np"
+    },
+    {
+     "label": "Karnali Province Office",
+     "email": "infokp@nia.gov.np",
+     "evidence": "Karnali Province Office / Email : infokp@nia.gov.np"
+    },
+    {
+     "label": "Sudurpashchim Province Office",
+     "email": "infospp@nia.gov.np",
+     "evidence": "Sudurpashchim Province Office / Email : infospp@nia.gov.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "Spokesperson(Director)",
+     "name": "Shamba Raj Lamichhane",
+     "title": "Director",
+     "phone": "",
+     "email": "",
+     "evidence": "Shamba Raj Lamichhane / Spokesperson(Director)",
+     "source_url": "https://nia.gov.np/"
+    },
+    {
+     "role": "assistant_spokesperson",
+     "role_as_written": "Assistant Spokesperson (Deputy Director)",
+     "name": "Punam Gyawali Shrestha",
+     "title": "Deputy Director",
+     "phone": "",
+     "email": "",
+     "evidence": "Punam Gyawali Shrestha / Assistant Spokesperson (Deputy Director)",
+     "source_url": "https://nia.gov.np/"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "Information Officer (Deputy Director)",
+     "name": "Purna Bahadur Thapa",
+     "title": "Deputy Director",
+     "phone": "",
+     "email": "",
+     "evidence": "Purna Bahadur Thapa / Information Officer (Deputy Director)",
+     "source_url": "https://nia.gov.np/"
+    },
+    {
+     "role": "grievance_officer",
+     "role_as_written": "Grievance Handling Officer (Deputy Director)",
+     "name": "Ranjeeta K.C.",
+     "title": "Deputy Director",
+     "phone": "",
+     "email": "",
+     "evidence": "Ranjeeta K.C. / Grievance Handling Officer (Deputy Director)",
+     "source_url": "https://nia.gov.np/"
+    },
+    {
+     "role": "grievance_officer",
+     "role_as_written": "Assistant Grievance Handling Officer (Assistant Director)",
+     "name": "Nikhil Dongol",
+     "title": "Assistant Director",
+     "phone": "",
+     "email": "",
+     "evidence": "Nikhil Dongol / Assistant Grievance Handling Officer (Assistant Director)",
+     "source_url": "https://nia.gov.np/"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "Grievance Handling",
+     "url": "https://nia.gov.np/grievence-handling",
+     "phone": "",
+     "email": "",
+     "evidence": "Grievance Handling /url: https://nia.gov.np/grievence-handling"
+    },
+    {
+     "label": "ujuri",
+     "url": "",
+     "phone": "",
+     "email": "ujuri@nia.gov.np",
+     "evidence": "ujuri@nia.gov.np, gunaso@nia.gov.np, itsupport@nia.gov.np"
+    },
+    {
+     "label": "gunaso",
+     "url": "",
+     "phone": "",
+     "email": "gunaso@nia.gov.np",
+     "evidence": "ujuri@nia.gov.np, gunaso@nia.gov.np, itsupport@nia.gov.np"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/beemasamiti/",
+    "x": "",
+    "youtube": "https://www.youtube.com/@nepalinsuranceauthority3280",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "Dec 22 2026",
+   "pages_read": [
+    "https://nia.gov.np/",
+    "https://nia.gov.np/contact-us"
+   ],
+   "notes": "The home page names the officers without direct phone or email (behind a \"More Info\" button, not opened). The LinkedIn icon links only to https://www.linkedin.com/ (no page), so it is left empty."
+  },
+  {
+   "key": "nta",
+   "asked_name": "नेपाल दूरसञ्चार प्राधिकरण (Nepal Telecommunications Authority)",
+   "name_ne": "नेपाल दूरसञ्चार प्राधिकरण",
+   "name_en": "Nepal Telecommunications Authority",
+   "website": "https://www.nta.gov.np/",
+   "website_found_via": "search result",
+   "opened": true,
+   "error": "",
+   "address": "Jamal, Kathmandu, Nepal (G.P.O. Box No.: 9754)",
+   "phones": [
+    {
+     "label": "Phone No.",
+     "number": "+977-01-5355474",
+     "evidence": "Phone No. +977-01-5355474"
+    }
+   ],
+   "fax": "+977-1-5355250",
+   "toll_free": [],
+   "emails": [
+    {
+     "label": "Email",
+     "email": "info@nta.gov.np",
+     "evidence": "info@nta.gov.np"
+    }
+   ],
+   "people": [],
+   "complaints": [
+    {
+     "label": "Complaint Handling System",
+     "url": "https://complain.nta.gov.np/",
+     "phone": "",
+     "email": "",
+     "evidence": "Complaint Handling System /url: https://complain.nta.gov.np/"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/NepalTelecommunicationsAuthority/",
+    "x": "https://twitter.com/ntagovnp",
+    "youtube": "https://www.youtube.com/@ntayoutube",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "2026 Dec 22",
+   "pages_read": [
+    "https://www.nta.gov.np/contactus",
+    "https://www.nta.gov.np/"
+   ],
+   "notes": "No spokesperson or information officer in the parts read; the home page is very long (152,532 characters) and only its first part was read, so officers may be shown lower down. The home page links a \"Right to Information\" page (https://nta.gov.np/righttoinfo) that was not opened. A \"Toll Free Number Of ISP\" page is linked at /tollfreeno."
+  },
+  {
+   "key": "caan",
+   "asked_name": "नेपाल नागरिक उड्डयन प्राधिकरण (Civil Aviation Authority of Nepal)",
+   "name_ne": "नेपाल नागरिक उड्डयन प्राधिकरण",
+   "name_en": "Civil Aviation Authority of Nepal",
+   "website": "https://caanepal.gov.np/",
+   "website_found_via": "search result",
+   "opened": true,
+   "error": "",
+   "address": "Sinamangal, kathmandu Nepal",
+   "phones": [
+    {
+     "label": "Phone",
+     "number": "977-01-5718000, 5718030",
+     "evidence": "977-01-5718000, 5718030 (Phone)"
+    }
+   ],
+   "fax": "977-1-5718022",
+   "toll_free": [],
+   "emails": [
+    {
+     "label": "Contact Information",
+     "email": "dgca@caanepal.gov.np",
+     "evidence": "dgca@caanepal.gov.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "Spokes Person",
+     "name": "Mr. Bikram Raj Gautam",
+     "title": "Director, Transition Management Directorate",
+     "phone": "+977 - 015718030; 9851409515",
+     "email": "bikramr.gautam@caanepal.gov.np",
+     "evidence": "Mr. Bikram Raj Gautam / Spokes Person / Director, Transition Management Directorate / +977 - 015718030 / 9851409515 / bikramr.gautam@caanepal.gov.np",
+     "source_url": "https://caanepal.gov.np/"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "INFORMATION OFFICER",
+     "name": "Mr. Santosh Adhikari",
+     "title": "Deputy Manager",
+     "phone": "+977 - 015718030 Ext. 506; 9851409516",
+     "email": "santosh.adhikari@caanepal.gov.np",
+     "evidence": "Mr. Santosh Adhikari / INFORMATION OFFICER / Deputy Manager / +977 - 015718030 Ext. 506 / 9851409516 / santosh.adhikari@caanepal.gov.np",
+     "source_url": "https://caanepal.gov.np/"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "Complaints & Suggestions",
+     "url": "https://caanepal.gov.np/feedback-form",
+     "phone": "",
+     "email": "",
+     "evidence": "Complaints & Suggestions /url: https://caanepal.gov.np/feedback-form"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/profile.php?id=61592506983378",
+    "x": "https://x.com/hello_CAANepal",
+    "youtube": "https://www.youtube.com/channel/UCYVO2dfgA42oeLuC9zJe6iQ",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "27 Dec 2026",
+   "pages_read": [
+    "https://caanepal.gov.np/",
+    "https://caanepal.gov.np/contact-us"
+   ],
+   "notes": "The Nepali name was read from the letterhead image of the 27 Dec 2026 press release shown on the home page. That letterhead also lists a Babarmahal office (फोन ९७७-१-५३६२४१६ and others, read from a picture, not recorded as contacts)."
+  },
+  {
+   "key": "nea",
+   "asked_name": "नेपाल विद्युत प्राधिकरण (Nepal Electricity Authority)",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://www.nea.org.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "The requested URL was rejected. Please consult with your administrator. (page title \"Request Rejected\")",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Tried https://www.nea.org.np/ twice (first pass and once at the end); same error both times. No contacts recorded. The site itself refused this browser. Search shows a no-light numbers section on nea.org.np, not opened."
+  },
+  {
+   "key": "ndrrma",
+   "asked_name": "राष्ट्रिय विपद् जोखिम न्यूनीकरण तथा व्यवस्थापन प्राधिकरण (NDRRMA)",
+   "name_ne": "राष्ट्रिय विपद् जोखिम न्यूनीकरण तथा व्यवस्थापन प्राधिकरण",
+   "name_en": "National Disaster Risk Reduction and Management Authority",
+   "website": "https://ndrrma.gov.np/en/",
+   "website_found_via": "search result (contact page on the same host; home linked from it)",
+   "opened": true,
+   "error": "",
+   "address": "Singha Durbar, Kathmandu (P.O. Box no. 213213)",
+   "phones": [
+    {
+     "label": "Telephone",
+     "number": "01-4211535, 01-4211197, 01-14211467",
+     "evidence": "Telephone: 01-4211535, 01-4211197, 01-14211467"
+    }
+   ],
+   "fax": "",
+   "toll_free": [
+    {
+     "label": "NEOC Toll Free",
+     "number": "1234",
+     "evidence": "NEOC Toll Free: 1234"
+    }
+   ],
+   "emails": [
+    {
+     "label": "Email",
+     "email": "info@ndrrma.gov.np",
+     "evidence": "Email: info@ndrrma.gov.np, ndrrma@gmail.com"
+    },
+    {
+     "label": "Email",
+     "email": "ndrrma@gmail.com",
+     "evidence": "Email: info@ndrrma.gov.np, ndrrma@gmail.com"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "Under Secretary/Spokesperson and Information Officer",
+     "name": "Ram Bahadur KC",
+     "title": "Under Secretary",
+     "phone": "9851320269",
+     "email": "",
+     "evidence": "Ram Bahadur KC / Under Secretary/Spokesperson and Information Officer / 9851320269",
+     "source_url": "https://ndrrma.gov.np/en/contacts"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "Under Secretary/Spokesperson and Information Officer",
+     "name": "Ram Bahadur KC",
+     "title": "Under Secretary",
+     "phone": "9851320269",
+     "email": "",
+     "evidence": "Ram Bahadur KC / Under Secretary/Spokesperson and Information Officer / 9851320269",
+     "source_url": "https://ndrrma.gov.np/en/contacts"
+    },
+    {
+     "role": "assistant_spokesperson",
+     "role_as_written": "Geologist, Under Spokesperson",
+     "name": "Dr. Prakash Pokhrel",
+     "title": "Geologist",
+     "phone": "9841158945",
+     "email": "",
+     "evidence": "Dr. Prakash Pokhrel / Geologist, Under Spokesperson / 9841158945",
+     "source_url": "https://ndrrma.gov.np/en/contacts"
+    },
+    {
+     "role": "other",
+     "role_as_written": "Accessibility Focal Person",
+     "name": "Sandipa Khadka",
+     "title": "",
+     "phone": "+977 9841406790",
+     "email": "",
+     "evidence": "Accessibility Focal Person: Sandipa Khadka (+977 9841406790)",
+     "source_url": "https://ndrrma.gov.np/en/contacts"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "Complaint",
+     "url": "https://ndrrma.gov.np/en/pages/complaint",
+     "phone": "",
+     "email": "",
+     "evidence": "Complaint /url: /en/pages/complaint"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [
+    "https://ndrrma.gov.np/en/contacts"
+   ],
+   "notes": "Header shows the parent as गृह मन्त्रालय / Ministry of Home Affairs. The third telephone, 01-14211467, is copied as the site writes it and looks like a typing error on the site (one digit too many). No social media links and no dated notice on the page read; footer says 2026."
+  },
+  {
+   "key": "ibn",
+   "asked_name": "लगानी बोर्ड नेपाल (Investment Board Nepal)",
+   "name_ne": "",
+   "name_en": "",
+   "website": "",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Tried https://ibn.gov.np/ibn-faq twice (first pass and once at the end); same error both times. No contacts recorded. Search returned only inner pages on ibn.gov.np, so no home address is given."
+  },
+  {
+   "key": "ntb",
+   "asked_name": "नेपाल पर्यटन बोर्ड (Nepal Tourism Board)",
+   "name_ne": "",
+   "name_en": "Nepal Tourism Board",
+   "website": "https://ntb.gov.np/en",
+   "website_found_via": "search result (contact page on the same host; home linked from it)",
+   "opened": true,
+   "error": "",
+   "address": "Bhrikutimandap, Kathmandu, P.O. Box: 11018",
+   "phones": [
+    {
+     "label": "Tel",
+     "number": "+977 1 5356909",
+     "evidence": "Tel: +977 1 5356909"
+    }
+   ],
+   "fax": "",
+   "toll_free": [],
+   "emails": [
+    {
+     "label": "E-mail",
+     "email": "info@ntb.org.np",
+     "evidence": "E-mail: info@ntb.org.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "Officiating Director / Spokesperson",
+     "name": "Mr. Sunil Sharma",
+     "title": "Officiating Director",
+     "phone": "5356909 Ext. No: 140",
+     "email": "ssharma@ntb.org.np",
+     "evidence": "Mr. Sunil Sharma / Officiating Director / Spokesperson / Ext. No: 140 / Phone: 5356909 / Email: ssharma@ntb.org.np",
+     "source_url": "https://trade.ntb.gov.np/"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "Sr. Director / Information Officer",
+     "name": "Mr. Santosh Panta",
+     "title": "Sr. Director",
+     "phone": "9805670599",
+     "email": "spanta@ntb.org.np",
+     "evidence": "Mr. Santosh Panta / Sr. Director / Information Officer / Phone: 9805670599 / Email: spanta@ntb.org.np",
+     "source_url": "https://trade.ntb.gov.np/"
+    }
+   ],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "Thursday, December 17th, 2026",
+   "pages_read": [
+    "https://ntb.gov.np/contact-us",
+    "https://trade.ntb.gov.np/"
+   ],
+   "notes": "The two pages read were the contact page and the official trade site it points to for notices; the home page itself was not opened. The Fax field is blank on the site. No social media links on either page. Contact form shows a reCAPTCHA; not touched."
+  },
+  {
+   "key": "ssf",
+   "asked_name": "सामाजिक सुरक्षा कोष (Social Security Fund)",
+   "name_ne": "सामाजिक सुरक्षा कोष",
+   "name_en": "Social Security Fund",
+   "website": "https://ssf.gov.np/",
+   "website_found_via": "search result",
+   "opened": true,
+   "error": "",
+   "address": "थापाथली, काठमांडौ",
+   "phones": [
+    {
+     "label": "कल सेन्टर नं.",
+     "number": "०१-५९७००१६",
+     "evidence": "कल सेन्टर नं. : ०१-५९७००१६ (NTC/ NCELL)"
+    },
+    {
+     "label": "योगदानकर्ता सापटी",
+     "number": "०१-५३६०८३७",
+     "evidence": "योगदानकर्ता सापटी ०१-५३६०८३७"
+    },
+    {
+     "label": "हिसाब मिलानका लागि",
+     "number": "९८५१३४२२७३",
+     "evidence": "हिसाब मिलानका लागि ९८५१३४२२७३"
+    },
+    {
+     "label": "मेडिकल दाबी भुक्तानी सम्बन्धी",
+     "number": "०१-५३५६३१५",
+     "evidence": "मेडिकल दाबी भुक्तानी सम्बन्धी ०१-५३५६३१५"
+    },
+    {
+     "label": "अवकाश दावी भुक्तानीकाे लागि",
+     "number": "०१-५३६०८५१",
+     "evidence": "अवकाश दावी भुक्तानीकाे लागि ०१-५३६०८५१"
+    },
+    {
+     "label": "सूचीकरण सम्बन्धी",
+     "number": "०१-५३६०८२५",
+     "evidence": "सूचीकरण सम्बन्धी ०१-५३६०८२५"
+    },
+    {
+     "label": "शाखा कार्यालय बिराटनगर",
+     "number": "021-466685",
+     "evidence": "शाखा कार्यालय बिराटनगर 021-466685"
+    },
+    {
+     "label": "शाखा कार्यालय सिमरा",
+     "number": "053-590299",
+     "evidence": "शाखा कार्यालय सिमरा 053-590299"
+    },
+    {
+     "label": "सम्पर्क कार्यालय बुटवल",
+     "number": "071-534816",
+     "evidence": "सम्पर्क कार्यालय बुटवल 071-534816"
+    },
+    {
+     "label": "सम्पर्क कार्यालय नेपालगंज",
+     "number": "081-550490",
+     "evidence": "सम्पर्क कार्यालय नेपालगंज 081-550490"
+    },
+    {
+     "label": "सम्पर्क कार्यालय पोखरा",
+     "number": "061-591291",
+     "evidence": "सम्पर्क कार्यालय पोखरा 061-591291"
+    },
+    {
+     "label": "सम्पर्क कार्यालय जनकपुरधाम",
+     "number": "०४१-५९१०२४",
+     "evidence": "सम्पर्क कार्यालय जनकपुरधाम ०४१-५९१०२४"
+    }
+   ],
+   "fax": "",
+   "toll_free": [
+    {
+     "label": "टोल फ्री नं.",
+     "number": "१११६",
+     "evidence": "टोल फ्री नं. १११६ (NTC/NCELL)"
+    }
+   ],
+   "emails": [
+    {
+     "label": "जानकारीका लागि",
+     "email": "info@ssf.gov.np",
+     "evidence": "जानकारीका लागि: info@ssf.gov.np"
+    },
+    {
+     "label": "बैदेशिक राेजगारीमा रहनु हुने याेगदानकर्ताकाे लागि",
+     "email": "migrantworker@ssf.gov.np",
+     "evidence": "बैदेशिक राेजगारीमा रहनु हुने याेगदानकर्ताकाे लागि: migrantworker@ssf.gov.np"
+    },
+    {
+     "label": "KYC को लागि",
+     "email": "kyc@ssf.gov.np",
+     "evidence": "KYC को लागि: kyc@ssf.gov.np"
+    },
+    {
+     "label": "Tax सम्बन्धी Statement को लागि",
+     "email": "tax@ssf.gov.np",
+     "evidence": "Tax सम्बन्धी Statement को लागि: tax@ssf.gov.np"
+    },
+    {
+     "label": "सूचीकरण सपोर्टको लागि",
+     "email": "reg@ssf.gov.np",
+     "evidence": "सूचीकरण सपोर्टको लागि: reg@ssf.gov.np"
+    },
+    {
+     "label": "दाबी भुक्तानीका लागि",
+     "email": "claim@ssf.gov.np",
+     "evidence": "दाबी भुक्तानीका लागि: claim@ssf.gov.np"
+    },
+    {
+     "label": "अवकाश दाबीका लागि",
+     "email": "retirement@ssf.gov.np",
+     "evidence": "अवकाश दाबीका लागि: retirement@ssf.gov.np"
+    },
+    {
+     "label": "IT सपोर्टको लागि",
+     "email": "itsupport@ssf.gov.np",
+     "evidence": "IT सपोर्टको लागि: itsupport@ssf.gov.np"
+    },
+    {
+     "label": "सापटीको लागि",
+     "email": "loan@ssf.gov.np",
+     "evidence": "सापटीको लागि: loan@ssf.gov.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "प्रवक्ता",
+     "name": "कृष्ण अधिकारी",
+     "title": "",
+     "phone": "9851217892",
+     "email": "krishnaadhikari@ssf.gov.np",
+     "evidence": "कृष्ण अधिकारी / Role प्रवक्ता / Mobile 9851217892 / Email krishnaadhikari@ssf.gov.np",
+     "source_url": "https://ssf.gov.np/"
+    },
+    {
+     "role": "assistant_spokesperson",
+     "role_as_written": "सह-प्रवक्ता",
+     "name": "केदारनाथ ज्ञवाली",
+     "title": "",
+     "phone": "9851321087",
+     "email": "kedargnawali@ssf.gov.np",
+     "evidence": "केदारनाथ ज्ञवाली / Role सह-प्रवक्ता / Mobile 9851321087 / Email kedargnawali@ssf.gov.np",
+     "source_url": "https://ssf.gov.np/"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "सूचना अधिकारी",
+     "name": "डा. रोशन कोजु",
+     "title": "",
+     "phone": "9851321094",
+     "email": "suchana@ssf.gov.np",
+     "evidence": "डा. रोशन कोजु / Role सूचना अधिकारी / Mobile 9851321094 / Email suchana@ssf.gov.np",
+     "source_url": "https://ssf.gov.np/"
+    },
+    {
+     "role": "grievance_officer",
+     "role_as_written": "गुनासो सुन्ने अधिकारी",
+     "name": "सि. ए. महेश घिमिरे",
+     "title": "",
+     "phone": "9851161972",
+     "email": "gunaso@ssf.gov.np",
+     "evidence": "सि. ए. महेश घिमिरे / Role गुनासो सुन्ने अधिकारी / Mobile 9851161972 / Email gunaso@ssf.gov.np",
+     "source_url": "https://ssf.gov.np/"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "गुनासो/सुझाव",
+     "url": "https://ssf.gov.np/feedback",
+     "phone": "",
+     "email": "",
+     "evidence": "गुनासो/सुझाव /url: https://ssf.gov.np/feedback"
+    },
+    {
+     "label": "गुनासो सुन्ने अधिकारी",
+     "url": "",
+     "phone": "",
+     "email": "gunaso@ssf.gov.np",
+     "evidence": "गुनासो सुन्ने अधिकारी / Email gunaso@ssf.gov.np"
+    }
+   ],
+   "whatsapp": "९८५१३५१७५४",
+   "viber": "९८५१३५१७५४",
+   "social": {
+    "facebook": "https://www.facebook.com/ssfnepal2011/",
+    "x": "https://twitter.com/ssf_nepal",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "https://www.tiktok.com/@ssf_nepal",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "पछिल्लो अपडेट: २०८३-०९-१२",
+   "pages_read": [
+    "https://ssf.gov.np/",
+    "https://ssf.gov.np/contact"
+   ],
+   "notes": "WhatsApp/Viber number is given for contributors working abroad: \"WhatsApp and Viber : ९८५१३५१७५४\". Toll-free 1116 conflict: home page and footer say NTC/NCELL, contact page body says \"NTC बाट मात्र\". The YouTube icon links one embedded video, not a channel, so left empty. The home page lists the chair as secretary of महिला, बालबालिका, लैङ्गिक तथा यौनिक अल्पसङ्ख्यक र सामाजिक सुरक्षा मन्त्रालय. The home page showed a notice titled \"आधिकारिक इमेल प्रयोग सम्बन्धी सूचना\" (content did not load)."
+  },
+  {
+   "key": "epf",
+   "asked_name": "कर्मचारी सञ्चय कोष (Employees Provident Fund)",
+   "name_ne": "कर्मचारी सञ्चय कोष",
+   "name_en": "Employees Provident Fund",
+   "website": "https://epf.org.np/",
+   "website_found_via": "search result",
+   "opened": true,
+   "error": "",
+   "address": "Pulchowk, Lalitpur, Nepal",
+   "phones": [
+    {
+     "label": "Call Center",
+     "number": "+977-01-5970041",
+     "evidence": "Call Center: +977-01-5970041"
+    }
+   ],
+   "fax": "",
+   "toll_free": [],
+   "emails": [
+    {
+     "label": "Call Center Email",
+     "email": "callcentre@epf.org.np",
+     "evidence": "Call Center Email callcentre@epf.org.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "Spokesperson / Information Officer",
+     "name": "Damodar Prasad Subedi",
+     "title": "Chief Manager",
+     "phone": "9748276248",
+     "email": "",
+     "evidence": "Damodar Prasad Subedi / Spokesperson / Information Officer Chief Manager / Mobile No.: 9748276248 (Grievance Email : gunaso@epf.org.np) / Call Center: +977-01-5970041",
+     "source_url": "https://epf.org.np/"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "Spokesperson / Information Officer",
+     "name": "Damodar Prasad Subedi",
+     "title": "Chief Manager",
+     "phone": "9748276248",
+     "email": "",
+     "evidence": "Damodar Prasad Subedi / Spokesperson / Information Officer Chief Manager / Mobile No.: 9748276248",
+     "source_url": "https://epf.org.np/"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "Grievance Email",
+     "url": "",
+     "phone": "",
+     "email": "gunaso@epf.org.np",
+     "evidence": "Grievance Email : gunaso@epf.org.np"
+    },
+    {
+     "label": "Grievances",
+     "url": "https://officelogin.epf.org.np/Pages/Content/feedback.aspx",
+     "phone": "",
+     "email": "",
+     "evidence": "Grievances /url: https://officelogin.epf.org.np/Pages/Content/feedback.aspx"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/epfnepal/",
+    "x": "https://www.twitter.com/EmployeeFund",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "https://www.linkedin.com/in/employees-provident-fund-2b2560114/",
+    "telegram": ""
+   },
+   "latest_date_seen": "२०८३-०९-०९",
+   "pages_read": [
+    "https://epf.org.np/"
+   ],
+   "notes": "One person is listed as both spokesperson and information officer. The Nepali name is in the site logo."
+  },
+  {
+   "key": "cit",
+   "asked_name": "नागरिक लगानी कोष (Citizen Investment Trust)",
+   "name_ne": "नागरिक लगानी कोष",
+   "name_en": "Citizen Investment Trust",
+   "website": "https://nlk.org.np/",
+   "website_found_via": "search result",
+   "opened": true,
+   "error": "",
+   "address": "केन्द्रीय कार्यालय, नयाँ बानेश्वर, काठमाडौँ",
+   "phones": [
+    {
+     "label": "फोन",
+     "number": "०१–५९७०२०१",
+     "evidence": "फोन ०१–५९७०२०१"
+    }
+   ],
+   "fax": "",
+   "toll_free": [],
+   "emails": [
+    {
+     "label": "इमेल",
+     "email": "info@nlk.org.np",
+     "evidence": "info@nlk.org.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "information_officer",
+     "role_as_written": "सूचना अधिकारी",
+     "name": "श्री. उद्धव राज सिलवाल",
+     "title": "",
+     "phone": "९८४७६९११९२, ९७७-५९७०२०१ Ext. No. १६४",
+     "email": "uddabsilwal@nlk.org.np",
+     "evidence": "सूचना अधिकारी / श्री. उद्धव राज सिलवाल / इमेल: uddabsilwal@nlk.org.np / फोन : ९८४७६९११९२, ९७७-५९७०२०१ Ext. No. १६४",
+     "source_url": "https://nlk.org.np/"
+    },
+    {
+     "role": "grievance_officer",
+     "role_as_written": "गुनासो व्यवस्थापन अधिकारी",
+     "name": "श्री अमृत बहादुर अधिकारी",
+     "title": "",
+     "phone": "९८४७६९१२०१ Ext. No. १४४",
+     "email": "amritadhikari@nlk.org.np",
+     "evidence": "गुनासो व्यवस्थापन अधिकारी / श्री अमृत बहादुर अधिकारी / इमेल: amritadhikari@nlk.org.np / फोन : ९८४७६९१२०१ Ext. No. १४४",
+     "source_url": "https://nlk.org.np/"
+    },
+    {
+     "role": "other",
+     "role_as_written": "अनुपालन अधिकारी",
+     "name": "सी. ए. शोभा श्रेष्ठ",
+     "title": "",
+     "phone": "९७७-५९७०२०१ Ext. No. १७७",
+     "email": "shovashresthasubedi@nlk.org.np",
+     "evidence": "अनुपालन अधिकारी / सी. ए. शोभा श्रेष्ठ / इमेल: shovashresthasubedi@nlk.org.np / फोन : ९७७-५९७०२०१ Ext. No. १७७",
+     "source_url": "https://nlk.org.np/"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "सुझाव",
+     "url": "https://nlk.org.np/feedback",
+     "phone": "",
+     "email": "",
+     "evidence": "सुझाव /url: https://nlk.org.np/feedback"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/citnlk",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "बुधबार, ८ पुस २०८३",
+   "pages_read": [
+    "https://nlk.org.np/",
+    "https://nlk.org.np/feedback"
+   ],
+   "notes": "No spokesperson on the pages read. The X and YouTube icons have empty link addresses. The सुझाव page is a feedback questionnaire, not a complaint form."
+  },
+  {
+   "key": "nepse",
+   "asked_name": "नेपाल स्टक एक्सचेञ्ज (NEPSE)",
+   "name_ne": "",
+   "name_en": "Nepal Stock Exchange Limited",
+   "website": "https://nepalstock.com.np/",
+   "website_found_via": "linked from https://nlk.org.np/feedback",
+   "opened": true,
+   "error": "",
+   "address": "UNI Shanti Marg, Bhadrakali, Kathmandu, Nepal.",
+   "phones": [
+    {
+     "label": "Telephone Numbers",
+     "number": "(+977)-1-5350755,5350756,5350757,5350758,5350596",
+     "evidence": "Telephone Numbers(+977)-1-5350755,5350756,5350757,5350758,5350596"
+    }
+   ],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [
+    {
+     "label": "Complaints Related to: Member Brokers and Dealers",
+     "url": "",
+     "phone": "Ext (142, 157)",
+     "email": "surveillance@nepalstock.com",
+     "evidence": "1) Member Brokers and Dealers: Ext (142, 157) / Email Address: surveillance@nepalstock.com"
+    },
+    {
+     "label": "Complaints Related to: Promoter Shares, OTC Market and Trading Limit",
+     "url": "",
+     "phone": "Ext (122,148)",
+     "email": "trading@nepalstock.com",
+     "evidence": "2) Promoter Shares, OTC Market and Trading Limit: Ext (122,148) / Email Address: trading@nepalstock.com"
+    },
+    {
+     "label": "Complaints Related to: Login and Information Upload for Listed Companies",
+     "url": "",
+     "phone": "Ext (137,155)",
+     "email": "listing@nepalstock.com",
+     "evidence": "3) Login and Information Upload for Listed Companies: Ext (137,155) / Email Address: listing@nepalstock.com"
+    },
+    {
+     "label": "Complaints Related to: NEPSE Online Trading System and Website Issues",
+     "url": "",
+     "phone": "Ext (126, 144)",
+     "email": "support@nepalstock.com",
+     "evidence": "4) NEPSE Online Trading System and Website Issues: Ext (126, 144) / Email Address: support@nepalstock.com"
+    },
+    {
+     "label": "Complaints Related to: For Other Informational, Statistical, and Data-Oriented Content",
+     "url": "",
+     "phone": "Ext (121)",
+     "email": "research@nepalstock.com",
+     "evidence": "5) For Other Informational, Statistical, and Data-Oriented Content: Ext (121) / Email Address: research@nepalstock.com"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [
+    "https://nepalstock.com.np/",
+    "https://nepalstock.com.np/about-us/contact-us"
+   ],
+   "notes": "Contact page text loaded late and was read from the page screenshot (clear, sharp text), not the text snapshot. The home page has an \"Information Officer\" box but its name, Contact No and Email were blank (the site data did not load in this browser). No dated item seen; footer says ©2007-2026. No social media links seen."
+  },
+  {
+   "key": "police",
+   "asked_name": "नेपाल प्रहरी (Nepal Police)",
+   "name_ne": "नेपाल प्रहरी",
+   "name_en": "Nepal Police",
+   "website": "https://www.nepalpolice.gov.np/",
+   "website_found_via": "search result",
+   "opened": true,
+   "error": "",
+   "address": "नेपाल प्रहरी प्रधान कार्यालय, नक्साल, काठमाण्डौ",
+   "phones": [
+    {
+     "label": "नेपाल प्रहरी प्रधान कार्यालय",
+     "number": "+९७७-०१-५७१९९००",
+     "evidence": "नेपाल प्रहरी प्रधान कार्यालय +९७७-०१-५७१९९००"
+    },
+    {
+     "label": "प्रहरी कन्ट्रोल",
+     "number": "१००",
+     "evidence": "प्रहरी कन्ट्रोल : १००, टोल फ्री नं.: १६६००१४१५१६"
+    },
+    {
+     "label": "काठमाण्डौं उपत्यका प्रहरी कार्यालय रानीपोखरी (प्रवक्ता)",
+     "number": "9851260460",
+     "evidence": "काठमाण्डौं उपत्यका प्रहरी कार्यालय रानीपोखरी 9851260460"
+    },
+    {
+     "label": "काठमाण्डौ उपत्यका अपराध अनुसन्धान कार्यालय (प्रवक्ता)",
+     "number": "9851280013",
+     "evidence": "काठमाण्डौ उपत्यका अपराध अनुसन्धान कार्यालय 9851280013"
+    },
+    {
+     "label": "मानव बेचबिखन अनुसन्धान व्यूरो (प्रवक्ता)",
+     "number": "9851292202",
+     "evidence": "मानव बेचबिखन अनुसन्धान व्यूरो 9851292202"
+    },
+    {
+     "label": "साईबर ब्यूरो (प्रवक्ता)",
+     "number": "9851286772",
+     "evidence": "साईबर ब्यूरो 9851286772"
+    },
+    {
+     "label": "लागु औषध नियन्त्रण व्यूरो (प्रवक्ता)",
+     "number": "9851132743",
+     "evidence": "लागु औषध नियन्त्रण व्यूरो 9851132743"
+    },
+    {
+     "label": "जिल्ला प्रहरी परिसर काठमाण्डौ (टेकु) (प्रवक्ता)",
+     "number": "9851126983",
+     "evidence": "जिल्ला प्रहरी परिसर काठमाण्डौ (टेकु) 9851126983"
+    },
+    {
+     "label": "जिल्ला प्रहरी परिसर ललितपुर (प्रवक्ता)",
+     "number": "9851280105",
+     "evidence": "जिल्ला प्रहरी परिसर ललितपुर 9851280105"
+    },
+    {
+     "label": "जिल्ला प्रहरी परिसर भक्तपुर (प्रवक्ता)",
+     "number": "9851114821",
+     "evidence": "जिल्ला प्रहरी परिसर भक्तपुर 9851114821"
+    },
+    {
+     "label": "कोशी प्रदेश प्रहरी कार्यालय बिराटनगर (प्रवक्ता)",
+     "number": "9852694444",
+     "evidence": "कोशी प्रदेश प्रहरी कार्यालय बिराटनगर 9852694444"
+    },
+    {
+     "label": "मधेश प्रदेश प्रहरी कार्यालय जनकपुर (प्रवक्ता)",
+     "number": "9854029578",
+     "evidence": "मधेश प्रदेश प्रहरी कार्यालय जनकपुर 9854029578"
+    },
+    {
+     "label": "बागमति .प्रदेश प्रहरी कार्यालय हेटौडा (प्रवक्ता)",
+     "number": "9855090240",
+     "evidence": "बागमति .प्रदेश प्रहरी कार्यालय हेटौडा 9855090240"
+    },
+    {
+     "label": "गण्डकी प्रदेश प्रहरी कार्यालय पोखरा (प्रवक्ता)",
+     "number": "9856027837",
+     "evidence": "गण्डकी प्रदेश प्रहरी कार्यालय पोखरा 9856027837"
+    },
+    {
+     "label": "लुम्बिनी प्रदेश प्रहरी कार्यालय दाङ (प्रवक्ता)",
+     "number": "9857825299",
+     "evidence": "लुम्बिनी प्रदेश प्रहरी कार्यालय दाङ 9857825299"
+    },
+    {
+     "label": "कर्णाली प्रदेश प्रहरी कार्यालय सुर्खेत (प्रवक्ता)",
+     "number": "9858048049",
+     "evidence": "कर्णाली प्रदेश प्रहरी कार्यालय सुर्खेत 9858048049"
+    },
+    {
+     "label": "सुदुर पश्चिम प्रदेश प्रहरी कार्यालय दिपायल (प्रवक्ता)",
+     "number": "9858488544",
+     "evidence": "सुदुर पश्चिम प्रदेश प्रहरी कार्यालय दिपायल 9858488544"
+    }
+   ],
+   "fax": "",
+   "toll_free": [
+    {
+     "label": "टोल फ्री नं.",
+     "number": "१६६००१४१५१६",
+     "evidence": "प्रहरी कन्ट्रोल : १००, टोल फ्री नं.: १६६००१४१५१६"
+    }
+   ],
+   "emails": [],
+   "people": [],
+   "complaints": [
+    {
+     "label": "उजुरी तथा गुनासो",
+     "url": "https://nepalpolice.gov.np/ujuri-gunaso-form/",
+     "phone": "",
+     "email": "",
+     "evidence": "उजुरी तथा गुनासो /url: /ujuri-gunaso-form/"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/NepalPolicePHQ/",
+    "x": "https://twitter.com/NepalPoliceHQ",
+    "youtube": "https://www.youtube.com/channel/UCMkrAY5yFo5eQ1SCj9aV28w",
+    "instagram": "https://www.instagram.com/nepalpolice/",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [
+    "https://nepalpolice.gov.np/ne/about-us/information-officer/"
+   ],
+   "notes": "The spokesperson page lists spokesperson phone numbers by office, with no names; the central (headquarters) spokesperson is not named on it. It also lists one spokesperson number for each district police office, not copied here. Emergency contacts: https://nepalpolice.gov.np/stations/emergency-contacts/ (linked, not opened). Website address is from search; the page read is on the same site without \"www\"."
+  },
+  {
+   "key": "ird",
+   "asked_name": "आन्तरिक राजस्व विभाग (Inland Revenue Department)",
+   "name_ne": "",
+   "name_en": "",
+   "website": "",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Tried https://ird.gov.np/public/branch/faq/contact-info twice (first pass and once at the end); same error both times. No contacts recorded. Search returned only inner pages on ird.gov.np, so no home address is given."
+  },
+  {
+   "key": "customs",
+   "asked_name": "भन्सार विभाग (Department of Customs)",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://customs.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Tried https://customs.gov.np/contact-us/ twice (first pass and once at the end); same error both times. No contacts recorded."
+  },
+  {
+   "key": "passports",
+   "asked_name": "राहदानी विभाग (Department of Passports)",
+   "name_ne": "राहदानी विभाग",
+   "name_en": "Department of Passports",
+   "website": "https://nepalpassport.gov.np/",
+   "website_found_via": "search result",
+   "opened": true,
+   "error": "",
+   "address": "राहदानी विभाग, त्रिपुरेश्वर, काठमाडौं, नेपाल",
+   "phones": [
+    {
+     "label": "हटलाइन / सोधपुछ",
+     "number": "+९७७१५९७०३३०",
+     "evidence": "हटलाइन: +९७७१५९७०३३०"
+    }
+   ],
+   "fax": "",
+   "toll_free": [],
+   "emails": [
+    {
+     "label": "Hotline",
+     "email": "info@nepalpassport.gov.np",
+     "evidence": "Hotline / info@nepalpassport.gov.np / +97715970330"
+    },
+    {
+     "label": "सम्पर्क",
+     "email": "communication@nepalpassport.gov.np",
+     "evidence": "communication@nepalpassport.gov.np, dg@nepalpassport.gov.np, info@nepalpassport.gov.np"
+    },
+    {
+     "label": "जिल्ला शाखा",
+     "email": "district@nepalpassport.gov.np",
+     "evidence": "जिल्ला शाखा / district@nepalpassport.gov.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "निर्देशक/प्रवक्ता",
+     "name": "दिपक बन्जाडे",
+     "title": "निर्देशक",
+     "phone": "(+977)9851352001",
+     "email": "info@nepalpassport.gov.np",
+     "evidence": "दिपक बन्जाडे / निर्देशक/प्रवक्ता / info@nepalpassport.gov.np / (+977)9851352001",
+     "source_url": "https://nepalpassport.gov.np/"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "सूचना अधिकारी",
+     "name": "आनन्द चुवाई",
+     "title": "",
+     "phone": "9851424502",
+     "email": "communication@nepalpassport.gov.np",
+     "evidence": "आनन्द चुवाई / सूचना अधिकारी / communication@nepalpassport.gov.np / 9851424502",
+     "source_url": "https://nepalpassport.gov.np/"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "गुनासो / सुझाव फाराम",
+     "url": "https://nepalpassport.gov.np/suggestion-form",
+     "phone": "",
+     "email": "",
+     "evidence": "गुनासो / सुझाव फाराम /url: /suggestion-form"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/dopmofa",
+    "x": "https://twitter.com/DGPassport",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "२०८३ भदौ २४ (notice image)",
+   "pages_read": [
+    "https://nepalpassport.gov.np/"
+   ],
+   "notes": "X address is the page link without its tracking part (page links https://twitter.com/DGPassport?ref_src=twsrc%5Etfw). Notice image shows the parent as परराष्ट्र मन्त्रालय. English name is from the page title."
+  },
+  {
+   "key": "immigration",
+   "asked_name": "अध्यागमन विभाग (Department of Immigration)",
+   "name_ne": "अध्यागमन विभाग",
+   "name_en": "Department of Immigration",
+   "website": "https://immigration.gov.np",
+   "website_found_via": "search result",
+   "opened": true,
+   "error": "",
+   "address": "कालिकास्थान, काठमाडौँ",
+   "phones": [
+    {
+     "label": "फोन नं",
+     "number": "(+९७७)-०१-४५२९६६०",
+     "evidence": "फोन नं: (+९७७)-०१-४५२९६६०"
+    }
+   ],
+   "fax": "",
+   "toll_free": [],
+   "emails": [
+    {
+     "label": "इमेल",
+     "email": "info@immigration.gov.np",
+     "evidence": "इमेल: info@immigration.gov.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "other",
+     "role_as_written": "एजेन्सी शाखा",
+     "name": "प्रकाश ढुङ्गाना",
+     "title": "बरिष्ठ अध्यागमन सहायक",
+     "phone": "9761423636",
+     "email": "",
+     "evidence": "१. प्रकाश ढुङ्गाना / बरिष्ठ अध्यागमन सहायक / मोबाईल नं: 9761423636",
+     "source_url": "https://immigration.gov.np/agency-section-contact"
+    },
+    {
+     "role": "other",
+     "role_as_written": "एजेन्सी शाखा",
+     "name": "श्रीधर भुसाल",
+     "title": "बरिष्ठ अध्यागमन सहायक",
+     "phone": "9761423636",
+     "email": "",
+     "evidence": "२. श्रीधर भुसाल / बरिष्ठ अध्यागमन सहायक / मोबाईल नं: 9761423636",
+     "source_url": "https://immigration.gov.np/agency-section-contact"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "गुनासोको विषय (contact form)",
+     "url": "https://immigration.gov.np/contact-us",
+     "phone": "",
+     "email": "",
+     "evidence": "हामीलाई सम्पर्क गर्नुहोस् / गुनासोको विषय:*"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/doinepal",
+    "x": "https://twitter.com/doinepal",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "अन्तिम अपडेट: २०८३ पौष ८ गते बुधबार",
+   "pages_read": [
+    "https://immigration.gov.np/agency-section-contact",
+    "https://immigration.gov.np/contact-us"
+   ],
+   "notes": "Header shows the parent as गृह मन्त्रालय. The home page was not opened, so a spokesperson or information officer shown there would be missed; neither page read names one. Agency section staff page was updated २०८३ जेठ ११ and gives the same mobile for both people. YouTube icon has no link. Staff list: https://immigration.gov.np/staff-details (linked, not opened)."
+  },
+  {
+   "key": "dotm",
+   "asked_name": "यातायात व्यवस्था विभाग (Department of Transport Management)",
+   "name_ne": "",
+   "name_en": "",
+   "website": "",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Tried https://dotm.gov.np/Home/ContactUs twice (first pass and once at the end); same error both times. No contacts recorded."
+  },
+  {
+   "key": "donidcr",
+   "asked_name": "राष्ट्रिय परिचयपत्र तथा पञ्जिकरण विभाग (Department of National ID and Civil Registration)",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://donidcr.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Tried https://donidcr.gov.np/contact-us/ twice (first pass and once at the end); same error both times. No contacts recorded."
+  },
+  {
+   "key": "ocr",
+   "asked_name": "कम्पनी रजिष्ट्रारको कार्यालय (Office of the Company Registrar)",
+   "name_ne": "",
+   "name_en": "",
+   "website": "https://ocr.gov.np/",
+   "website_found_via": "search result",
+   "opened": false,
+   "error": "upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout",
+   "address": "",
+   "phones": [],
+   "fax": "",
+   "toll_free": [],
+   "emails": [],
+   "people": [],
+   "complaints": [],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "",
+   "pages_read": [],
+   "notes": "Tried https://ocr.gov.np/contact-us/ twice (first pass and once at the end); same error both times. No contacts recorded."
+  },
+  {
+   "key": "ntc",
+   "asked_name": "नेपाल टेलिकम (Nepal Telecom)",
+   "name_ne": "नेपाल टेलिकम",
+   "name_en": "Nepal Telecom (Nepal Doorsanchar Company Limited)",
+   "website": "https://www.ntc.net.np/",
+   "website_found_via": "search result",
+   "opened": true,
+   "error": "",
+   "address": "Central Office, Bhadrakali Plaza, Kathmandu Nepal",
+   "phones": [
+    {
+     "label": "Mobile and Roaming Service Related Query and Complaint Registration",
+     "number": "1498 (नेपाल टेलिकम नेटवर्कबाट डायल गर्न), 015901498 (अन्य नेटवर्कबाट डायल गर्न), +97715901498 (बाहिरबाट डायल गर्न)",
+     "evidence": "Dial: 1498 (नेपाल टेलिकम नेटवर्कबाट डायल गर्न), 015901498 (अन्य नेटवर्कबाट डायल गर्न) , +97715901498 (बाहिरबाट डायल गर्न )"
+    },
+    {
+     "label": "PSTN, ADSL & FTTH Service related query and complaint registration",
+     "number": "198 (नेपाल टेलिकम नेटवर्कबाट डायल गर्न), 015190198 (अन्य नेटवर्कबाट डायल गर्न), +97715190198 (बाहिरबाट डायल गर्न)",
+     "evidence": "Dial: 198 (नेपाल टेलिकम नेटवर्कबाट डायल गर्न), 015190198 (अन्य नेटवर्कबाट डायल गर्न), +97715190198 (बाहिरबाट डायल गर्न )"
+    },
+    {
+     "label": "PSTN Number Inquiry",
+     "number": "197",
+     "evidence": "PSTN Number Inquiry: Dial 197"
+    },
+    {
+     "label": "VOIP Call Complain",
+     "number": "188",
+     "evidence": "Dial 188 : VOIP Call Complain"
+    },
+    {
+     "label": "PSTN Bill Inquiry",
+     "number": "1606",
+     "evidence": "Dial 1606: PSTN Bill Inquiry"
+    },
+    {
+     "label": "GSM PUK Inquiry",
+     "number": "1607",
+     "evidence": "Dial 1607 : GSM PUK Inquiry"
+    },
+    {
+     "label": "Office of Chief Commercial Officer (CCO)",
+     "number": "977-1-4210106",
+     "evidence": "Phone: 977-1-4210106"
+    },
+    {
+     "label": "Office of Chief Operations Officer (COO)",
+     "number": "977-1-4210203",
+     "evidence": "Tel: 977-1-4210203"
+    }
+   ],
+   "fax": "",
+   "toll_free": [
+    {
+     "label": "Free from the Nepal Telecom network only",
+     "number": "198, 1498",
+     "evidence": "१९८ र १४९८ मा नेपाल टेलिकमको नेटवर्कबाट कल गर्दा निशुल्क हो तर अन्य नेटवर्कबाट कल गर्दा उक्त नेटवर्क अपरेटरले तोके बमोजिमको शूल्क लाग्नेछ"
+    }
+   ],
+   "emails": [
+    {
+     "label": "Roaming",
+     "email": "roaming.support@ntc.net.np",
+     "evidence": "Roaming सेवा सुचारु गर्न तथा Complaint Registration गर्न roaming.support@ntc.net.np सम्पर्क गर्नुहोस्"
+    },
+    {
+     "label": "Office of Chief Commercial Officer (CCO)",
+     "email": "ntc.cco@ntc.net.np",
+     "evidence": "Email: ntc.cco@ntc.net.np"
+    },
+    {
+     "label": "Office of Chief Operations Officer (COO)",
+     "email": "coo@ntc.net.np",
+     "evidence": "Email: coo@ntc.net.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "Spokesperson (for media inquiry)",
+     "name": "Dr. Kamal Lamichhane",
+     "title": "(Manager)",
+     "phone": "Phone: 01-4210204; Mobile: 9851371415",
+     "email": "",
+     "evidence": "Dr. Kamal Lamichhane / Spokesperson (for media inquiry) / (Manager) / Phone: 01-4210204; Mobile: 9851371415",
+     "source_url": "https://www.ntc.net.np/about-us/contact"
+    },
+    {
+     "role": "assistant_spokesperson",
+     "role_as_written": "Joint Spokesperson (for media inquiry)",
+     "name": "Prakshet Thapa Chhetri",
+     "title": "(Deputy Manager)",
+     "phone": "Phone: 01-4210296; Mobile: 9851381415",
+     "email": "nt.spokesperson@ntc.net.np",
+     "evidence": "Prakshet Thapa Chhetri / Joint Spokesperson (for media inquiry) / (Deputy Manager) / Phone: 01-4210296; Mobile: 9851381415 / Email: nt.spokesperson@ntc.net.np",
+     "source_url": "https://www.ntc.net.np/about-us/contact"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "Information Officer/ Nodal Officer",
+     "name": "Neeraj Neupane",
+     "title": "Deputy Manager",
+     "phone": "Phone: 01-4210205; Mobile : 9851314981",
+     "email": "gunaso.nt@ntc.net.np",
+     "evidence": "Neeraj Neupane / Information Officer/ Nodal Officer / Deputy Manager / Phone: 01-4210205; Mobile : 9851314981 / Email: gunaso.nt@ntc.net.np",
+     "source_url": "https://www.ntc.net.np/about-us/contact"
+    },
+    {
+     "role": "grievance_officer",
+     "role_as_written": "Information Officer/ Nodal Officer",
+     "name": "Neeraj Neupane",
+     "title": "Deputy Manager",
+     "phone": "Phone: 01-4210205; Mobile : 9851314981",
+     "email": "gunaso.nt@ntc.net.np",
+     "evidence": "Neeraj Neupane / Information Officer/ Nodal Officer / Deputy Manager / Phone: 01-4210205; Mobile : 9851314981 / Email: gunaso.nt@ntc.net.np",
+     "source_url": "https://www.ntc.net.np/about-us/contact"
+    },
+    {
+     "role": "other",
+     "role_as_written": "Asst. Information Officer/ Asst. Nodal Officer",
+     "name": "Laxman Maharjan",
+     "title": "Senior Business Officer",
+     "phone": "Phone: 01-4210206; Mobile : 9851314982",
+     "email": "info.nt@ntc.net.np",
+     "evidence": "Laxman Maharjan / Asst. Information Officer/ Asst. Nodal Officer / Senior Business Officer / Phone: 01-4210206; Mobile : 9851314982 / Email: info.nt@ntc.net.np",
+     "source_url": "https://www.ntc.net.np/about-us/contact"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "gunaso (Information Officer/ Nodal Officer)",
+     "url": "",
+     "phone": "",
+     "email": "gunaso.nt@ntc.net.np",
+     "evidence": "Information Officer/ Nodal Officer / Email : gunaso.nt@ntc.net.np"
+    },
+    {
+     "label": "Shareholders Grievance Management",
+     "url": "https://www.ntc.net.np/post/shareholders-grievance",
+     "phone": "",
+     "email": "",
+     "evidence": "Shareholders Grievance Management /url: /post/shareholders-grievance"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/NepalTelecom.NT/",
+    "x": "https://twitter.com/ndcl_nt",
+    "youtube": "https://www.youtube.com/channel/UCsUX9iY18lVQ-wJ2kHltftQ",
+    "instagram": "https://www.instagram.com/nepaltelecomofficial/",
+    "tiktok": "",
+    "linkedin": "https://www.linkedin.com/company/nepal-telecom",
+    "telegram": ""
+   },
+   "latest_date_seen": "30Mbps Festive Offer 2083; Procurement Notices (Fiscal Year 2083/84)",
+   "pages_read": [
+    "https://www.ntc.net.np/about-us/contact",
+    "https://www.ntc.net.np/"
+   ],
+   "notes": "The page is very long (123,942 characters); only its first part was read. It goes on to list the head, information officer and grievance officer of each regional telecom office. No WhatsApp or Viber number on the parts read. Search also shows a \"NTC Customer Complain Portal\" at https://complain.ntc.net.np/ (not opened)."
+  },
+  {
+   "key": "kukl",
+   "asked_name": "नेपाल खानेपानी संस्थान or काठमाडौं उपत्यका खानेपानी लिमिटेड (KUKL)",
+   "name_ne": "काठमाडौं उपत्यका खानेपानी लिमिटेड",
+   "name_en": "Kathmandu Upatyaka Khanepani Limited",
+   "website": "https://kukl.org.np/",
+   "website_found_via": "search result https://kathmanduwater.org/ redirected here",
+   "opened": true,
+   "error": "",
+   "address": "Tripureshwor Marga,Kathmandu,Nepal",
+   "phones": [
+    {
+     "label": "Phone No.",
+     "number": "977-1-4117356, 4117358",
+     "evidence": "Phone No.: 977-1-4117356, 4117358"
+    },
+    {
+     "label": "मोबाइल नम्बर",
+     "number": "9700000719",
+     "evidence": "मोबाइल नम्बर 9700000719"
+    },
+    {
+     "label": "Mahankalchaur Branch",
+     "number": "015210357, 015210335, 9700000726",
+     "evidence": "Mahankalchaur Branch 015210357, 015210335, 9700000726"
+    },
+    {
+     "label": "Maharajgunj Branch",
+     "number": "014411194, 014418793, 9700000721",
+     "evidence": "Maharajgunj Branch 014411194, 014418793, 9700000721"
+    },
+    {
+     "label": "Baneshwor Branch",
+     "number": "014107192, 014107195, 9700000722",
+     "evidence": "Baneshwor Branch 014107192, 014107195, 9700000722"
+    },
+    {
+     "label": "Tripureshwor Branch",
+     "number": "014251815, 014252326, 9700000724",
+     "evidence": "Tripureshwor Branch 014251815, 014252326, 9700000724"
+    },
+    {
+     "label": "Kritipur Branch",
+     "number": "014332855, 014330545, 9700000712",
+     "evidence": "Kritipur Branch 014332855, 014330545, 9700000712"
+    },
+    {
+     "label": "Lalitpur Branch",
+     "number": "015527268, 015521723, 9700000728",
+     "evidence": "Lalitpur Branch 015527268, 015521723, 9700000728"
+    },
+    {
+     "label": "Madhyapur Thimi Branch",
+     "number": "016635987, 016630296,9700000723",
+     "evidence": "Madhyapur Thimi Branch 016635987, 016630296,9700000723"
+    },
+    {
+     "label": "Bhaktpur Branch",
+     "number": "016610235, 016610979, 9700000720",
+     "evidence": "Bhaktpur Branch 016610235, 016610979, 9700000720"
+    },
+    {
+     "label": "Tanker Section",
+     "number": "01-5210019, 01-5210351, 9700000732",
+     "evidence": "Tanker Section 01-5210019, 01-5210351, 9700000732"
+    }
+   ],
+   "fax": "",
+   "toll_free": [
+    {
+     "label": "टोल-फ्री नम्बर",
+     "number": "16600122202",
+     "evidence": "टोल-फ्री नम्बर 16600122202"
+    }
+   ],
+   "emails": [
+    {
+     "label": "Email",
+     "email": "info@kukl.org.np",
+     "evidence": "Email: info@kukl.org.np"
+    },
+    {
+     "label": "इमेल (सम्पर्क माध्यमहरू)",
+     "email": "customerrelation@kukl.org.np",
+     "evidence": "इमेल / customerrelation@kukl.org.np"
+    }
+   ],
+   "people": [
+    {
+     "role": "spokesperson",
+     "role_as_written": "Spokes Person",
+     "name": "Mr. Prakash Kumar Rai",
+     "title": "Manager",
+     "phone": "9700000702",
+     "email": "spokes.person@kukl.org.np",
+     "evidence": "Mr. Prakash Kumar Rai / Manager / Spokes Person / spokes.person@kukl.org.np / 9700000702",
+     "source_url": "https://kukl.org.np/"
+    },
+    {
+     "role": "information_officer",
+     "role_as_written": "Information Officer / Nodal Officer/Assistant Spokesperson",
+     "name": "Mr. Kamal Bahadur Bam",
+     "title": "Assistant Manager",
+     "phone": "9700000719",
+     "email": "information.officer@kukl.org.np",
+     "evidence": "Mr. Kamal Bahadur Bam / Assistant Manager / Information Officer / Nodal Officer/Assistant Spokesperson / information.officer@kukl.org.np / 9700000719",
+     "source_url": "https://kukl.org.np/"
+    },
+    {
+     "role": "grievance_officer",
+     "role_as_written": "Information Officer / Nodal Officer/Assistant Spokesperson",
+     "name": "Mr. Kamal Bahadur Bam",
+     "title": "Assistant Manager",
+     "phone": "9700000719",
+     "email": "information.officer@kukl.org.np",
+     "evidence": "Mr. Kamal Bahadur Bam / Assistant Manager / Information Officer / Nodal Officer/Assistant Spokesperson / information.officer@kukl.org.np / 9700000719",
+     "source_url": "https://kukl.org.np/"
+    },
+    {
+     "role": "assistant_spokesperson",
+     "role_as_written": "Information Officer / Nodal Officer/Assistant Spokesperson",
+     "name": "Mr. Kamal Bahadur Bam",
+     "title": "Assistant Manager",
+     "phone": "9700000719",
+     "email": "information.officer@kukl.org.np",
+     "evidence": "Mr. Kamal Bahadur Bam / Assistant Manager / Information Officer / Nodal Officer/Assistant Spokesperson / information.officer@kukl.org.np / 9700000719",
+     "source_url": "https://kukl.org.np/"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "Customer Grievance Management System",
+     "url": "https://grievance.kukl.org.np/",
+     "phone": "",
+     "email": "",
+     "evidence": "Customer Grievance Management System /url: https://grievance.kukl.org.np/"
+    },
+    {
+     "label": "Hello Government Complain Management System",
+     "url": "https://gunaso.opmcm.gov.np/en",
+     "phone": "",
+     "email": "",
+     "evidence": "Hello Government Complain Management System /url: https://gunaso.opmcm.gov.np/en"
+    }
+   ],
+   "whatsapp": "",
+   "viber": "",
+   "social": {
+    "facebook": "https://www.facebook.com/kuklwater",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "telegram": ""
+   },
+   "latest_date_seen": "2083-09-08",
+   "pages_read": [
+    "https://kukl.org.np/",
+    "https://kukl.org.np/contact-us"
+   ],
+   "notes": "KUKL was read, not नेपाल खानेपानी संस्थान. The old domain kathmanduwater.org redirects to kukl.org.np, so the home page was reached by that redirect; the contact page was then opened directly on kukl.org.np and shows the same organisation, address and phones. Footer says \"Updated On: January 09, 2026\" but notices run to 2083-09-08. One person holds three roles and is listed under each."
+  }
+ ]
+}
