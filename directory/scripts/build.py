@@ -96,7 +96,7 @@ CATS = [
     ("office", "Departments", "विभाग", "Departments and offices", "Departments, boards, centres and companies that a ministry or the Supreme Court links on its own site. A link there does not always mean the office works under that ministry."),
     ("province", "Provinces", "प्रदेश", "Provincial governments", "Chief Minister's Office, ministries, assembly and public service commission of each of the seven provinces."),
     ("district", "Districts", "जिल्ला", "District offices", "The 77 District Administration Offices, each read on its own site, with the coordination committees and area offices they link. Grouped by province."),
-    ("local", "Local", "स्थानीय तह", "Local governments", "The larger cities read so far, and the municipalities and rural municipalities that district offices link on their own sites. Not all 753 local levels are in yet."),
+    ("local", "Local", "स्थानीय तह", "Local governments", "Metropolitan cities, municipalities and rural municipalities. Larger cities were read on their own sites. The rest come from Bagmati Province's list and each district coordination committee's list, with the phone and email those lists give."),
 ]
 CAT_WORDS = {"office": "department office विभाग कार्यालय", "federal": "federal संघ", "commission": "commission आयोग", "authority": "authority regulator प्राधिकरण", "province": "province provincial प्रदेश",
              "district": "district जिल्ला dao cdo", "local": "local city municipality नगरपालिका स्थानीय"}
@@ -162,7 +162,7 @@ def card(o, read_on):
     if w:
         parts.append(f'<p class="line web">{ICON["globe"]}<a href="{E(w)}" rel="noopener nofollow" target="_blank">{E(host(w))}</a></p>')
     if o["status"] == "unconfirmed":
-        parts.append('<p class="why">This site did not open from our reader, so the address comes from a web search and no contact is shown yet.</p>')
+        parts.append('<p class="why">This site did not open, so the address comes from a web search and no contact is shown yet.</p>')
     if o["status"] == "listed" and o["found_via"].startswith("web search"):
         parts.append('<p class="why">The site opened on the read date. Its contacts have not been read yet.</p>')
     elif o["status"] == "listed" and not (o["phones"] or o["emails"]):
@@ -343,6 +343,7 @@ def main():
     n_unc = sum(1 for o in offices if o["status"] == "unconfirmed")
     prows = phone_rows(offices)
     n_local = sum(1 for o in offices if o["cat"] == "local")
+    unc_names = "; ".join(E(o["name_en"]) for o in offices if o["status"] == "unconfirmed")
     n_local_contact = sum(1 for o in offices if o["cat"] == "local" and (o["phones"] or o["emails"]))
     n_pmin = sum(1 for o in offices if o["group"] == "Provincial ministry" and o["status"] != "live")
 
@@ -441,7 +442,7 @@ def main():
 
 <div class="wrap legend"><span class="pill p-live">{ICON["check"]}Read live</span><span>contacts copied from the office's own site on {read_on} ({n_live})</span>
 <span class="pill p-listed">{ICON["list"]}From official list</span><span>address, and sometimes phone and email, as an official page gives them; own site not read yet ({n_listed})</span>
-<span class="pill p-unconfirmed">{ICON["alert"]}Not confirmed</span><span>site did not open from our reader, so no contact is shown ({n_unc})</span></div>
+<span class="pill p-unconfirmed">{ICON["alert"]}Not confirmed</span><span>site did not open, so no contact is shown ({n_unc})</span></div>
 
 <div class="wrap" id="cards">{"".join(sections)}
 <p class="empty" id="empty" hidden>Nothing matches. Try a shorter word, or clear the filters.</p></div>
@@ -457,11 +458,11 @@ def main():
 
 <section class="about" id="about"><div class="wrap cols">
   <div><h2>How this directory was made</h2>
-  <p>Each contact here was copied from the office's own website, opened live on {read_on}. Nothing was filled in from memory or from other directories. Where an office's site did not open from our reader, the office is still listed, marked <b>Not confirmed</b>, and shows no contact.</p>
+  <p>Each contact here was copied from the office's own website, opened live on {read_on}. Nothing was filled in from memory or from unofficial directories. Where an office's site did not open, the office is still listed, marked <b>Not confirmed</b>, and shows no contact.</p>
   <p>Names in Nepali are as the office writes them. An English name with a star is our own translation, because the office's site shows none.</p>
   <p>Ministry names follow the national portal, nepal.gov.np, as read on {read_on}. District offices follow the Ministry of Home Affairs list, and each was read on its own staff page. Entries marked <b>From official list</b> come from an official page named on the card: a district office, a province or a ministry.</p></div>
   <div><h2>What is not in yet</h2>
-  <ul class="todo"><li>Contacts of the {n_unc} offices whose sites did not open, most federal ministries among them.</li>
+  <ul class="todo"><li>Contacts of the {n_unc} offices whose sites did not open: {unc_names}.</li>
   <li>{"About " + str(753 - n_local) + " of the 753 local levels" if n_local < 753 else "Some local levels may be missing or doubled"}. The federal list did not open, so local levels come from Bagmati Province's own list and from each district coordination committee's list: {n_local} entries, {n_local_contact} of them with a phone or email. The lists of Sunsari, Kapilvastu, Arghakhanchi, Rukum West and Bajhang did not open.</li>
   <li>Contacts of {n_pmin} provincial ministries whose sites were not read. Karnali's ministries are not listed, because the province's site links none.</li>
   <li>Contacts of the departments and offices that ministries link. They are listed with their websites only.</li></ul>

@@ -784,7 +784,7 @@ def main():
         "total": len(offices),
         "people": sum(len(o["people"]) for o in offices),
         "numbers": sum(len(o["phones"]) + len(o["toll_free"]) + sum(1 for p in o["people"] if p["phone"]) for o in offices),
-        "method": "Every contact was copied from the office's own website, opened live on the read date. Offices whose site did not open from our reader carry no contact and are marked not confirmed. Local levels, and the offices each ministry links, are listed from official pages named with each entry.",
+        "method": "Every contact was copied from the office's own website, opened live on the read date. Offices whose site did not open carry no contact and are marked not confirmed. Local levels, and the offices each ministry links, are listed from official pages named with each entry.",
     }
     with open(os.path.join(OUT, "directory.json"), "w", encoding="utf-8") as f:
         json.dump({"meta": meta, "offices": offices}, f, ensure_ascii=False, indent=1)
