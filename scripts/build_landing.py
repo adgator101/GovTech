@@ -16,7 +16,7 @@ sys.path.insert(0, os.path.join(ROOT, "directory", "scripts"))
 import build as d  # noqa: E402  (the directory page builder)
 
 E = lambda s: html.escape(s or "", quote=True)
-SITE = "https://govtechnepal.org"
+SITE = "https://govtechnepal.github.io/ne/"  # the landing page address NB gave on 28 Dec 2026
 GITHUB = "https://github.com/nirajbhusal/GovTech"
 
 
@@ -56,7 +56,7 @@ def main():
 <a class="skip" href="#work">Skip to the projects</a>
 <header class="top"><div class="wrap bar">
   <a class="brand" href="./" aria-label="GovTech Nepal, home">{d.MARK}<span class="wm"><span class="wm-en">GovTech <span>Nepal</span></span><span class="wm-ne" lang="ne">गभटेक नेपाल</span></span></a>
-  <div class="tools"><a class="lnk" href="directory/">Directory</a>{nav_poll}<a class="lnk" href="{SITE}">govtechnepal.org</a><a class="lnk" href="{GITHUB}" rel="noopener" target="_blank">GitHub</a>
+  <div class="tools"><a class="lnk" href="directory/">Directory</a>{nav_poll}<a class="lnk" href="{SITE}">GovTech Nepal home</a><a class="lnk" href="{GITHUB}" rel="noopener" target="_blank">GitHub</a>
   <button class="theme-btn" type="button" aria-pressed="false" aria-label="Dark mode" title="Toggle dark mode">{d.ICON["moon"]}</button></div>
 </div></header>
 
@@ -102,7 +102,7 @@ def main():
 {poll}
 
 <section class="about"><div class="wrap">
-  <p class="disc">GovTech Nepal is an independent, open-source community project. It is not affiliated with the Government of Nepal. More at <a href="{SITE}" rel="noopener" target="_blank">govtechnepal.org</a>, code on <a href="{GITHUB}" rel="noopener" target="_blank">GitHub</a>.</p>
+  <p class="disc">GovTech Nepal is an independent, open-source community project. It is not affiliated with the Government of Nepal. More on the <a href="{SITE}" rel="noopener" target="_blank">GovTech Nepal site</a>, code on <a href="{GITHUB}" rel="noopener" target="_blank">GitHub</a>.</p>
 </div></section>
 </main>
 

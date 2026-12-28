@@ -11,7 +11,7 @@ from urllib.parse import urlparse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-SITE = "https://govtechnepal.org"
+SITE = "https://govtechnepal.github.io/ne"  # the landing page address NB gave on 28 Dec 2026
 GITHUB = "https://github.com/nirajbhusal/GovTech"
 DEV = str.maketrans("०१२३४५६७८९", "0123456789")
 E = lambda s: html.escape(s or "", quote=True)
@@ -93,8 +93,8 @@ CATS = [
     ("commission", "Commissions", "आयोग", "Commissions and constitutional bodies", "Lok Sewa, Election Commission, CIAA and the other constitutional and national commissions."),
     ("authority", "Authorities", "प्राधिकरण", "Authorities, regulators and services", "Nepal Rastra Bank, SEBON, other regulators, funds, and the departments people contact most."),
     ("province", "Provinces", "प्रदेश", "Provincial governments", "Chief Minister's Office, ministries, assembly and public service commission of each of the seven provinces."),
-    ("district", "Districts", "जिल्ला", "District Administration Offices", "The 77 district offices as the Ministry of Home Affairs lists them, grouped by province."),
-    ("local", "Cities", "स्थानीय तह", "Local governments", "Metropolitan and sub-metropolitan cities read so far. The other local levels are not in yet."),
+    ("district", "Districts", "जिल्ला", "District offices", "The 77 District Administration Offices, each read on its own site, with the coordination committees and area offices they link. Grouped by province."),
+    ("local", "Local", "स्थानीय तह", "Local governments", "The larger cities read so far, and the municipalities and rural municipalities that district offices link on their own sites. Not all 753 local levels are in yet."),
 ]
 CAT_WORDS = {"federal": "federal संघ", "commission": "commission आयोग", "authority": "authority regulator प्राधिकरण", "province": "province provincial प्रदेश",
              "district": "district जिल्ला dao cdo", "local": "local city municipality नगरपालिका स्थानीय"}
@@ -106,7 +106,7 @@ GROUP_ORDER = {
     "commission": ["Constitutional body", "Other commission"],
     "authority": ["Regulator", "Authority and board", "Fund", "Public utility and company", "Department and service"],
     "province": ["Chief Minister's Office", "Provincial ministry", "Provincial Assembly", "Provincial Public Service Commission", "Province Head's Office"],
-    "local": ["Metropolitan city", "Sub-metropolitan city", "City (type not confirmed)"],
+    "local": ["Metropolitan city", "Sub-metropolitan city", "City (type not confirmed)", "Municipality", "Rural municipality"],
 }
 GROUP_PLURAL = {"Ministry": "Ministries", "Constitutional body": "Constitutional bodies", "Other commission": "Other commissions and central bodies",
                 "Regulator": "Regulators", "Authority and board": "Authorities and boards", "Fund": "Funds",
@@ -114,7 +114,8 @@ GROUP_PLURAL = {"Ministry": "Ministries", "Constitutional body": "Constitutional
                 "Metropolitan city": "Metropolitan cities", "Sub-metropolitan city": "Sub-metropolitan cities",
                 "City (type not confirmed)": "Cities whose site did not open"}
 ROLE = {"spokesperson": ("Spokesperson", "megaphone"), "assistant_spokesperson": ("Assistant spokesperson", "megaphone"),
-        "information_officer": ("Information officer", "info"), "grievance_officer": ("Complaints officer", "chat"), "other": ("Focal person", "user")}
+        "information_officer": ("Information officer", "info"), "grievance_officer": ("Complaints officer", "chat"), "other": ("Focal person", "user"),
+        "office_head": ("Chief District Officer", "user")}
 SOCIAL = [("facebook", "Facebook"), ("x", "X"), ("youtube", "YouTube"), ("instagram", "Instagram"), ("tiktok", "TikTok"),
           ("linkedin", "LinkedIn"), ("telegram", "Telegram")]
 STATUS = {"live": ("Read live", "check"), "listed": ("From official list", "list"), "unconfirmed": ("Not confirmed", "alert")}
@@ -240,14 +241,14 @@ def card(o, read_on):
 def group_blocks(cat, offices):
     """Split a category's offices into titled groups."""
     out = []
-    if cat in ("province", "district"):
+    if cat in ("province", "district", "local"):
         for p in PROVINCES:
             sub = [o for o in offices if o["province"] == p]
             if not sub:
                 continue
-            if cat == "province":
-                order = GROUP_ORDER["province"]
-                sub.sort(key=lambda o: order.index(o["group"]))
+            if cat in ("province", "local"):
+                order = GROUP_ORDER[cat]
+                sub.sort(key=lambda o: order.index(o["group"]))  # a stable sort: offices keep their district order inside each kind
             title = f'{p} Province <span lang="ne">{PROVINCE_NE[p]} प्रदेश</span>'
             out.append((title, sub))
     else:
@@ -333,6 +334,8 @@ def main():
     n_listed = sum(1 for o in offices if o["status"] == "listed")
     n_unc = sum(1 for o in offices if o["status"] == "unconfirmed")
     prows = phone_rows(offices)
+    n_local = sum(1 for o in offices if o["cat"] == "local")
+    n_pmin = sum(1 for o in offices if o["group"] == "Provincial ministry" and o["status"] != "live")
 
     chips = [f'<button type="button" class="chip on" data-cat="all" aria-pressed="true">All <span class="n">{len(offices)}</span></button>']
     sections = []
@@ -447,11 +450,11 @@ def main():
   <div><h2>How this directory was made</h2>
   <p>Each contact here was copied from the office's own website, opened live on {read_on}. Nothing was filled in from memory or from other directories. Where an office's site did not open from our reader, the office is still listed, marked <b>Not confirmed</b>, and shows no contact.</p>
   <p>Names in Nepali are as the office writes them. An English name with a star is our own translation, because the office's site shows none.</p>
-  <p>Ministry names follow the national portal, nepal.gov.np, as read on {read_on}. District offices follow the Ministry of Home Affairs list.</p></div>
+  <p>Ministry names follow the national portal, nepal.gov.np, as read on {read_on}. District offices follow the Ministry of Home Affairs list, and each was read on its own staff page. Local levels marked <b>From official list</b> are the ones a district office links on its own site.</p></div>
   <div><h2>What is not in yet</h2>
   <ul class="todo"><li>Contacts of the {n_unc} offices whose sites did not open, most federal ministries among them.</li>
-  <li>The full list of 753 local levels. The official list did not open, so only the larger cities are here.</li>
-  <li>Contacts of the 77 district offices and of provincial ministries, which are listed with their websites only.</li></ul>
+  <li>About {753 - n_local} of the 753 local levels. No full official list opened, so only the {n_local} that are larger cities or that a district office links are here, most of them without contacts yet.</li>
+  <li>Contacts of the {n_pmin} provincial ministries whose own sites did not open, in Koshi and Bagmati mostly. Madhesh, Karnali and Sudurpashchim ministries are not listed yet.</li></ul>
   <p class="disc">GovTech Nepal is an independent community project. This is not a Government of Nepal website. Found a mistake or a change? Tell us on <a href="{GITHUB}" rel="noopener" target="_blank">GovTech Nepal's GitHub</a>.</p></div>
 </div></section>
 

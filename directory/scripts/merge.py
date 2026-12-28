@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Merge the research files into one source-of-truth data file for the directory.
 
-Reads  data/research/{federal,commissions,authorities,provinces,cities,districts}.json
+Reads  data/research/{federal,commissions,authorities,provinces,cities,districts}.json,
+       data/research/dao/batch-*.jsonl (each district office's own staff page) and
+       data/research/prov/ministries.jsonl (provincial ministries' own home pages)
 Writes data/directory.json, data/offices.csv, data/people.csv, data/phones.csv
 
 Rules kept here on purpose:
@@ -11,7 +13,7 @@ Rules kept here on purpose:
           "unconfirmed" = the address comes from a web search only; the site did not open from our reader, so no contact is shown
 - English names: taken from the site when it shows one (name_en_source "site"); otherwise an unofficial translation ("translation").
 """
-import csv, json, os, re, sys
+import csv, glob, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -281,7 +283,7 @@ def people_of(o):
                "phone": clean(p.get("phone")), "tel": tel_href(p.get("phone")), "email": clean(p.get("email"))}
         seen[key] = rec
         out.append(rec)
-    order = {"spokesperson": 0, "assistant_spokesperson": 1, "information_officer": 2, "grievance_officer": 3, "other": 4}
+    order = {"office_head": -1, "spokesperson": 0, "assistant_spokesperson": 1, "information_officer": 2, "grievance_officer": 3, "other": 4}
     out.sort(key=lambda r: min(order.get(x, 9) for x in r["roles"]))
     return out
 
@@ -333,8 +335,81 @@ def base(o, cat, group, name_en_fallback):
     return rec
 
 
+def load_lines(pattern):
+    rows = []
+    for path in sorted(glob.glob(os.path.join(R, pattern))):
+        with open(path, encoding="utf-8") as f:
+            rows += [json.loads(line) for line in f if line.strip()]
+    return rows
+
+
+def host_of(u):
+    h = re.sub(r"^https?://", "", clean(u).lower()).split("/")[0]
+    return h[4:] if h.startswith("www.") else h
+
+
+GOV_URL = re.compile(r"^https?://[a-z0-9.-]+\.gov\.np(/\S*)?$")
+# kinds of local level, as the district offices' link lists write them
+LOCAL_KIND = [
+    (re.compile(r"उप\s*-?\s*महानगरपालिका"), "Sub-metropolitan city"),
+    (re.compile(r"महानगरपालिका"), "Metropolitan city"),
+    (re.compile(r"नगर\s*पालिका|न\.?\s?पा\.?$"), "Municipality"),
+    (re.compile(r"गाउँ+पालिका|गाँउपालिका|गाउँ\s+पालिका|गाउपालिका"), "Rural municipality"),
+]
+ROLE_MAP = {"chief_district_officer": "office_head", "complaints_officer": "grievance_officer"}
+# a mail address the site itself writes with a spelling slip is left out, with a note, so nobody writes to a wrong domain
+BAD_EMAIL = re.compile(r"@gmial\.com$")
+MAIL_OK = re.compile(r"^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$")
+
+
+def dao_record(rec, r):
+    """Fill a district office record from its own staff page (read live)."""
+    rec["status"] = "live"
+    rec["address"] = clean(r.get("address"))
+    notes = []
+    for p in r.get("phones", []):
+        if clean(p.get("number")):
+            rec["phones"].append({"label": clean(p.get("label")).strip(":- "), "number": clean(p["number"]), "tel": tel_href(p["number"])})
+    for p in r.get("toll_free", []):
+        num = clean(p.get("number"))
+        if not num:
+            continue
+        label = clean(p.get("label")).strip("() ")
+        if num.translate(DEV).startswith("1"):
+            rec["toll_free"].append({"label": label, "number": num, "tel": tel_href(num)})
+        else:  # the site marks an ordinary landline or mobile as toll-free: show it as a plain line with the site's own label
+            rec["phones"].append({"label": label or "टोल - फ्री", "number": num, "tel": tel_href(num)})
+    for e in r.get("emails", []):
+        em = clean(e.get("email"))
+        if em and not BAD_EMAIL.search(em):
+            rec["emails"].append({"label": clean(e.get("label")).strip(":- "), "email": em})
+    people = []
+    for p in r.get("people", []):
+        q = dict(p)
+        q["role"] = ROLE_MAP.get(p.get("role"), p.get("role", "other"))
+        em = clean(q.get("email"))
+        if em and (BAD_EMAIL.search(em) or not MAIL_OK.match(em)):
+            q["email"] = ""
+            notes.append("One officer's email is left out because the site writes it with a spelling slip.")
+        people.append(q)
+    rec["people"] = people_of({"people": people})
+    soc = {k: norm_url(v) for k, v in (r.get("social") or {}).items() if k != "other" and clean(v)}
+    if "moha_nepal" in soc.get("x", "").lower():
+        soc.pop("x")  # the link goes to the ministry's account, not the office's own
+    rec["social"] = soc
+    rec["latest_date_seen"] = clean(r.get("last_updated_as_written"))
+    rec["sources"] = [norm_url(r.get("final_url"))]
+    if not rec["phones"] and not rec["toll_free"]:
+        notes.append("The site's contact block shows no office phone.")
+    if not any("office_head" in p["roles"] for p in rec["people"]):
+        notes.append("The staff page shows no Chief District Officer row.")
+    rec["note"] = " ".join(dict.fromkeys(notes))
+    return rec
+
+
 def build():
     offices = []
+    ministries = {m["key"]: m for m in load_lines("prov/ministries.jsonl") if m.get("opened")}
     # ----- federal, commissions, authorities
     for slice_name in ("federal", "commissions", "authorities"):
         for o in load(slice_name)["offices"]:
@@ -355,9 +430,20 @@ def build():
         if kind == "province-ministry":
             host = re.sub(r"^https?://", "", o["website"]).split(".")[0]
             en = PMIN_EN[(prov, host)] + ", " + prov + " Province"
-            rec = base(o, "province", group, en)
-            rec["status"] = "listed"
-            rec["sources"] = [norm_url(u) for u in o.get("pages_read", []) if clean(u)]
+            m = ministries.get(o["key"])
+            if m:  # the ministry's own home page opened: its contacts replace the ones from the province portal
+                o = {**o, **{k: v for k, v in m.items() if k not in ("key", "website")}}
+                rec = base(o, "province", group, en)
+                if rec["name_en_source"] == "site" and prov.lower()[:5] not in rec["name_en"].lower():
+                    rec["name_en"] = rec["name_en"] + " (" + prov + " Province)"
+                rec["emails"] = [e for e in rec["emails"] if MAIL_OK.match(e["email"])]
+                for p in rec["people"]:
+                    if p["phone"].lower() == "none":
+                        p["phone"], p["tel"] = "", ""
+            else:
+                rec = base(o, "province", group, en)
+                rec["status"] = "listed"
+                rec["sources"] = [norm_url(u) for u in o.get("pages_read", []) if clean(u)]
         else:
             en = en_kind + ", " + prov + " Province"
             rec = base(o, "province", group, en)
@@ -373,6 +459,10 @@ def build():
     # ----- districts (Home Ministry list)
     d = load("districts")
     missing = []
+    dao = {host_of(r["asked_url"]).split(".")[0]: r for r in load_lines("dao/batch-*.jsonl")}
+    cities = load("cities")["offices"]
+    seen_hosts = {host_of(o["website"]) for o in offices} | {host_of(o.get("website")) for o in cities}
+    linked, locals_ = [], []
     for i, o in enumerate(d["offices"]):
         name = clean(o["name_as_written"])
         if o["kind"] != "district-administration-office":
@@ -381,7 +471,7 @@ def build():
         en, prov = SLUG_DISTRICT.get(re.sub(r"^dao", "", slug), ("", ""))
         if not en:
             missing.append((name, o["website"]))
-        offices.append({
+        rec = {
             "id": slug or "dao-%d" % i, "cat": "district", "group": "District Administration Office",
             "name_ne": name, "name_en": ("District Administration Office, " + en) if en else "",
             "name_en_source": "translation",
@@ -390,9 +480,46 @@ def build():
             "address": "", "phones": [], "fax": "", "toll_free": [], "emails": [], "people": [], "complaints": [],
             "whatsapp": "", "viber": "", "social": {}, "latest_date_seen": "", "sources": [d["source_url"]],
             "read_on": READ_ON, "note": "", "keywords": "",
-        })
+        }
+        r = dao.get(slug)
+        if r and r.get("opened"):
+            dao_record(rec, r)
+        offices.append(rec)
+        if not r:
+            continue
+        # other offices this district office links on its own site: coordination committee, area offices, local levels
+        src = norm_url(r.get("final_url"))
+        for link in r.get("local_links", []):
+            nm, url = clean(link.get("name_as_written")), clean(link.get("url")).lower()
+            if not GOV_URL.match(url) or "moha.gov.np" == host_of(url):
+                continue
+            h = host_of(url)
+            if h in seen_hosts:
+                continue
+            kind = next((g for rx, g in LOCAL_KIND if rx.search(nm)), "")
+            if kind:
+                cat, group, en_name = "local", kind, kind + " in " + en + " district"
+                locals_.append(None)
+            elif re.search(r"जिल्ला समन्वय समिति|जि\.स\.स", nm):
+                cat, group, en_name = "district", "District Coordination Committee", "District Coordination Committee, " + en
+            elif re.search(r"[ईइ]लाका प्रशासन कार्यालय", nm):
+                cat, group, en_name = "district", "Area Administration Office", "Area Administration Office in " + en + " district"
+            else:
+                continue
+            seen_hosts.add(h)
+            linked.append({
+                "id": ("lg-" if cat == "local" else "d-") + re.sub(r"[^a-z0-9]+", "-", h.replace(".gov.np", "")).strip("-"),
+                "cat": cat, "group": group, "name_ne": nm, "name_en": en_name, "name_en_source": "translation",
+                "province": prov, "district": en, "website": norm_url(url), "status": "listed",
+                "found_via": "linked from " + src,
+                "address": "", "phones": [], "fax": "", "toll_free": [], "emails": [], "people": [], "complaints": [],
+                "whatsapp": "", "viber": "", "social": {}, "latest_date_seen": "", "sources": [src],
+                "read_on": READ_ON, "note": "", "keywords": "",
+            })
+            if cat == "district":
+                offices.append(linked.pop())
     # ----- cities
-    for o in load("cities")["offices"]:
+    for o in cities:
         k = o["key"]
         kind = clean(o.get("kind"))
         group = "Metropolitan city" if kind.startswith("महानगर") else ("Sub-metropolitan city" if kind.startswith("उप") else "City (type not confirmed)")
@@ -403,6 +530,8 @@ def build():
         if not clean(o.get("name_ne")):
             rec["name_ne"] = clean(o.get("asked_name")) or CITY_EN.get(k, k.title())
         offices.append(rec)
+    # ----- local levels as the district offices link them (their own sites are not read yet)
+    offices.extend(linked)
     return offices, missing
 
 
@@ -425,7 +554,7 @@ def main():
         "total": len(offices),
         "people": sum(len(o["people"]) for o in offices),
         "numbers": sum(len(o["phones"]) + len(o["toll_free"]) + sum(1 for p in o["people"] if p["phone"]) for o in offices),
-        "method": "Every contact was copied from the office's own website, opened live on the read date. Offices whose site did not open from our reader carry no contact and are marked not confirmed.",
+        "method": "Every contact was copied from the office's own website, opened live on the read date. Offices whose site did not open from our reader carry no contact and are marked not confirmed. Local levels are listed as district offices link them on their own sites.",
     }
     with open(os.path.join(OUT, "directory.json"), "w", encoding="utf-8") as f:
         json.dump({"meta": meta, "offices": offices}, f, ensure_ascii=False, indent=1)
